@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-29 18:22 МСК",
+  "updated": "2026-11-29 18:38 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:22:26 11/29/2026",
+  "report_updated": "15:38:46 11/29/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 721,
-  "ir_count": 82,
+  "active_count": 718,
+  "ir_count": 81,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -1049,12 +1049,6 @@
           "position": "D"
         },
         {
-          "sweater": 50,
-          "name": "TRENT MINER",
-          "name_key": "trent miner",
-          "position": "G"
-        },
-        {
           "sweater": 62,
           "name": "ARTTURI LEHKONEN",
           "name_key": "artturi lehkonen",
@@ -1111,12 +1105,6 @@
           "name_key": "josh manson",
           "position": "D",
           "ir_date": "2026-11-09"
-        },
-        {
-          "sweater": 54,
-          "name": "GAVIN BRINDLEY",
-          "name_key": "gavin brindley",
-          "position": "C"
         },
         {
           "sweater": 68,
@@ -1366,12 +1354,6 @@
           "name": "ARTTU HYRY",
           "name_key": "arttu hyry",
           "position": "R"
-        },
-        {
-          "sweater": 27,
-          "name": "TREY TAYLOR",
-          "name_key": "trey taylor",
-          "position": "D"
         },
         {
           "sweater": 28,
@@ -2935,12 +2917,6 @@
           "name": "JOONAS KORPISALO",
           "name_key": "joonas korpisalo",
           "position": "G"
-        },
-        {
-          "sweater": 71,
-          "name": "JUUSO PARSSINEN",
-          "name_key": "juuso parssinen",
-          "position": "C"
         },
         {
           "sweater": 73,
@@ -5130,6 +5106,30 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_REMOVED:COL:trent miner:2026-11-29",
+      "type": "ACTIVE_REMOVED",
+      "team": "COL",
+      "player": "Trent Miner",
+      "player_key": "trent miner",
+      "detected_at": "2026-11-29T15:38:46Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:DAL:trey taylor:2026-11-29",
+      "type": "ACTIVE_REMOVED",
+      "team": "DAL",
+      "player": "Trey Taylor",
+      "player_key": "trey taylor",
+      "detected_at": "2026-11-29T15:38:46Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NYR:juuso parssinen:2026-11-29",
+      "type": "ACTIVE_REMOVED",
+      "team": "NYR",
+      "player": "Juuso Parssinen",
+      "player_key": "juuso parssinen",
+      "detected_at": "2026-11-29T15:38:46Z"
+    },
     {
       "id": "RETURNED_FROM_IR:ANA:ryan poehling:2026-11-29",
       "type": "RETURNED_FROM_IR",
