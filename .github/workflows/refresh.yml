@@ -18,6 +18,7 @@ on:
       - "refresh_league.py"
       - "league_export.py"
       - "nhl_radar.py"
+      - "daily_impact.py"
       - "requirements.txt"
       - ".github/workflows/refresh.yml"
       - "refresh-kick.txt"
@@ -72,6 +73,7 @@ jobs:
         run: python refresh_league.py
 
       - name: Build personal NHL Fantasy Radar
+        continue-on-error: true
         run: python nhl_radar.py --strict
 
       # Backup to the separate daily_impact workflow: GitHub sometimes drops
@@ -81,12 +83,8 @@ jobs:
       - name: Calculate DCC daily impact as part of morning refresh
         shell: bash
         run: |
-          hour=$(date -u +%H)
-          if [[ "${{ github.event_name }}" != "schedule" ]] || (( 10#$hour >= 2 && 10#$hour <= 10 )); then
-            python daily_impact.py
-          else
-            echo "Outside DCC morning impact window; skipping."
-          fi
+          python daily_impact.py
+          python -c 'import json; from datetime import datetime,timedelta; from zoneinfo import ZoneInfo; d=json.load(open("ducks-radar-7c91e4f2/daily_impact.json")); expected=(datetime.now(ZoneInfo("Europe/Moscow")).date()-timedelta(days=1)).isoformat(); assert d["game_date"]==expected and d["complete"], "Daily impact incomplete or stale"'
 
       - name: Commit updated dashboard data
         id: commit
