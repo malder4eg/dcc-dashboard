@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28 21:17 МСК",
+  "updated": "2026-11-29 11:20 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:17:45 11/28/2026",
+  "report_updated": "08:20:15 11/29/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 720,
-  "ir_count": 83,
+  "active_count": 721,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -58,6 +58,12 @@
           "name": "TROY TERRY",
           "name_key": "troy terry",
           "position": "R"
+        },
+        {
+          "sweater": 25,
+          "name": "RYAN POEHLING",
+          "name_key": "ryan poehling",
+          "position": "C"
         },
         {
           "sweater": 28,
@@ -151,13 +157,6 @@
           "name_key": "a j greer",
           "position": "L",
           "ir_date": "2026-11-02"
-        },
-        {
-          "sweater": 25,
-          "name": "RYAN POEHLING",
-          "name_key": "ryan poehling",
-          "position": "C",
-          "ir_date": "2026-10-13"
         },
         {
           "sweater": 91,
@@ -1640,12 +1639,6 @@
           "position": "L"
         },
         {
-          "sweater": 19,
-          "name": "FILIP HALLANDER",
-          "name_key": "filip hallander",
-          "position": "C"
-        },
-        {
           "sweater": 21,
           "name": "MATHIEU JOSEPH",
           "name_key": "mathieu joseph",
@@ -1706,6 +1699,12 @@
           "position": "D"
         },
         {
+          "sweater": 53,
+          "name": "ISAAC HOWARD",
+          "name_key": "isaac howard",
+          "position": "L"
+        },
+        {
           "sweater": 85,
           "name": "SHAKIR MUKHAMADULLIN",
           "name_key": "shakir mukhamadullin",
@@ -1743,6 +1742,13 @@
           "name_key": "mattias janmark",
           "position": "C",
           "ir_date": "2026-03-02"
+        },
+        {
+          "sweater": 19,
+          "name": "FILIP HALLANDER",
+          "name_key": "filip hallander",
+          "position": "C",
+          "ir_date": "2026-11-28"
         }
       ]
     },
@@ -2500,15 +2506,7 @@
           "position": "C"
         }
       ],
-      "ir": [
-        {
-          "sweater": 85,
-          "name": "WILLIAM TRUDEAU",
-          "name_key": "william trudeau",
-          "position": "D",
-          "ir_date": "2026-10-08"
-        }
-      ]
+      "ir": []
     },
     "NJD": {
       "name": "New Jersey Devils",
@@ -5134,6 +5132,30 @@
   },
   "events": [
     {
+      "id": "RETURNED_FROM_IR:ANA:ryan poehling:2026-11-29",
+      "type": "RETURNED_FROM_IR",
+      "team": "ANA",
+      "player": "Ryan Poehling",
+      "player_key": "ryan poehling",
+      "detected_at": "2026-11-29T08:20:15Z"
+    },
+    {
+      "id": "NEW_IR:EDM:filip hallander:2026-11-29",
+      "type": "NEW_IR",
+      "team": "EDM",
+      "player": "Filip Hallander",
+      "player_key": "filip hallander",
+      "detected_at": "2026-11-29T08:20:15Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:EDM:isaac howard:2026-11-29",
+      "type": "ACTIVE_ADDED",
+      "team": "EDM",
+      "player": "Isaac Howard",
+      "player_key": "isaac howard",
+      "detected_at": "2026-11-29T08:20:15Z"
+    },
+    {
       "id": "NEW_IR:SEA:philipp grubauer:2026-11-28",
       "type": "NEW_IR",
       "team": "SEA",
@@ -6036,78 +6058,6 @@
       "player": "Aatu Räty",
       "player_key": "aatu raty",
       "detected_at": "2026-11-22T16:12:16Z"
-    },
-    {
-      "id": "NEW_IR:ANA:beckett sennecke:2026-11-22",
-      "type": "NEW_IR",
-      "team": "ANA",
-      "player": "Beckett Sennecke",
-      "player_key": "beckett sennecke",
-      "detected_at": "2026-11-22T07:02:28Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:ANA:nico myatovic:2026-11-22",
-      "type": "ACTIVE_ADDED",
-      "team": "ANA",
-      "player": "Nico Myatovic",
-      "player_key": "nico myatovic",
-      "detected_at": "2026-11-22T07:02:28Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:DET:albert johansson:2026-11-22",
-      "type": "RETURNED_FROM_IR",
-      "team": "DET",
-      "player": "Albert Johansson",
-      "player_key": "albert johansson",
-      "detected_at": "2026-11-22T07:02:28Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:NYR:sean durzi:2026-11-22",
-      "type": "RETURNED_FROM_IR",
-      "team": "NYR",
-      "player": "Sean Durzi",
-      "player_key": "sean durzi",
-      "detected_at": "2026-11-22T07:02:28Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:SEA:curtis douglas:2026-11-22",
-      "type": "RETURNED_FROM_IR",
-      "team": "SEA",
-      "player": "Curtis Douglas",
-      "player_key": "curtis douglas",
-      "detected_at": "2026-11-22T07:02:28Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:SEA:jagger firkus:2026-11-22",
-      "type": "ACTIVE_REMOVED",
-      "team": "SEA",
-      "player": "Jagger Firkus",
-      "player_key": "jagger firkus",
-      "detected_at": "2026-11-22T07:02:28Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:UTA:gregor biber:2026-11-22",
-      "type": "ACTIVE_ADDED",
-      "team": "UTA",
-      "player": "Gregor Biber",
-      "player_key": "gregor biber",
-      "detected_at": "2026-11-22T07:02:28Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:WPG:elias salomonsson:2026-11-22",
-      "type": "ACTIVE_ADDED",
-      "team": "WPG",
-      "player": "Elias Salomonsson",
-      "player_key": "elias salomonsson",
-      "detected_at": "2026-11-22T07:02:28Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:WPG:clay stevenson:2026-11-22",
-      "type": "ACTIVE_REMOVED",
-      "team": "WPG",
-      "player": "Clay Stevenson",
-      "player_key": "clay stevenson",
-      "detected_at": "2026-11-22T07:02:28Z"
     }
   ]
 }
