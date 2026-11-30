@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30 20:06 МСК",
+  "updated": "2026-11-30 21:52 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "17:06:04 11/30/2026",
+  "report_updated": "18:52:43 11/30/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 718,
-  "ir_count": 84,
+  "active_count": 719,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2319,6 +2319,12 @@
           "name": "OLIVER KAPANEN",
           "name_key": "oliver kapanen",
           "position": "C"
+        },
+        {
+          "sweater": 93,
+          "name": "IVAN DEMIDOV",
+          "name_key": "ivan demidov",
+          "position": "R"
         }
       ],
       "ir": [
@@ -2342,13 +2348,6 @@
           "name_key": "chris kreider",
           "position": "L",
           "ir_date": "2026-11-15"
-        },
-        {
-          "sweater": 93,
-          "name": "IVAN DEMIDOV",
-          "name_key": "ivan demidov",
-          "position": "R",
-          "ir_date": "2026-10-06"
         }
       ]
     },
@@ -3329,6 +3328,12 @@
           "position": "R"
         },
         {
+          "sweater": 17,
+          "name": "BRYAN RUST",
+          "name_key": "bryan rust",
+          "position": "R"
+        },
+        {
           "sweater": 18,
           "name": "TOMMY NOVAK",
           "name_key": "tommy novak",
@@ -3389,12 +3394,6 @@
           "position": "D"
         },
         {
-          "sweater": 62,
-          "name": "ANDREI KUZMENKO",
-          "name_key": "andrei kuzmenko",
-          "position": "L"
-        },
-        {
           "sweater": 65,
           "name": "ERIK KARLSSON",
           "name_key": "erik karlsson",
@@ -3450,13 +3449,6 @@
           "name_key": "nick robertson",
           "position": "L",
           "ir_date": "2026-11-20"
-        },
-        {
-          "sweater": 17,
-          "name": "BRYAN RUST",
-          "name_key": "bryan rust",
-          "position": "R",
-          "ir_date": "2026-10-22"
         },
         {
           "sweater": 25,
@@ -5128,6 +5120,30 @@
   },
   "events": [
     {
+      "id": "RETURNED_FROM_IR:MTL:ivan demidov:2026-11-30",
+      "type": "RETURNED_FROM_IR",
+      "team": "MTL",
+      "player": "Ivan Demidov",
+      "player_key": "ivan demidov",
+      "detected_at": "2026-11-30T18:52:43Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:PIT:bryan rust:2026-11-30",
+      "type": "RETURNED_FROM_IR",
+      "team": "PIT",
+      "player": "Bryan Rust",
+      "player_key": "bryan rust",
+      "detected_at": "2026-11-30T18:52:43Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:PIT:andrei kuzmenko:2026-11-30",
+      "type": "ACTIVE_REMOVED",
+      "team": "PIT",
+      "player": "Andrei Kuzmenko",
+      "player_key": "andrei kuzmenko",
+      "detected_at": "2026-11-30T18:52:43Z"
+    },
+    {
       "id": "NEW_IR:BOS:david pastrnak:2026-11-30",
       "type": "NEW_IR",
       "team": "BOS",
@@ -6030,38 +6046,6 @@
       "player": "Cole Reinhardt",
       "player_key": "cole reinhardt",
       "detected_at": "2026-11-23T19:09:05Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:CGY:sam morton:2026-11-23",
-      "type": "ACTIVE_ADDED",
-      "team": "CGY",
-      "player": "Sam Morton",
-      "player_key": "sam morton",
-      "detected_at": "2026-11-23T17:49:56Z"
-    },
-    {
-      "id": "NEW_IR:SJS:kiefer sherwood:2026-11-23",
-      "type": "NEW_IR",
-      "team": "SJS",
-      "player": "Kiefer Sherwood",
-      "player_key": "kiefer sherwood",
-      "detected_at": "2026-11-23T17:49:56Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:SJS:libor hajek:2026-11-23",
-      "type": "ACTIVE_ADDED",
-      "team": "SJS",
-      "player": "Libor Hajek",
-      "player_key": "libor hajek",
-      "detected_at": "2026-11-23T17:49:56Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:VAN:nikita tolopilo:2026-11-23",
-      "type": "ACTIVE_REMOVED",
-      "team": "VAN",
-      "player": "Nikita Tolopilo",
-      "player_key": "nikita tolopilo",
-      "detected_at": "2026-11-23T17:49:56Z"
     }
   ]
 }
