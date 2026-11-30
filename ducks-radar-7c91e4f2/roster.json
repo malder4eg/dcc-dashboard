@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30 12:24 МСК",
+  "updated": "2026-11-30 18:40 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "09:24:24 11/30/2026",
+  "report_updated": "15:40:24 11/30/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 717,
-  "ir_count": 80,
+  "ir_count": 81,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2668,12 +2668,6 @@
           "position": "C"
         },
         {
-          "sweater": 11,
-          "name": "ANTHONY DUCLAIR",
-          "name_key": "anthony duclair",
-          "position": "L"
-        },
-        {
           "sweater": 13,
           "name": "MATHEW BARZAL",
           "name_key": "mathew barzal",
@@ -2684,6 +2678,12 @@
           "name": "BO HORVAT",
           "name_key": "bo horvat",
           "position": "C"
+        },
+        {
+          "sweater": 18,
+          "name": "PIERRE ENGVALL",
+          "name_key": "pierre engvall",
+          "position": "L"
         },
         {
           "sweater": 24,
@@ -2777,6 +2777,13 @@
         }
       ],
       "ir": [
+        {
+          "sweater": 11,
+          "name": "ANTHONY DUCLAIR",
+          "name_key": "anthony duclair",
+          "position": "L",
+          "ir_date": "2026-11-29"
+        },
         {
           "sweater": 21,
           "name": "KYLE PALMIERI",
@@ -5093,6 +5100,22 @@
   },
   "events": [
     {
+      "id": "NEW_IR:NYI:anthony duclair:2026-11-30",
+      "type": "NEW_IR",
+      "team": "NYI",
+      "player": "Anthony Duclair",
+      "player_key": "anthony duclair",
+      "detected_at": "2026-11-30T15:40:24Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NYI:pierre engvall:2026-11-30",
+      "type": "ACTIVE_ADDED",
+      "team": "NYI",
+      "player": "Pierre Engvall",
+      "player_key": "pierre engvall",
+      "detected_at": "2026-11-30T15:40:24Z"
+    },
+    {
       "id": "RETURNED_FROM_IR:BOS:james hagens:2026-11-30",
       "type": "RETURNED_FROM_IR",
       "team": "BOS",
@@ -5955,46 +5978,6 @@
       "player": "Jansen Harkins",
       "player_key": "jansen harkins",
       "detected_at": "2026-11-23T16:09:10Z"
-    },
-    {
-      "id": "NEW_IR:DET:samuel montembeault:2026-11-23",
-      "type": "NEW_IR",
-      "team": "DET",
-      "player": "Samuel Montembeault",
-      "player_key": "samuel montembeault",
-      "detected_at": "2026-11-23T14:51:46Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:DET:kirby dach:2026-11-23",
-      "type": "ACTIVE_ADDED",
-      "team": "DET",
-      "player": "Kirby Dach",
-      "player_key": "kirby dach",
-      "detected_at": "2026-11-23T14:51:46Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:DET:sheldon dries:2026-11-23",
-      "type": "ACTIVE_REMOVED",
-      "team": "DET",
-      "player": "Sheldon Dries",
-      "player_key": "sheldon dries",
-      "detected_at": "2026-11-23T14:51:46Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:MTL:dylan larkin:2026-11-23",
-      "type": "ACTIVE_ADDED",
-      "team": "MTL",
-      "player": "Dylan Larkin",
-      "player_key": "dylan larkin",
-      "detected_at": "2026-11-23T14:51:46Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:MTL:kirby dach:2026-11-23",
-      "type": "ACTIVE_REMOVED",
-      "team": "MTL",
-      "player": "Kirby Dach",
-      "player_key": "kirby dach",
-      "detected_at": "2026-11-23T14:51:46Z"
     }
   ]
 }
