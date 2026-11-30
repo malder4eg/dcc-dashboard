@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30 21:52 МСК",
+  "updated": "2026-11-30 22:23 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:52:43 11/30/2026",
+  "report_updated": "19:23:14 11/30/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 719,
-  "ir_count": 82,
+  "ir_count": 84,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -3685,12 +3685,6 @@
           "position": "C"
         },
         {
-          "sweater": 27,
-          "name": "BERKLY CATTON",
-          "name_key": "berkly catton",
-          "position": "C"
-        },
-        {
           "sweater": 28,
           "name": "JOSH MAHURA",
           "name_key": "josh mahura",
@@ -3707,6 +3701,12 @@
           "name": "JOEY DACCORD",
           "name_key": "joey daccord",
           "position": "G"
+        },
+        {
+          "sweater": 38,
+          "name": "JANI NYMAN",
+          "name_key": "jani nyman",
+          "position": "R"
         },
         {
           "sweater": 39,
@@ -3739,6 +3739,12 @@
           "position": "D"
         },
         {
+          "sweater": 57,
+          "name": "JAGGER FIRKUS",
+          "name_key": "jagger firkus",
+          "position": "R"
+        },
+        {
           "sweater": 59,
           "name": "BEN MEYERS",
           "name_key": "ben meyers",
@@ -3763,12 +3769,6 @@
           "position": "R"
         },
         {
-          "sweater": 74,
-          "name": "BOBBY MCMANN",
-          "name_key": "bobby mcmann",
-          "position": "C"
-        },
-        {
           "sweater": 84,
           "name": "KAAPO KAKKO",
           "name_key": "kaapo kakko",
@@ -3790,11 +3790,23 @@
           "ir_date": "2026-10-24"
         },
         {
+          "sweater": 27,
+          "name": "BERKLY CATTON",
+          "name_key": "berkly catton",
+          "position": "C"
+        },
+        {
           "sweater": 31,
           "name": "PHILIPP GRUBAUER",
           "name_key": "philipp grubauer",
           "position": "G",
           "ir_date": "2026-11-28"
+        },
+        {
+          "sweater": 74,
+          "name": "BOBBY MCMANN",
+          "name_key": "bobby mcmann",
+          "position": "C"
         }
       ]
     },
@@ -5120,6 +5132,38 @@
   },
   "events": [
     {
+      "id": "NEW_IR:SEA:berkly catton:2026-11-30",
+      "type": "NEW_IR",
+      "team": "SEA",
+      "player": "Berkly Catton",
+      "player_key": "berkly catton",
+      "detected_at": "2026-11-30T19:23:14Z"
+    },
+    {
+      "id": "NEW_IR:SEA:bobby mcmann:2026-11-30",
+      "type": "NEW_IR",
+      "team": "SEA",
+      "player": "Bobby McMann",
+      "player_key": "bobby mcmann",
+      "detected_at": "2026-11-30T19:23:14Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:SEA:jagger firkus:2026-11-30",
+      "type": "ACTIVE_ADDED",
+      "team": "SEA",
+      "player": "Jagger Firkus",
+      "player_key": "jagger firkus",
+      "detected_at": "2026-11-30T19:23:14Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:SEA:jani nyman:2026-11-30",
+      "type": "ACTIVE_ADDED",
+      "team": "SEA",
+      "player": "Jani Nyman",
+      "player_key": "jani nyman",
+      "detected_at": "2026-11-30T19:23:14Z"
+    },
+    {
       "id": "RETURNED_FROM_IR:MTL:ivan demidov:2026-11-30",
       "type": "RETURNED_FROM_IR",
       "team": "MTL",
@@ -6030,22 +6074,6 @@
       "player": "Filip Gustavsson",
       "player_key": "filip gustavsson",
       "detected_at": "2026-11-23T21:11:49Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:FLA:cole reinhardt:2026-11-23",
-      "type": "ACTIVE_REMOVED",
-      "team": "FLA",
-      "player": "Cole Reinhardt",
-      "player_key": "cole reinhardt",
-      "detected_at": "2026-11-23T19:09:05Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:VAN:cole reinhardt:2026-11-23",
-      "type": "ACTIVE_ADDED",
-      "team": "VAN",
-      "player": "Cole Reinhardt",
-      "player_key": "cole reinhardt",
-      "detected_at": "2026-11-23T19:09:05Z"
     }
   ]
 }
