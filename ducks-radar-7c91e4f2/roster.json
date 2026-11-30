@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-29 21:44 МСК",
+  "updated": "2026-11-30 12:21 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:44:40 11/29/2026",
+  "report_updated": "09:21:21 11/30/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 718,
-  "ir_count": 81,
+  "active_count": 717,
+  "ir_count": 80,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -237,6 +237,12 @@
           "position": "D"
         },
         {
+          "sweater": 44,
+          "name": "JAMES HAGENS",
+          "name_key": "james hagens",
+          "position": "C"
+        },
+        {
           "sweater": 45,
           "name": "JONATHAN ASPIROT",
           "name_key": "jonathan aspirot",
@@ -273,12 +279,6 @@
           "position": "D"
         },
         {
-          "sweater": 81,
-          "name": "MICHAEL EYSSIMONT",
-          "name_key": "michael eyssimont",
-          "position": "C"
-        },
-        {
           "sweater": 84,
           "name": "TANNER JEANNOT",
           "name_key": "tanner jeannot",
@@ -309,15 +309,7 @@
           "position": "C"
         }
       ],
-      "ir": [
-        {
-          "sweater": 44,
-          "name": "JAMES HAGENS",
-          "name_key": "james hagens",
-          "position": "C",
-          "ir_date": "2026-11-07"
-        }
-      ]
+      "ir": []
     },
     "BUF": {
       "name": "Buffalo Sabres",
@@ -3839,12 +3831,6 @@
           "position": "D"
         },
         {
-          "sweater": 26,
-          "name": "NATHAN WALKER",
-          "name_key": "nathan walker",
-          "position": "L"
-        },
-        {
           "sweater": 28,
           "name": "OTTO STENBERG",
           "name_key": "otto stenberg",
@@ -5107,6 +5093,30 @@
   },
   "events": [
     {
+      "id": "RETURNED_FROM_IR:BOS:james hagens:2026-11-30",
+      "type": "RETURNED_FROM_IR",
+      "team": "BOS",
+      "player": "James Hagens",
+      "player_key": "james hagens",
+      "detected_at": "2026-11-30T09:21:22Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:BOS:michael eyssimont:2026-11-30",
+      "type": "ACTIVE_REMOVED",
+      "team": "BOS",
+      "player": "Michael Eyssimont",
+      "player_key": "michael eyssimont",
+      "detected_at": "2026-11-30T09:21:22Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:STL:nathan walker:2026-11-30",
+      "type": "ACTIVE_REMOVED",
+      "team": "STL",
+      "player": "Nathan Walker",
+      "player_key": "nathan walker",
+      "detected_at": "2026-11-30T09:21:22Z"
+    },
+    {
       "id": "ACTIVE_REMOVED:COL:trent miner:2026-11-29",
       "type": "ACTIVE_REMOVED",
       "team": "COL",
@@ -5985,30 +5995,6 @@
       "player": "Kirby Dach",
       "player_key": "kirby dach",
       "detected_at": "2026-11-23T14:51:46Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:CHI:lucas glendening:2026-11-23",
-      "type": "ACTIVE_ADDED",
-      "team": "CHI",
-      "player": "Lucas Glendening",
-      "player_key": "lucas glendening",
-      "detected_at": "2026-11-23T06:26:28Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:CHI:dillon boucher:2026-11-23",
-      "type": "ACTIVE_REMOVED",
-      "team": "CHI",
-      "player": "Dillon Boucher",
-      "player_key": "dillon boucher",
-      "detected_at": "2026-11-23T06:26:28Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:NYR:luke glendening:2026-11-23",
-      "type": "ACTIVE_REMOVED",
-      "team": "NYR",
-      "player": "Luke Glendening",
-      "player_key": "luke glendening",
-      "detected_at": "2026-11-23T06:26:28Z"
     }
   ]
 }
