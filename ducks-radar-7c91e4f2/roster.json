@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30 23:15 МСК",
+  "updated": "2026-12-01 10:38 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "20:15:40 11/30/2026",
+  "report_updated": "07:38:54 12/01/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 719,
@@ -3113,12 +3113,6 @@
           "position": "D"
         },
         {
-          "sweater": 76,
-          "name": "DJIBRIL TOURE",
-          "name_key": "djibril toure",
-          "position": "D"
-        },
-        {
           "sweater": 85,
           "name": "JAKE SANDERSON",
           "name_key": "jake sanderson",
@@ -4398,6 +4392,12 @@
           "position": "D"
         },
         {
+          "sweater": 62,
+          "name": "BEN MCCARTNEY",
+          "name_key": "ben mccartney",
+          "position": "L"
+        },
+        {
           "sweater": 65,
           "name": "YEGOR BORIKOV",
           "name_key": "yegor borikov",
@@ -4428,6 +4428,12 @@
           "position": "C"
         },
         {
+          "sweater": 84,
+          "name": "ARTEM DUDA",
+          "name_key": "artem duda",
+          "position": "D"
+        },
+        {
           "sweater": 92,
           "name": "LOGAN COOLEY",
           "name_key": "logan cooley",
@@ -4437,12 +4443,6 @@
           "sweater": 94,
           "name": "GREGOR BIBER",
           "name_key": "gregor biber",
-          "position": "D"
-        },
-        {
-          "sweater": 98,
-          "name": "MIKHAIL SERGACHEV",
-          "name_key": "mikhail sergachev",
           "position": "D"
         }
       ],
@@ -4476,18 +4476,17 @@
           "ir_date": "2026-11-25"
         },
         {
-          "sweater": 84,
-          "name": "ARTEM DUDA",
-          "name_key": "artem duda",
-          "position": "D",
-          "ir_date": "2026-11-23"
-        },
-        {
           "sweater": 88,
           "name": "NATE SCHMIDT",
           "name_key": "nate schmidt",
           "position": "D",
           "ir_date": "2026-11-11"
+        },
+        {
+          "sweater": 98,
+          "name": "MIKHAIL SERGACHEV",
+          "name_key": "mikhail sergachev",
+          "position": "D"
         }
       ]
     },
@@ -5133,6 +5132,38 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_REMOVED:OTT:djibril toure:2026-12-01",
+      "type": "ACTIVE_REMOVED",
+      "team": "OTT",
+      "player": "Djibril Toure",
+      "player_key": "djibril toure",
+      "detected_at": "2026-12-01T07:38:54Z"
+    },
+    {
+      "id": "NEW_IR:UTA:mikhail sergachev:2026-12-01",
+      "type": "NEW_IR",
+      "team": "UTA",
+      "player": "Mikhail Sergachev",
+      "player_key": "mikhail sergachev",
+      "detected_at": "2026-12-01T07:38:54Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:UTA:artem duda:2026-12-01",
+      "type": "RETURNED_FROM_IR",
+      "team": "UTA",
+      "player": "Artem Duda",
+      "player_key": "artem duda",
+      "detected_at": "2026-12-01T07:38:54Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:UTA:ben mccartney:2026-12-01",
+      "type": "ACTIVE_ADDED",
+      "team": "UTA",
+      "player": "Ben McCartney",
+      "player_key": "ben mccartney",
+      "detected_at": "2026-12-01T07:38:54Z"
+    },
     {
       "id": "NEW_IR:SEA:berkly catton:2026-11-30",
       "type": "NEW_IR",
@@ -6036,46 +6067,6 @@
       "player": "Danil Zhilkin",
       "player_key": "danil zhilkin",
       "detected_at": "2026-11-24T15:58:45Z"
-    },
-    {
-      "id": "NEW_IR:LAK:erik gustafsson:2026-11-23",
-      "type": "NEW_IR",
-      "team": "LAK",
-      "player": "Erik Gustafsson",
-      "player_key": "erik gustafsson",
-      "detected_at": "2026-11-23T22:00:02Z"
-    },
-    {
-      "id": "NEW_IR:UTA:artem duda:2026-11-23",
-      "type": "NEW_IR",
-      "team": "UTA",
-      "player": "Artem Duda",
-      "player_key": "artem duda",
-      "detected_at": "2026-11-23T22:00:02Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:UTA:dylan guenther:2026-11-23",
-      "type": "RETURNED_FROM_IR",
-      "team": "UTA",
-      "player": "Dylan Guenther",
-      "player_key": "dylan guenther",
-      "detected_at": "2026-11-23T22:00:02Z"
-    },
-    {
-      "id": "NEW_IR:MIN:quinn hughes:2026-11-23",
-      "type": "NEW_IR",
-      "team": "MIN",
-      "player": "Quinn Hughes",
-      "player_key": "quinn hughes",
-      "detected_at": "2026-11-23T21:11:49Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:MIN:filip gustavsson:2026-11-23",
-      "type": "ACTIVE_ADDED",
-      "team": "MIN",
-      "player": "Filip Gustavsson",
-      "player_key": "filip gustavsson",
-      "detected_at": "2026-11-23T21:11:49Z"
     }
   ]
 }
