@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02 10:53 МСК",
+  "updated": "2026-12-02 11:03 МСК",
   "method": "Exact normalized full name with canonical NHL/ESPN team aliases and position validation; no surname-only fuzzy joins.",
   "mapped": [
     {
@@ -100,8 +100,8 @@
       "name": "Nick Foligno",
       "nhl_team": "MIN",
       "position": "L",
-      "espn_status": "ONTEAM",
-      "espn_team_id": 18,
+      "espn_status": "WAIVERS",
+      "espn_team_id": 0,
       "espn_pro_team_id": 30,
       "percent_owned": 0.42,
       "method": "exact_normalized_full_name+team+position",
@@ -1521,6 +1521,19 @@
       "espn_team_id": 3,
       "espn_pro_team_id": 10,
       "percent_owned": 59.9,
+      "method": "exact_normalized_full_name+team+position",
+      "confidence": "HIGH"
+    },
+    {
+      "nhl_player_id": 8476878,
+      "espn_player_id": 2968829,
+      "name": "Zemgus Girgensons",
+      "nhl_team": "TBL",
+      "position": "C",
+      "espn_status": "ONTEAM",
+      "espn_team_id": 14,
+      "espn_pro_team_id": 20,
+      "percent_owned": 0.98,
       "method": "exact_normalized_full_name+team+position",
       "confidence": "HIGH"
     },
@@ -4234,8 +4247,8 @@
       "name": "Tanner Jeannot",
       "nhl_team": "BOS",
       "position": "L",
-      "espn_status": "ONTEAM",
-      "espn_team_id": 18,
+      "espn_status": "WAIVERS",
+      "espn_team_id": 0,
       "espn_pro_team_id": 1,
       "percent_owned": 1.16,
       "method": "exact_normalized_full_name+team+position",
@@ -4442,8 +4455,8 @@
       "name": "Casey Mittelstadt",
       "nhl_team": "BOS",
       "position": "C",
-      "espn_status": "ONTEAM",
-      "espn_team_id": 14,
+      "espn_status": "WAIVERS",
+      "espn_team_id": 0,
       "espn_pro_team_id": 1,
       "percent_owned": 4.97,
       "method": "exact_normalized_full_name+team+position",
@@ -5252,6 +5265,19 @@
       "espn_team_id": 0,
       "espn_pro_team_id": 6,
       "percent_owned": 0.26,
+      "method": "exact_normalized_full_name+team+position",
+      "confidence": "HIGH"
+    },
+    {
+      "nhl_player_id": 8480848,
+      "espn_player_id": 4352747,
+      "name": "Ty Dellandrea",
+      "nhl_team": "SJS",
+      "position": "C",
+      "espn_status": "ONTEAM",
+      "espn_team_id": 18,
+      "espn_pro_team_id": 18,
+      "percent_owned": 0.22,
       "method": "exact_normalized_full_name+team+position",
       "confidence": "HIGH"
     },
@@ -6816,6 +6842,19 @@
       "confidence": "HIGH"
     },
     {
+      "nhl_player_id": 8482148,
+      "espn_player_id": 4697405,
+      "name": "Hendrix Lapierre",
+      "nhl_team": "PIT",
+      "position": "C",
+      "espn_status": "ONTEAM",
+      "espn_team_id": 2,
+      "espn_pro_team_id": 16,
+      "percent_owned": 0.32,
+      "method": "exact_normalized_full_name+team+position",
+      "confidence": "HIGH"
+    },
+    {
       "nhl_player_id": 8482149,
       "espn_player_id": 4697392,
       "name": "Cole Perfetti",
@@ -8112,6 +8151,19 @@
       "espn_team_id": 0,
       "espn_pro_team_id": 15,
       "percent_owned": 0.13,
+      "method": "exact_normalized_full_name+team+position",
+      "confidence": "HIGH"
+    },
+    {
+      "nhl_player_id": 8483463,
+      "espn_player_id": 5188510,
+      "name": "Aleksanteri Kaskimaki",
+      "nhl_team": "STL",
+      "position": "C",
+      "espn_status": "ONTEAM",
+      "espn_team_id": 18,
+      "espn_pro_team_id": 19,
+      "percent_owned": 0.1,
       "method": "exact_normalized_full_name+team+position",
       "confidence": "HIGH"
     },
@@ -10074,11 +10126,6 @@
       "reason": "no_exact_name"
     },
     {
-      "nhl_player_id": 8476878,
-      "name": "Zemgus Girgensons",
-      "reason": "no_exact_name"
-    },
-    {
       "nhl_player_id": 8476891,
       "name": "Matthew Grzelcyk",
       "reason": "no_exact_name"
@@ -10126,11 +10173,6 @@
       "reason": "no_exact_name"
     },
     {
-      "nhl_player_id": 8480848,
-      "name": "Ty Dellandrea",
-      "reason": "no_exact_name"
-    },
-    {
       "nhl_player_id": 8480870,
       "name": "Bo Groulx",
       "reason": "ambiguous_or_team_position_mismatch",
@@ -10152,11 +10194,6 @@
       "filtered_count": 0
     },
     {
-      "nhl_player_id": 8482148,
-      "name": "Hendrix Lapierre",
-      "reason": "no_exact_name"
-    },
-    {
       "nhl_player_id": 8482655,
       "name": "J.J. Moser",
       "reason": "no_exact_name"
@@ -10164,11 +10201,6 @@
     {
       "nhl_player_id": 8482737,
       "name": "Zachary Bolduc",
-      "reason": "no_exact_name"
-    },
-    {
-      "nhl_player_id": 8483463,
-      "name": "Aleksanteri Kaskimaki",
       "reason": "no_exact_name"
     },
     {
@@ -10204,8 +10236,8 @@
     }
   ],
   "coverage": {
-    "mapped": 773,
-    "unmatched": 26,
-    "ratio": 0.9675
+    "mapped": 777,
+    "unmatched": 22,
+    "ratio": 0.9725
   }
 }
