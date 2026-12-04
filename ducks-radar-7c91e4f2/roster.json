@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04 19:58 МСК",
+  "updated": "2026-12-04 20:52 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:58:45 12/04/2026",
+  "report_updated": "17:52:41 12/04/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 719,
-  "ir_count": 82,
+  "active_count": 721,
+  "ir_count": 83,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -490,6 +490,12 @@
           "position": "G"
         },
         {
+          "sweater": 6,
+          "name": "RORY KERINS",
+          "name_key": "rory kerins",
+          "position": "C"
+        },
+        {
           "sweater": 11,
           "name": "MIKAEL BACKLUND",
           "name_key": "mikael backlund",
@@ -602,6 +608,12 @@
           "name": "MATVEI GRIDIN",
           "name_key": "matvei gridin",
           "position": "R"
+        },
+        {
+          "sweater": 93,
+          "name": "ALEXANDER NYLANDER",
+          "name_key": "alexander nylander",
+          "position": "L"
         },
         {
           "sweater": 94,
@@ -2486,6 +2498,12 @@
           "position": "D"
         },
         {
+          "sweater": 10,
+          "name": "RILEY TUFTE",
+          "name_key": "riley tufte",
+          "position": "L"
+        },
+        {
           "sweater": 11,
           "name": "STEFAN NOESEN",
           "name_key": "stefan noesen",
@@ -2570,12 +2588,6 @@
           "position": "D"
         },
         {
-          "sweater": 63,
-          "name": "JESPER BRATT",
-          "name_key": "jesper bratt",
-          "position": "L"
-        },
-        {
           "sweater": 70,
           "name": "JESPER BOQVIST",
           "name_key": "jesper boqvist",
@@ -2626,6 +2638,13 @@
           "name_key": "anthony mantha",
           "position": "R",
           "ir_date": "2026-11-11"
+        },
+        {
+          "sweater": 63,
+          "name": "JESPER BRATT",
+          "name_key": "jesper bratt",
+          "position": "L",
+          "ir_date": "2026-12-04"
         }
       ]
     },
@@ -5121,6 +5140,38 @@
   },
   "events": [
     {
+      "id": "ACTIVE_ADDED:CGY:alexander nylander:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "CGY",
+      "player": "Alexander Nylander",
+      "player_key": "alexander nylander",
+      "detected_at": "2026-12-04T17:52:41Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:CGY:rory kerins:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "CGY",
+      "player": "Rory Kerins",
+      "player_key": "rory kerins",
+      "detected_at": "2026-12-04T17:52:41Z"
+    },
+    {
+      "id": "NEW_IR:NJD:jesper bratt:2026-12-04",
+      "type": "NEW_IR",
+      "team": "NJD",
+      "player": "Jesper Bratt",
+      "player_key": "jesper bratt",
+      "detected_at": "2026-12-04T17:52:41Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NJD:riley tufte:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "NJD",
+      "player": "Riley Tufte",
+      "player_key": "riley tufte",
+      "detected_at": "2026-12-04T17:52:41Z"
+    },
+    {
       "id": "ACTIVE_REMOVED:ANA:laurent brossoit:2026-12-04",
       "type": "ACTIVE_REMOVED",
       "team": "ANA",
@@ -5783,70 +5834,6 @@
       "player": "Justin Danforth",
       "player_key": "justin danforth",
       "detected_at": "2026-11-27T19:26:21Z"
-    },
-    {
-      "id": "NEW_IR:ANA:leo carlsson:2026-11-27",
-      "type": "NEW_IR",
-      "team": "ANA",
-      "player": "Leo Carlsson",
-      "player_key": "leo carlsson",
-      "detected_at": "2026-11-27T17:22:34Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:ANA:beckett sennecke:2026-11-27",
-      "type": "RETURNED_FROM_IR",
-      "team": "ANA",
-      "player": "Beckett Sennecke",
-      "player_key": "beckett sennecke",
-      "detected_at": "2026-11-27T17:22:34Z"
-    },
-    {
-      "id": "NEW_IR:CHI:patrick kane:2026-11-27",
-      "type": "NEW_IR",
-      "team": "CHI",
-      "player": "Patrick Kane",
-      "player_key": "patrick kane",
-      "detected_at": "2026-11-27T17:22:34Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:CHI:landon slaggert:2026-11-27",
-      "type": "ACTIVE_ADDED",
-      "team": "CHI",
-      "player": "Landon Slaggert",
-      "player_key": "landon slaggert",
-      "detected_at": "2026-11-27T17:22:34Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:OTT:andre burakovsky:2026-11-27",
-      "type": "RETURNED_FROM_IR",
-      "team": "OTT",
-      "player": "Andre Burakovsky",
-      "player_key": "andre burakovsky",
-      "detected_at": "2026-11-27T17:22:34Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:OTT:hayden hodgson:2026-11-27",
-      "type": "RETURNED_FROM_IR",
-      "team": "OTT",
-      "player": "Hayden Hodgson",
-      "player_key": "hayden hodgson",
-      "detected_at": "2026-11-27T17:22:34Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:OTT:samuel blais:2026-11-27",
-      "type": "ACTIVE_REMOVED",
-      "team": "OTT",
-      "player": "Samuel Blais",
-      "player_key": "samuel blais",
-      "detected_at": "2026-11-27T17:22:34Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:PIT:atley calvert:2026-11-27",
-      "type": "ACTIVE_ADDED",
-      "team": "PIT",
-      "player": "Atley Calvert",
-      "player_key": "atley calvert",
-      "detected_at": "2026-11-27T17:22:34Z"
     }
   ]
 }
