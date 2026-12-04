@@ -462,6 +462,29 @@ def supplement_missing_final_games(
                     expected_away_goals -= 1
                 else:
                     raise ValueError("shootout final score does not have one deciding goal")
+            # Goalies are not ranked as skaters, but their credited goals count
+            # in the team score. Subtract only verified non-shootout PBP goals
+            # by a goalie listed for the scoring side in the official boxscore.
+            goalie_ids = {
+                home_id: {int(p["playerId"]) for p in (sides.get("homeTeam") or {}).get("goalies", [])},
+                away_id: {int(p["playerId"]) for p in (sides.get("awayTeam") or {}).get("goalies", [])},
+            }
+            goalie_goals = defaultdict(int)
+            for event in plays:
+                if event.get("typeDescKey") != "goal":
+                    continue
+                if (event.get("periodDescriptor") or {}).get("periodType") == "SO":
+                    continue
+                details = event.get("details") or {}
+                scorer = details.get("scoringPlayerId")
+                team_id = details.get("eventOwnerTeamId")
+                if scorer is not None and team_id in goalie_ids and int(scorer) in goalie_ids[team_id]:
+                    goalie_goals[team_id] += 1
+            expected_home_goals -= goalie_goals[home_id]
+            expected_away_goals -= goalie_goals[away_id]
+            if goalie_goals[home_id] or goalie_goals[away_id]:
+                print(f"NHL gamecenter goalie goals: game {game_id}, "
+                      f"home={goalie_goals[home_id]}, away={goalie_goals[away_id]}")
             # Do not write partial fallback data if the scoring/faceoff feeds disagree.
             if sum(g["g"] for _, g in game_players if g["team"] == box["homeTeam"]["abbrev"]) != expected_home_goals:
                 raise ValueError("home team skater goals differ from adjusted boxscore")
