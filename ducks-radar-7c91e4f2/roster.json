@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04 18:57 МСК",
+  "updated": "2026-12-04 19:53 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:57:31 12/04/2026",
+  "report_updated": "16:53:52 12/04/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 721,
+  "active_count": 719,
   "ir_count": 82,
   "teams": {
     "ANA": {
@@ -70,12 +70,6 @@
           "name": "JUDD CAULFIELD",
           "name_key": "judd caulfield",
           "position": "R"
-        },
-        {
-          "sweater": 31,
-          "name": "LAURENT BROSSOIT",
-          "name_key": "laurent brossoit",
-          "position": "G"
         },
         {
           "sweater": 33,
@@ -246,12 +240,6 @@
           "sweater": 47,
           "name": "MARK KASTELIC",
           "name_key": "mark kastelic",
-          "position": "C"
-        },
-        {
-          "sweater": 49,
-          "name": "IVAN IVAN",
-          "name_key": "ivan ivan",
           "position": "C"
         },
         {
@@ -517,12 +505,6 @@
           "sweater": 17,
           "name": "YEGOR SHARANGOVICH",
           "name_key": "yegor sharangovich",
-          "position": "C"
-        },
-        {
-          "sweater": 18,
-          "name": "BEN JONES",
-          "name_key": "ben jones",
           "position": "C"
         },
         {
@@ -3428,6 +3410,12 @@
           "position": "C"
         },
         {
+          "sweater": 85,
+          "name": "AVERY HAYES",
+          "name_key": "avery hayes",
+          "position": "R"
+        },
+        {
           "sweater": 87,
           "name": "SIDNEY CROSBY",
           "name_key": "sidney crosby",
@@ -5133,6 +5121,38 @@
   },
   "events": [
     {
+      "id": "ACTIVE_REMOVED:ANA:laurent brossoit:2026-12-04",
+      "type": "ACTIVE_REMOVED",
+      "team": "ANA",
+      "player": "Laurent Brossoit",
+      "player_key": "laurent brossoit",
+      "detected_at": "2026-12-04T16:53:52Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:BOS:ivan ivan:2026-12-04",
+      "type": "ACTIVE_REMOVED",
+      "team": "BOS",
+      "player": "Ivan Ivan",
+      "player_key": "ivan ivan",
+      "detected_at": "2026-12-04T16:53:52Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:CGY:ben jones:2026-12-04",
+      "type": "ACTIVE_REMOVED",
+      "team": "CGY",
+      "player": "Ben Jones",
+      "player_key": "ben jones",
+      "detected_at": "2026-12-04T16:53:52Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:PIT:avery hayes:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "PIT",
+      "player": "Avery Hayes",
+      "player_key": "avery hayes",
+      "detected_at": "2026-12-04T16:53:52Z"
+    },
+    {
       "id": "ACTIVE_ADDED:BOS:ivan ivan:2026-12-04",
       "type": "ACTIVE_ADDED",
       "team": "BOS",
@@ -5827,134 +5847,6 @@
       "player": "Atley Calvert",
       "player_key": "atley calvert",
       "detected_at": "2026-11-27T17:22:34Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:CHI:dillon boucher:2026-11-27",
-      "type": "ACTIVE_ADDED",
-      "team": "CHI",
-      "player": "Dillon Boucher",
-      "player_key": "dillon boucher",
-      "detected_at": "2026-11-27T16:44:56Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:OTT:tyler boucher:2026-11-27",
-      "type": "ACTIVE_REMOVED",
-      "team": "OTT",
-      "player": "Tyler Boucher",
-      "player_key": "tyler boucher",
-      "detected_at": "2026-11-27T16:44:56Z"
-    },
-    {
-      "id": "NEW_IR:TBL:pontus holmberg:2026-11-27",
-      "type": "NEW_IR",
-      "team": "TBL",
-      "player": "Pontus Holmberg",
-      "player_key": "pontus holmberg",
-      "detected_at": "2026-11-27T16:44:56Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:CHI:dominic toninato:2026-11-27",
-      "type": "ACTIVE_REMOVED",
-      "team": "CHI",
-      "player": "Dominic Toninato",
-      "player_key": "dominic toninato",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NJD:anton silaev:2026-11-27",
-      "type": "ACTIVE_ADDED",
-      "team": "NJD",
-      "player": "Anton Silaev",
-      "player_key": "anton silaev",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NJD:david rittich:2026-11-27",
-      "type": "ACTIVE_ADDED",
-      "team": "NJD",
-      "player": "David Rittich",
-      "player_key": "david rittich",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:NJD:lenni hameenaho:2026-11-27",
-      "type": "ACTIVE_REMOVED",
-      "team": "NJD",
-      "player": "Lenni Hameenaho",
-      "player_key": "lenni hameenaho",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "NEW_IR:STL:jimmy snuggerud:2026-11-27",
-      "type": "NEW_IR",
-      "team": "STL",
-      "player": "Jimmy Snuggerud",
-      "player_key": "jimmy snuggerud",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:STL:connor mcmichael:2026-11-27",
-      "type": "RETURNED_FROM_IR",
-      "team": "STL",
-      "player": "Connor McMichael",
-      "player_key": "connor mcmichael",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:TOR:colton sissons:2026-11-27",
-      "type": "RETURNED_FROM_IR",
-      "team": "TOR",
-      "player": "Colton Sissons",
-      "player_key": "colton sissons",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:TOR:kirill marchenko:2026-11-27",
-      "type": "RETURNED_FROM_IR",
-      "team": "TOR",
-      "player": "Kirill Marchenko",
-      "player_key": "kirill marchenko",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:TOR:artur akhtyamov:2026-11-27",
-      "type": "ACTIVE_REMOVED",
-      "team": "TOR",
-      "player": "Artur Akhtyamov",
-      "player_key": "artur akhtyamov",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "NEW_IR:WSH:jordan kyrou:2026-11-27",
-      "type": "NEW_IR",
-      "team": "WSH",
-      "player": "Jordan Kyrou",
-      "player_key": "jordan kyrou",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:WSH:vincent desharnais:2026-11-27",
-      "type": "RETURNED_FROM_IR",
-      "team": "WSH",
-      "player": "Vincent Desharnais",
-      "player_key": "vincent desharnais",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:WSH:clay stevenson:2026-11-27",
-      "type": "ACTIVE_ADDED",
-      "team": "WSH",
-      "player": "Clay Stevenson",
-      "player_key": "clay stevenson",
-      "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:WSH:justin holl:2026-11-27",
-      "type": "ACTIVE_REMOVED",
-      "team": "WSH",
-      "player": "Justin Holl",
-      "player_key": "justin holl",
-      "detected_at": "2026-11-27T16:27:43Z"
     }
   ]
 }
