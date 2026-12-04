@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03 15:41 МСК",
+  "updated": "2026-12-04 11:37 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "12:41:28 12/03/2026",
+  "report_updated": "08:37:53 12/04/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 718,
-  "ir_count": 83,
+  "active_count": 721,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -246,6 +246,12 @@
           "sweater": 47,
           "name": "MARK KASTELIC",
           "name_key": "mark kastelic",
+          "position": "C"
+        },
+        {
+          "sweater": 49,
+          "name": "IVAN IVAN",
+          "name_key": "ivan ivan",
           "position": "C"
         },
         {
@@ -578,12 +584,6 @@
           "name": "JACOB MIDDLETON",
           "name_key": "jacob middleton",
           "position": "D"
-        },
-        {
-          "sweater": 61,
-          "name": "AYDAR SUNIEV",
-          "name_key": "aydar suniev",
-          "position": "L"
         },
         {
           "sweater": 71,
@@ -2084,12 +2084,6 @@
           "position": "L"
         },
         {
-          "sweater": 22,
-          "name": "DANILA YUROV",
-          "name_key": "danila yurov",
-          "position": "R"
-        },
-        {
           "sweater": 24,
           "name": "ZACH BOGOSIAN",
           "name_key": "zach bogosian",
@@ -2124,6 +2118,12 @@
           "name": "RYAN HARTMAN",
           "name_key": "ryan hartman",
           "position": "R"
+        },
+        {
+          "sweater": 43,
+          "name": "QUINN HUGHES",
+          "name_key": "quinn hughes",
+          "position": "D"
         },
         {
           "sweater": 46,
@@ -2177,11 +2177,11 @@
           "ir_date": "2026-11-16"
         },
         {
-          "sweater": 43,
-          "name": "QUINN HUGHES",
-          "name_key": "quinn hughes",
-          "position": "D",
-          "ir_date": "2026-11-23"
+          "sweater": 22,
+          "name": "DANILA YUROV",
+          "name_key": "danila yurov",
+          "position": "R",
+          "ir_date": "2026-12-03"
         }
       ]
     },
@@ -2877,6 +2877,12 @@
           "position": "L"
         },
         {
+          "sweater": 25,
+          "name": "ANTON BLIDH",
+          "name_key": "anton blidh",
+          "position": "L"
+        },
+        {
           "sweater": 26,
           "name": "MARCUS PETTERSSON",
           "name_key": "marcus pettersson",
@@ -3082,6 +3088,12 @@
           "position": "G"
         },
         {
+          "sweater": 37,
+          "name": "WARREN FOEGELE",
+          "name_key": "warren foegele",
+          "position": "L"
+        },
+        {
           "sweater": 42,
           "name": "HAYDEN HODGSON",
           "name_key": "hayden hodgson",
@@ -3131,13 +3143,6 @@
           "name_key": "william eklund",
           "position": "L",
           "ir_date": "2026-10-10"
-        },
-        {
-          "sweater": 37,
-          "name": "WARREN FOEGELE",
-          "name_key": "warren foegele",
-          "position": "L",
-          "ir_date": "2026-10-30"
         }
       ]
     },
@@ -3227,6 +3232,12 @@
           "name": "JOSEPH WOLL",
           "name_key": "joseph woll",
           "position": "G"
+        },
+        {
+          "sweater": 54,
+          "name": "COLE KNUBLE",
+          "name_key": "cole knuble",
+          "position": "R"
         },
         {
           "sweater": 55,
@@ -4058,12 +4069,6 @@
           "position": "D"
         },
         {
-          "sweater": 80,
-          "name": "NICHOLAS ABRUZZESE",
-          "name_key": "nicholas abruzzese",
-          "position": "C"
-        },
-        {
           "sweater": 86,
           "name": "NIKITA KUCHEROV",
           "name_key": "nikita kucherov",
@@ -4410,6 +4415,12 @@
           "position": "L"
         },
         {
+          "sweater": 75,
+          "name": "TOMAS LAVOIE",
+          "name_key": "tomas lavoie",
+          "position": "D"
+        },
+        {
           "sweater": 82,
           "name": "KEVIN STENLUND",
           "name_key": "kevin stenlund",
@@ -4426,12 +4437,6 @@
           "name": "LOGAN COOLEY",
           "name_key": "logan cooley",
           "position": "C"
-        },
-        {
-          "sweater": 94,
-          "name": "GREGOR BIBER",
-          "name_key": "gregor biber",
-          "position": "D"
         }
       ],
       "ir": [
@@ -4686,6 +4691,12 @@
           "name": "JACK EICHEL",
           "name_key": "jack eichel",
           "position": "C"
+        },
+        {
+          "sweater": 10,
+          "name": "ALEXANDER HOLTZ",
+          "name_key": "alexander holtz",
+          "position": "R"
         },
         {
           "sweater": 17,
@@ -5121,6 +5132,94 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:BOS:ivan ivan:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "BOS",
+      "player": "Ivan Ivan",
+      "player_key": "ivan ivan",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:CGY:aydar suniev:2026-12-04",
+      "type": "ACTIVE_REMOVED",
+      "team": "CGY",
+      "player": "Aydar Suniev",
+      "player_key": "aydar suniev",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "NEW_IR:MIN:danila yurov:2026-12-04",
+      "type": "NEW_IR",
+      "team": "MIN",
+      "player": "Danila Yurov",
+      "player_key": "danila yurov",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:MIN:quinn hughes:2026-12-04",
+      "type": "RETURNED_FROM_IR",
+      "team": "MIN",
+      "player": "Quinn Hughes",
+      "player_key": "quinn hughes",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NYR:anton blidh:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "NYR",
+      "player": "Anton Blidh",
+      "player_key": "anton blidh",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:OTT:warren foegele:2026-12-04",
+      "type": "RETURNED_FROM_IR",
+      "team": "OTT",
+      "player": "Warren Foegele",
+      "player_key": "warren foegele",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:PHI:cole knuble:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "PHI",
+      "player": "Cole Knuble",
+      "player_key": "cole knuble",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:TBL:nicholas abruzzese:2026-12-04",
+      "type": "ACTIVE_REMOVED",
+      "team": "TBL",
+      "player": "Nicholas Abruzzese",
+      "player_key": "nicholas abruzzese",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:UTA:tomas lavoie:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "UTA",
+      "player": "Tomas Lavoie",
+      "player_key": "tomas lavoie",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:UTA:gregor biber:2026-12-04",
+      "type": "ACTIVE_REMOVED",
+      "team": "UTA",
+      "player": "Gregor Biber",
+      "player_key": "gregor biber",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:VGK:alexander holtz:2026-12-04",
+      "type": "ACTIVE_ADDED",
+      "team": "VGK",
+      "player": "Alexander Holtz",
+      "player_key": "alexander holtz",
+      "detected_at": "2026-12-04T08:37:53Z"
+    },
     {
       "id": "NEW_IR:DAL:radek faksa:2026-12-03",
       "type": "NEW_IR",
@@ -5856,94 +5955,6 @@
       "player": "Justin Holl",
       "player_key": "justin holl",
       "detected_at": "2026-11-27T16:27:43Z"
-    },
-    {
-      "id": "NEW_IR:COL:gavin brindley:2026-11-26",
-      "type": "NEW_IR",
-      "team": "COL",
-      "player": "Gavin Brindley",
-      "player_key": "gavin brindley",
-      "detected_at": "2026-11-26T17:39:51Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:COL:taylor makar:2026-11-26",
-      "type": "ACTIVE_ADDED",
-      "team": "COL",
-      "player": "Taylor Makar",
-      "player_key": "taylor makar",
-      "detected_at": "2026-11-26T17:39:51Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:SJS:cam lund:2026-11-26",
-      "type": "ACTIVE_ADDED",
-      "team": "SJS",
-      "player": "Cam Lund",
-      "player_key": "cam lund",
-      "detected_at": "2026-11-26T17:39:51Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:SJS:luca cagnoni:2026-11-26",
-      "type": "ACTIVE_ADDED",
-      "team": "SJS",
-      "player": "Luca Cagnoni",
-      "player_key": "luca cagnoni",
-      "detected_at": "2026-11-26T17:39:51Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:SJS:brett leason:2026-11-26",
-      "type": "ACTIVE_REMOVED",
-      "team": "SJS",
-      "player": "Brett Leason",
-      "player_key": "brett leason",
-      "detected_at": "2026-11-26T17:39:51Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:SJS:libor hajek:2026-11-26",
-      "type": "ACTIVE_REMOVED",
-      "team": "SJS",
-      "player": "Libor Hajek",
-      "player_key": "libor hajek",
-      "detected_at": "2026-11-26T17:39:51Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NYR:juuso parssinen:2026-11-26",
-      "type": "ACTIVE_ADDED",
-      "team": "NYR",
-      "player": "Juuso Parssinen",
-      "player_key": "juuso parssinen",
-      "detected_at": "2026-11-26T16:59:09Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:UTA:yegor borikov:2026-11-26",
-      "type": "ACTIVE_ADDED",
-      "team": "UTA",
-      "player": "Yegor Borikov",
-      "player_key": "yegor borikov",
-      "detected_at": "2026-11-26T16:59:09Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:UTA:ben mccartney:2026-11-26",
-      "type": "ACTIVE_REMOVED",
-      "team": "UTA",
-      "player": "Ben McCartney",
-      "player_key": "ben mccartney",
-      "detected_at": "2026-11-26T16:59:09Z"
-    },
-    {
-      "id": "NEW_IR:NYR:gabe perreault:2026-11-26",
-      "type": "NEW_IR",
-      "team": "NYR",
-      "player": "Gabe Perreault",
-      "player_key": "gabe perreault",
-      "detected_at": "2026-11-26T16:41:42Z"
-    },
-    {
-      "id": "NEW_IR:PIT:egor chinakhov:2026-11-26",
-      "type": "NEW_IR",
-      "team": "PIT",
-      "player": "Egor Chinakhov",
-      "player_key": "egor chinakhov",
-      "detected_at": "2026-11-26T15:27:41Z"
     }
   ]
 }
