@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04 22:12 МСК",
+  "updated": "2026-12-05 10:13 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "19:12:12 12/04/2026",
+  "report_updated": "07:13:10 12/05/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 720,
-  "ir_count": 83,
+  "active_count": 721,
+  "ir_count": 81,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -132,6 +132,12 @@
           "position": "R"
         },
         {
+          "sweater": 91,
+          "name": "LEO CARLSSON",
+          "name_key": "leo carlsson",
+          "position": "C"
+        },
+        {
           "sweater": 95,
           "name": "ROGER MCQUEEN",
           "name_key": "roger mcqueen",
@@ -151,13 +157,6 @@
           "name_key": "a j greer",
           "position": "L",
           "ir_date": "2026-11-02"
-        },
-        {
-          "sweater": 91,
-          "name": "LEO CARLSSON",
-          "name_key": "leo carlsson",
-          "position": "C",
-          "ir_date": "2026-11-27"
         }
       ]
     },
@@ -1538,12 +1537,6 @@
           "sweater": 72,
           "name": "JUSTIN FAULK",
           "name_key": "justin faulk",
-          "position": "D"
-        },
-        {
-          "sweater": 78,
-          "name": "JACOB BRYSON",
-          "name_key": "jacob bryson",
           "position": "D"
         },
         {
@@ -3560,6 +3553,12 @@
           "position": "D"
         },
         {
+          "sweater": 44,
+          "name": "KIEFER SHERWOOD",
+          "name_key": "kiefer sherwood",
+          "position": "L"
+        },
+        {
           "sweater": 46,
           "name": "CAM LUND",
           "name_key": "cam lund",
@@ -3615,13 +3614,6 @@
           "name_key": "logan couture",
           "position": "C",
           "ir_date": "2024-02-19"
-        },
-        {
-          "sweater": 44,
-          "name": "KIEFER SHERWOOD",
-          "name_key": "kiefer sherwood",
-          "position": "L",
-          "ir_date": "2026-11-23"
         },
         {
           "sweater": 92,
@@ -5134,6 +5126,30 @@
   },
   "events": [
     {
+      "id": "RETURNED_FROM_IR:ANA:leo carlsson:2026-12-05",
+      "type": "RETURNED_FROM_IR",
+      "team": "ANA",
+      "player": "Leo Carlsson",
+      "player_key": "leo carlsson",
+      "detected_at": "2026-12-05T07:13:10Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:DET:jacob bryson:2026-12-05",
+      "type": "ACTIVE_REMOVED",
+      "team": "DET",
+      "player": "Jacob Bryson",
+      "player_key": "jacob bryson",
+      "detected_at": "2026-12-05T07:13:10Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:SJS:kiefer sherwood:2026-12-05",
+      "type": "RETURNED_FROM_IR",
+      "team": "SJS",
+      "player": "Kiefer Sherwood",
+      "player_key": "kiefer sherwood",
+      "detected_at": "2026-12-05T07:13:10Z"
+    },
+    {
       "id": "ACTIVE_REMOVED:SJS:eric pohlkamp:2026-12-04",
       "type": "ACTIVE_REMOVED",
       "team": "SJS",
@@ -5796,46 +5812,6 @@
       "player": "Jacob Bernard-Docker",
       "player_key": "jacob bernard docker",
       "detected_at": "2026-11-28T15:37:46Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:BUF:conor sheary:2026-11-28",
-      "type": "ACTIVE_ADDED",
-      "team": "BUF",
-      "player": "Conor Sheary",
-      "player_key": "conor sheary",
-      "detected_at": "2026-11-28T06:11:55Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:NJD:david rittich:2026-11-28",
-      "type": "ACTIVE_REMOVED",
-      "team": "NJD",
-      "player": "David Rittich",
-      "player_key": "david rittich",
-      "detected_at": "2026-11-28T06:11:55Z"
-    },
-    {
-      "id": "NEW_IR:BUF:noah ostlund:2026-11-27",
-      "type": "NEW_IR",
-      "team": "BUF",
-      "player": "Noah Ostlund",
-      "player_key": "noah ostlund",
-      "detected_at": "2026-11-27T19:26:21Z"
-    },
-    {
-      "id": "NEW_IR:BUF:tyson kozak:2026-11-27",
-      "type": "NEW_IR",
-      "team": "BUF",
-      "player": "Tyson Kozak",
-      "player_key": "tyson kozak",
-      "detected_at": "2026-11-27T19:26:21Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:BUF:justin danforth:2026-11-27",
-      "type": "RETURNED_FROM_IR",
-      "team": "BUF",
-      "player": "Justin Danforth",
-      "player_key": "justin danforth",
-      "detected_at": "2026-11-27T19:26:21Z"
     }
   ]
 }
