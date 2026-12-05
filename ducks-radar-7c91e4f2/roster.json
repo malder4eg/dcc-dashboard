@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05 18:43 МСК",
+  "updated": "2026-12-05 19:15 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:43:20 12/05/2026",
+  "report_updated": "16:15:50 12/05/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 721,
-  "ir_count": 82,
+  "active_count": 722,
+  "ir_count": 83,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -1614,12 +1614,6 @@
           "position": "C"
         },
         {
-          "sweater": 18,
-          "name": "ZACH HYMAN",
-          "name_key": "zach hyman",
-          "position": "L"
-        },
-        {
           "sweater": 21,
           "name": "MATHIEU JOSEPH",
           "name_key": "mathieu joseph",
@@ -1723,6 +1717,13 @@
           "name_key": "mattias janmark",
           "position": "C",
           "ir_date": "2026-03-02"
+        },
+        {
+          "sweater": 18,
+          "name": "ZACH HYMAN",
+          "name_key": "zach hyman",
+          "position": "L",
+          "ir_date": "2026-12-05"
         },
         {
           "sweater": 19,
@@ -3978,6 +3979,12 @@
           "position": "C"
         },
         {
+          "sweater": 22,
+          "name": "JAKOB PELLETIER",
+          "name_key": "jakob pelletier",
+          "position": "L"
+        },
+        {
           "sweater": 23,
           "name": "SAM O'REILLY",
           "name_key": "sam o reilly",
@@ -4030,6 +4037,12 @@
           "name": "CHARLE-EDOUARD D'ASTOUS",
           "name_key": "charle edouard d astous",
           "position": "D"
+        },
+        {
+          "sweater": 53,
+          "name": "DYLAN DUKE",
+          "name_key": "dylan duke",
+          "position": "L"
         },
         {
           "sweater": 59,
@@ -4104,7 +4117,8 @@
           "sweater": 38,
           "name": "BRANDON HAGEL",
           "name_key": "brandon hagel",
-          "position": "L"
+          "position": "L",
+          "ir_date": "2026-12-05"
         },
         {
           "sweater": 77,
@@ -5132,6 +5146,30 @@
   },
   "events": [
     {
+      "id": "NEW_IR:EDM:zach hyman:2026-12-05",
+      "type": "NEW_IR",
+      "team": "EDM",
+      "player": "Zach Hyman",
+      "player_key": "zach hyman",
+      "detected_at": "2026-12-05T16:15:50Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TBL:dylan duke:2026-12-05",
+      "type": "ACTIVE_ADDED",
+      "team": "TBL",
+      "player": "Dylan Duke",
+      "player_key": "dylan duke",
+      "detected_at": "2026-12-05T16:15:50Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TBL:jakob pelletier:2026-12-05",
+      "type": "ACTIVE_ADDED",
+      "team": "TBL",
+      "player": "Jakob Pelletier",
+      "player_key": "jakob pelletier",
+      "detected_at": "2026-12-05T16:15:50Z"
+    },
+    {
       "id": "ACTIVE_REMOVED:ANA:roger mcqueen:2026-12-05",
       "type": "ACTIVE_REMOVED",
       "team": "ANA",
@@ -5818,54 +5856,6 @@
       "player": "Chase Wouters",
       "player_key": "chase wouters",
       "detected_at": "2026-11-28T16:48:37Z"
-    },
-    {
-      "id": "NEW_IR:VAN:elias pettersson:2026-11-28",
-      "type": "NEW_IR",
-      "team": "VAN",
-      "player": "Elias Pettersson",
-      "player_key": "elias pettersson",
-      "detected_at": "2026-11-28T16:11:33Z"
-    },
-    {
-      "id": "NEW_IR:COL:nathan mackinnon:2026-11-28",
-      "type": "NEW_IR",
-      "team": "COL",
-      "player": "Nathan MacKinnon",
-      "player_key": "nathan mackinnon",
-      "detected_at": "2026-11-28T16:05:30Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:COL:trent miner:2026-11-28",
-      "type": "ACTIVE_ADDED",
-      "team": "COL",
-      "player": "Trent Miner",
-      "player_key": "trent miner",
-      "detected_at": "2026-11-28T16:05:30Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:TBL:lucas mercuri:2026-11-28",
-      "type": "ACTIVE_ADDED",
-      "team": "TBL",
-      "player": "Lucas Mercuri",
-      "player_key": "lucas mercuri",
-      "detected_at": "2026-11-28T16:05:30Z"
-    },
-    {
-      "id": "NEW_IR:TOR:chris tanev:2026-11-28",
-      "type": "NEW_IR",
-      "team": "TOR",
-      "player": "Chris Tanev",
-      "player_key": "chris tanev",
-      "detected_at": "2026-11-28T16:05:30Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:TOR:nick blankenburg:2026-11-28",
-      "type": "RETURNED_FROM_IR",
-      "team": "TOR",
-      "player": "Nick Blankenburg",
-      "player_key": "nick blankenburg",
-      "detected_at": "2026-11-28T16:05:30Z"
     }
   ]
 }
