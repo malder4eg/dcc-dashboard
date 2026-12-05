@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05 17:29 МСК",
+  "updated": "2026-12-05 18:26 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "14:29:49 12/05/2026",
+  "report_updated": "15:26:34 12/05/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 721,
-  "ir_count": 81,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -1456,12 +1456,6 @@
           "position": "D"
         },
         {
-          "sweater": 22,
-          "name": "MASON APPLETON",
-          "name_key": "mason appleton",
-          "position": "C"
-        },
-        {
           "sweater": 23,
           "name": "LUCAS RAYMOND",
           "name_key": "lucas raymond",
@@ -1477,6 +1471,12 @@
           "sweater": 27,
           "name": "MICHAEL RASMUSSEN",
           "name_key": "michael rasmussen",
+          "position": "C"
+        },
+        {
+          "sweater": 29,
+          "name": "NATE DANIELSON",
+          "name_key": "nate danielson",
           "position": "C"
         },
         {
@@ -1559,6 +1559,13 @@
         }
       ],
       "ir": [
+        {
+          "sweater": 22,
+          "name": "MASON APPLETON",
+          "name_key": "mason appleton",
+          "position": "C",
+          "ir_date": "2026-12-04"
+        },
         {
           "sweater": 32,
           "name": "SAMUEL MONTEMBEAULT",
@@ -2395,12 +2402,6 @@
           "position": "D"
         },
         {
-          "sweater": 46,
-          "name": "ILYA LYUBUSHKIN",
-          "name_key": "ilya lyubushkin",
-          "position": "D"
-        },
-        {
           "sweater": 48,
           "name": "NICK PERBIX",
           "name_key": "nick perbix",
@@ -2429,6 +2430,12 @@
           "name": "ROMAN JOSI",
           "name_key": "roman josi",
           "position": "D"
+        },
+        {
+          "sweater": 62,
+          "name": "NINO NIEDERREITER",
+          "name_key": "nino niederreiter",
+          "position": "R"
         },
         {
           "sweater": 74,
@@ -5045,6 +5052,12 @@
           "position": "L"
         },
         {
+          "sweater": 46,
+          "name": "ILYA LYUBUSHKIN",
+          "name_key": "ilya lyubushkin",
+          "position": "D"
+        },
+        {
           "sweater": 54,
           "name": "DYLAN SAMBERG",
           "name_key": "dylan samberg",
@@ -5067,12 +5080,6 @@
           "name": "VIGGO BJÖRCK",
           "name_key": "viggo bjorck",
           "position": "C"
-        },
-        {
-          "sweater": 62,
-          "name": "NINO NIEDERREITER",
-          "name_key": "nino niederreiter",
-          "position": "R"
         },
         {
           "sweater": 74,
@@ -5125,6 +5132,54 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:DET:mason appleton:2026-12-05",
+      "type": "NEW_IR",
+      "team": "DET",
+      "player": "Mason Appleton",
+      "player_key": "mason appleton",
+      "detected_at": "2026-12-05T15:26:34Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:DET:nate danielson:2026-12-05",
+      "type": "ACTIVE_ADDED",
+      "team": "DET",
+      "player": "Nate Danielson",
+      "player_key": "nate danielson",
+      "detected_at": "2026-12-05T15:26:34Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NSH:nino niederreiter:2026-12-05",
+      "type": "ACTIVE_ADDED",
+      "team": "NSH",
+      "player": "Nino Niederreiter",
+      "player_key": "nino niederreiter",
+      "detected_at": "2026-12-05T15:26:34Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NSH:ilya lyubushkin:2026-12-05",
+      "type": "ACTIVE_REMOVED",
+      "team": "NSH",
+      "player": "Ilya Lyubushkin",
+      "player_key": "ilya lyubushkin",
+      "detected_at": "2026-12-05T15:26:34Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:WPG:ilya lyubushkin:2026-12-05",
+      "type": "ACTIVE_ADDED",
+      "team": "WPG",
+      "player": "Ilya Lyubushkin",
+      "player_key": "ilya lyubushkin",
+      "detected_at": "2026-12-05T15:26:34Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:WPG:nino niederreiter:2026-12-05",
+      "type": "ACTIVE_REMOVED",
+      "team": "WPG",
+      "player": "Nino Niederreiter",
+      "player_key": "nino niederreiter",
+      "detected_at": "2026-12-05T15:26:34Z"
+    },
     {
       "id": "RETURNED_FROM_IR:ANA:leo carlsson:2026-12-05",
       "type": "RETURNED_FROM_IR",
