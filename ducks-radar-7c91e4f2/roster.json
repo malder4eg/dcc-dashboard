@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05 20:12 МСК",
+  "updated": "2026-12-05 20:53 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "17:12:17 12/05/2026",
+  "report_updated": "17:53:52 12/05/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 723,
-  "ir_count": 83,
+  "active_count": 724,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -272,6 +272,12 @@
           "position": "L"
         },
         {
+          "sweater": 88,
+          "name": "DAVID PASTRNAK",
+          "name_key": "david pastrnak",
+          "position": "R"
+        },
+        {
           "sweater": 91,
           "name": "NIKITA ZADOROV",
           "name_key": "nikita zadorov",
@@ -296,13 +302,6 @@
           "name": "ELIAS LINDHOLM",
           "name_key": "elias lindholm",
           "position": "C",
-          "ir_date": "2026-11-30"
-        },
-        {
-          "sweater": 88,
-          "name": "DAVID PASTRNAK",
-          "name_key": "david pastrnak",
-          "position": "R",
           "ir_date": "2026-11-30"
         }
       ]
@@ -2860,12 +2859,6 @@
           "position": "C"
         },
         {
-          "sweater": 16,
-          "name": "PAVEL DOROFEYEV",
-          "name_key": "pavel dorofeyev",
-          "position": "R"
-        },
-        {
           "sweater": 17,
           "name": "EELI TOLVANEN",
           "name_key": "eeli tolvanen",
@@ -2969,6 +2962,12 @@
           "name_key": "alberts smits",
           "position": "D",
           "ir_date": "2026-11-10"
+        },
+        {
+          "sweater": 16,
+          "name": "PAVEL DOROFEYEV",
+          "name_key": "pavel dorofeyev",
+          "position": "R"
         },
         {
           "sweater": 28,
@@ -5035,6 +5034,12 @@
           "position": "D"
         },
         {
+          "sweater": 27,
+          "name": "ISAK ROSÉN",
+          "name_key": "isak rosen",
+          "position": "R"
+        },
+        {
           "sweater": 29,
           "name": "BRAYDEN YAGER",
           "name_key": "brayden yager",
@@ -5139,18 +5144,35 @@
           "name_key": "vladislav namestnikov",
           "position": "C",
           "ir_date": "2026-10-23"
-        },
-        {
-          "sweater": 27,
-          "name": "ISAK ROSÉN",
-          "name_key": "isak rosen",
-          "position": "R",
-          "ir_date": "2026-11-16"
         }
       ]
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:BOS:david pastrnak:2026-12-05",
+      "type": "RETURNED_FROM_IR",
+      "team": "BOS",
+      "player": "David Pastrnak",
+      "player_key": "david pastrnak",
+      "detected_at": "2026-12-05T17:53:52Z"
+    },
+    {
+      "id": "NEW_IR:NYR:pavel dorofeyev:2026-12-05",
+      "type": "NEW_IR",
+      "team": "NYR",
+      "player": "Pavel Dorofeyev",
+      "player_key": "pavel dorofeyev",
+      "detected_at": "2026-12-05T17:53:52Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:WPG:isak rosen:2026-12-05",
+      "type": "RETURNED_FROM_IR",
+      "team": "WPG",
+      "player": "Isak Rosén",
+      "player_key": "isak rosen",
+      "detected_at": "2026-12-05T17:53:52Z"
+    },
     {
       "id": "ACTIVE_ADDED:EDM:viljami marjala:2026-12-05",
       "type": "ACTIVE_ADDED",
@@ -5846,22 +5868,6 @@
       "player": "Isaac Howard",
       "player_key": "isaac howard",
       "detected_at": "2026-11-29T08:20:15Z"
-    },
-    {
-      "id": "NEW_IR:SEA:philipp grubauer:2026-11-28",
-      "type": "NEW_IR",
-      "team": "SEA",
-      "player": "Philipp Grubauer",
-      "player_key": "philipp grubauer",
-      "detected_at": "2026-11-28T17:28:44Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:SEA:nikke kokko:2026-11-28",
-      "type": "ACTIVE_ADDED",
-      "team": "SEA",
-      "player": "Nikke Kokko",
-      "player_key": "nikke kokko",
-      "detected_at": "2026-11-28T17:28:44Z"
     }
   ]
 }
