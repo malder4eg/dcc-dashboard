@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05 18:26 МСК",
+  "updated": "2026-12-05 18:43 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:26:34 12/05/2026",
+  "report_updated": "15:43:20 12/05/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 721,
@@ -135,12 +135,6 @@
           "sweater": 91,
           "name": "LEO CARLSSON",
           "name_key": "leo carlsson",
-          "position": "C"
-        },
-        {
-          "sweater": 95,
-          "name": "ROGER MCQUEEN",
-          "name_key": "roger mcqueen",
           "position": "C"
         },
         {
@@ -1018,6 +1012,12 @@
           "position": "D"
         },
         {
+          "sweater": 30,
+          "name": "ILYA NABOKOV",
+          "name_key": "ilya nabokov",
+          "position": "G"
+        },
+        {
           "sweater": 34,
           "name": "ADAM BECKMAN",
           "name_key": "adam beckman",
@@ -1214,6 +1214,12 @@
           "position": "L"
         },
         {
+          "sweater": 83,
+          "name": "CONOR GARLAND",
+          "name_key": "conor garland",
+          "position": "R"
+        },
+        {
           "sweater": 89,
           "name": "MATTHEW KNIES",
           "name_key": "matthew knies",
@@ -1251,13 +1257,6 @@
           "name_key": "mathieu olivier",
           "position": "R",
           "ir_date": "2026-11-24"
-        },
-        {
-          "sweater": 83,
-          "name": "CONOR GARLAND",
-          "name_key": "conor garland",
-          "position": "R",
-          "ir_date": "2026-11-13"
         }
       ]
     },
@@ -4021,12 +4020,6 @@
           "position": "C"
         },
         {
-          "sweater": 38,
-          "name": "BRANDON HAGEL",
-          "name_key": "brandon hagel",
-          "position": "L"
-        },
-        {
           "sweater": 49,
           "name": "SCOTT SABOURIN",
           "name_key": "scott sabourin",
@@ -4106,6 +4099,12 @@
           "name_key": "pontus holmberg",
           "position": "R",
           "ir_date": "2026-11-27"
+        },
+        {
+          "sweater": 38,
+          "name": "BRANDON HAGEL",
+          "name_key": "brandon hagel",
+          "position": "L"
         },
         {
           "sweater": 77,
@@ -5133,6 +5132,38 @@
   },
   "events": [
     {
+      "id": "ACTIVE_REMOVED:ANA:roger mcqueen:2026-12-05",
+      "type": "ACTIVE_REMOVED",
+      "team": "ANA",
+      "player": "Roger McQueen",
+      "player_key": "roger mcqueen",
+      "detected_at": "2026-12-05T15:43:20Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:COL:ilya nabokov:2026-12-05",
+      "type": "ACTIVE_ADDED",
+      "team": "COL",
+      "player": "Ilya Nabokov",
+      "player_key": "ilya nabokov",
+      "detected_at": "2026-12-05T15:43:20Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:CBJ:conor garland:2026-12-05",
+      "type": "RETURNED_FROM_IR",
+      "team": "CBJ",
+      "player": "Conor Garland",
+      "player_key": "conor garland",
+      "detected_at": "2026-12-05T15:43:20Z"
+    },
+    {
+      "id": "NEW_IR:TBL:brandon hagel:2026-12-05",
+      "type": "NEW_IR",
+      "team": "TBL",
+      "player": "Brandon Hagel",
+      "player_key": "brandon hagel",
+      "detected_at": "2026-12-05T15:43:20Z"
+    },
+    {
       "id": "NEW_IR:DET:mason appleton:2026-12-05",
       "type": "NEW_IR",
       "team": "DET",
@@ -5835,38 +5866,6 @@
       "player": "Nick Blankenburg",
       "player_key": "nick blankenburg",
       "detected_at": "2026-11-28T16:05:30Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:ANA:nico myatovic:2026-11-28",
-      "type": "ACTIVE_REMOVED",
-      "team": "ANA",
-      "player": "Nico Myatovic",
-      "player_key": "nico myatovic",
-      "detected_at": "2026-11-28T15:37:46Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:BUF:conor sheary:2026-11-28",
-      "type": "ACTIVE_REMOVED",
-      "team": "BUF",
-      "player": "Conor Sheary",
-      "player_key": "conor sheary",
-      "detected_at": "2026-11-28T15:37:46Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:DET:jacob bryson:2026-11-28",
-      "type": "ACTIVE_ADDED",
-      "team": "DET",
-      "player": "Jacob Bryson",
-      "player_key": "jacob bryson",
-      "detected_at": "2026-11-28T15:37:46Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:DET:jacob bernard docker:2026-11-28",
-      "type": "ACTIVE_REMOVED",
-      "team": "DET",
-      "player": "Jacob Bernard-Docker",
-      "player_key": "jacob bernard docker",
-      "detected_at": "2026-11-28T15:37:46Z"
     }
   ]
 }
