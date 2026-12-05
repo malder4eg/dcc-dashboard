@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05 20:56 МСК",
+  "updated": "2026-12-05 21:44 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "17:56:21 12/05/2026",
+  "report_updated": "18:44:45 12/05/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 724,
+  "active_count": 725,
   "ir_count": 82,
   "teams": {
     "ANA": {
@@ -2889,6 +2889,12 @@
           "position": "D"
         },
         {
+          "sweater": 27,
+          "name": "MARC DEL GAIZO",
+          "name_key": "marc del gaizo",
+          "position": "D"
+        },
+        {
           "sweater": 29,
           "name": "MATTHEW ROBERTSON",
           "name_key": "matthew robertson",
@@ -2967,7 +2973,8 @@
           "sweater": 16,
           "name": "PAVEL DOROFEYEV",
           "name_key": "pavel dorofeyev",
-          "position": "R"
+          "position": "R",
+          "ir_date": "2026-12-05"
         },
         {
           "sweater": 28,
@@ -5149,6 +5156,14 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:NYR:marc del gaizo:2026-12-05",
+      "type": "ACTIVE_ADDED",
+      "team": "NYR",
+      "player": "Marc Del Gaizo",
+      "player_key": "marc del gaizo",
+      "detected_at": "2026-12-05T18:44:45Z"
+    },
     {
       "id": "RETURNED_FROM_IR:BOS:david pastrnak:2026-12-05",
       "type": "RETURNED_FROM_IR",
