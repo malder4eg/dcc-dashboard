@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05 21:49 МСК",
+  "updated": "2026-12-06 13:17 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:49:37 12/05/2026",
+  "report_updated": "10:17:23 12/06/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 725,
-  "ir_count": 82,
+  "active_count": 724,
+  "ir_count": 84,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -248,12 +248,6 @@
           "position": "C"
         },
         {
-          "sweater": 62,
-          "name": "RILEY DURAN",
-          "name_key": "riley duran",
-          "position": "C"
-        },
-        {
           "sweater": 73,
           "name": "CHARLIE MCAVOY",
           "name_key": "charlie mcavoy",
@@ -376,12 +370,6 @@
           "position": "R"
         },
         {
-          "sweater": 23,
-          "name": "MATTIAS SAMUELSSON",
-          "name_key": "mattias samuelsson",
-          "position": "D"
-        },
-        {
           "sweater": 25,
           "name": "OWEN POWER",
           "name_key": "owen power",
@@ -430,6 +418,12 @@
           "position": "D"
         },
         {
+          "sweater": 82,
+          "name": "CALEB JONES",
+          "name_key": "caleb jones",
+          "position": "D"
+        },
+        {
           "sweater": 91,
           "name": "JOSH DOAN",
           "name_key": "josh doan",
@@ -449,6 +443,13 @@
         }
       ],
       "ir": [
+        {
+          "sweater": 23,
+          "name": "MATTIAS SAMUELSSON",
+          "name_key": "mattias samuelsson",
+          "position": "D",
+          "ir_date": "2026-12-05"
+        },
         {
           "sweater": 24,
           "name": "MATT GRZELCYK",
@@ -3217,6 +3218,12 @@
           "position": "L"
         },
         {
+          "sweater": 35,
+          "name": "ALEKSEI KOLOSOV",
+          "name_key": "aleksei kolosov",
+          "position": "G"
+        },
+        {
           "sweater": 39,
           "name": "MATVEI MICHKOV",
           "name_key": "matvei michkov",
@@ -3283,12 +3290,6 @@
           "position": "R"
         },
         {
-          "sweater": 80,
-          "name": "DAN VLADAR",
-          "name_key": "dan vladar",
-          "position": "G"
-        },
-        {
           "sweater": 86,
           "name": "DENVER BARKEY",
           "name_key": "denver barkey",
@@ -3308,6 +3309,13 @@
           "name_key": "nikita grebenkin",
           "position": "R",
           "ir_date": "2026-10-05"
+        },
+        {
+          "sweater": 80,
+          "name": "DAN VLADAR",
+          "name_key": "dan vladar",
+          "position": "G",
+          "ir_date": "2026-12-05"
         }
       ]
     },
@@ -5157,6 +5165,46 @@
   },
   "events": [
     {
+      "id": "ACTIVE_REMOVED:BOS:riley duran:2026-12-06",
+      "type": "ACTIVE_REMOVED",
+      "team": "BOS",
+      "player": "Riley Duran",
+      "player_key": "riley duran",
+      "detected_at": "2026-12-06T10:17:23Z"
+    },
+    {
+      "id": "NEW_IR:BUF:mattias samuelsson:2026-12-06",
+      "type": "NEW_IR",
+      "team": "BUF",
+      "player": "Mattias Samuelsson",
+      "player_key": "mattias samuelsson",
+      "detected_at": "2026-12-06T10:17:23Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:BUF:caleb jones:2026-12-06",
+      "type": "ACTIVE_ADDED",
+      "team": "BUF",
+      "player": "Caleb Jones",
+      "player_key": "caleb jones",
+      "detected_at": "2026-12-06T10:17:23Z"
+    },
+    {
+      "id": "NEW_IR:PHI:dan vladar:2026-12-06",
+      "type": "NEW_IR",
+      "team": "PHI",
+      "player": "Dan Vladar",
+      "player_key": "dan vladar",
+      "detected_at": "2026-12-06T10:17:23Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:PHI:aleksei kolosov:2026-12-06",
+      "type": "ACTIVE_ADDED",
+      "team": "PHI",
+      "player": "Aleksei Kolosov",
+      "player_key": "aleksei kolosov",
+      "detected_at": "2026-12-06T10:17:23Z"
+    },
+    {
       "id": "ACTIVE_ADDED:NYR:marc del gaizo:2026-12-05",
       "type": "ACTIVE_ADDED",
       "team": "NYR",
@@ -5859,30 +5907,6 @@
       "player": "Juuso Parssinen",
       "player_key": "juuso parssinen",
       "detected_at": "2026-11-29T15:38:46Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:ANA:ryan poehling:2026-11-29",
-      "type": "RETURNED_FROM_IR",
-      "team": "ANA",
-      "player": "Ryan Poehling",
-      "player_key": "ryan poehling",
-      "detected_at": "2026-11-29T08:20:15Z"
-    },
-    {
-      "id": "NEW_IR:EDM:filip hallander:2026-11-29",
-      "type": "NEW_IR",
-      "team": "EDM",
-      "player": "Filip Hallander",
-      "player_key": "filip hallander",
-      "detected_at": "2026-11-29T08:20:15Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:EDM:isaac howard:2026-11-29",
-      "type": "ACTIVE_ADDED",
-      "team": "EDM",
-      "player": "Isaac Howard",
-      "player_key": "isaac howard",
-      "detected_at": "2026-11-29T08:20:15Z"
     }
   ]
 }
