@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06 21:45 МСК",
+  "updated": "2026-12-07 10:36 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:45:47 12/06/2026",
+  "report_updated": "07:36:00 12/07/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 721,
-  "ir_count": 84,
+  "active_count": 720,
+  "ir_count": 83,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -51,6 +51,12 @@
           "sweater": 17,
           "name": "ALEX KILLORN",
           "name_key": "alex killorn",
+          "position": "L"
+        },
+        {
+          "sweater": 18,
+          "name": "A.J. GREER",
+          "name_key": "a j greer",
           "position": "L"
         },
         {
@@ -144,15 +150,7 @@
           "position": "D"
         }
       ],
-      "ir": [
-        {
-          "sweater": 18,
-          "name": "A.J. GREER",
-          "name_key": "a j greer",
-          "position": "L",
-          "ir_date": "2026-11-02"
-        }
-      ]
+      "ir": []
     },
     "BOS": {
       "name": "Boston Bruins",
@@ -1536,6 +1534,12 @@
           "sweater": 72,
           "name": "JUSTIN FAULK",
           "name_key": "justin faulk",
+          "position": "D"
+        },
+        {
+          "sweater": 77,
+          "name": "SIMON EDVINSSON",
+          "name_key": "simon edvinsson",
           "position": "D"
         },
         {
@@ -2948,6 +2952,12 @@
           "name": "MATT REMPE",
           "name_key": "matt rempe",
           "position": "C"
+        },
+        {
+          "sweater": 91,
+          "name": "VLADIMIR TARASENKO",
+          "name_key": "vladimir tarasenko",
+          "position": "R"
         },
         {
           "sweater": 93,
@@ -4436,12 +4446,6 @@
           "position": "L"
         },
         {
-          "sweater": 75,
-          "name": "TOMAS LAVOIE",
-          "name_key": "tomas lavoie",
-          "position": "D"
-        },
-        {
           "sweater": 82,
           "name": "KEVIN STENLUND",
           "name_key": "kevin stenlund",
@@ -4878,22 +4882,10 @@
           "position": "D"
         },
         {
-          "sweater": 33,
-          "name": "CLAY STEVENSON",
-          "name_key": "clay stevenson",
-          "position": "G"
-        },
-        {
           "sweater": 34,
           "name": "JUSTIN SOURDIF",
           "name_key": "justin sourdif",
           "position": "C"
-        },
-        {
-          "sweater": 41,
-          "name": "RYAN CHESLEY",
-          "name_key": "ryan chesley",
-          "position": "D"
         },
         {
           "sweater": 42,
@@ -5073,12 +5065,6 @@
           "position": "L"
         },
         {
-          "sweater": 46,
-          "name": "ILYA LYUBUSHKIN",
-          "name_key": "ilya lyubushkin",
-          "position": "D"
-        },
-        {
           "sweater": 54,
           "name": "DYLAN SAMBERG",
           "name_key": "dylan samberg",
@@ -5146,6 +5132,62 @@
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:ANA:a j greer:2026-12-07",
+      "type": "RETURNED_FROM_IR",
+      "team": "ANA",
+      "player": "A.J. Greer",
+      "player_key": "a j greer",
+      "detected_at": "2026-12-07T07:36:00Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:DET:simon edvinsson:2026-12-07",
+      "type": "ACTIVE_ADDED",
+      "team": "DET",
+      "player": "Simon Edvinsson",
+      "player_key": "simon edvinsson",
+      "detected_at": "2026-12-07T07:36:00Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NYR:vladimir tarasenko:2026-12-07",
+      "type": "ACTIVE_ADDED",
+      "team": "NYR",
+      "player": "Vladimir Tarasenko",
+      "player_key": "vladimir tarasenko",
+      "detected_at": "2026-12-07T07:36:00Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:UTA:tomas lavoie:2026-12-07",
+      "type": "ACTIVE_REMOVED",
+      "team": "UTA",
+      "player": "Tomas Lavoie",
+      "player_key": "tomas lavoie",
+      "detected_at": "2026-12-07T07:36:00Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:WSH:clay stevenson:2026-12-07",
+      "type": "ACTIVE_REMOVED",
+      "team": "WSH",
+      "player": "Clay Stevenson",
+      "player_key": "clay stevenson",
+      "detected_at": "2026-12-07T07:36:00Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:WSH:ryan chesley:2026-12-07",
+      "type": "ACTIVE_REMOVED",
+      "team": "WSH",
+      "player": "Ryan Chesley",
+      "player_key": "ryan chesley",
+      "detected_at": "2026-12-07T07:36:00Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:WPG:ilya lyubushkin:2026-12-07",
+      "type": "ACTIVE_REMOVED",
+      "team": "WPG",
+      "player": "Ilya Lyubushkin",
+      "player_key": "ilya lyubushkin",
+      "detected_at": "2026-12-07T07:36:00Z"
+    },
     {
       "id": "ACTIVE_REMOVED:VGK:alexander holtz:2026-12-06",
       "type": "ACTIVE_REMOVED",
