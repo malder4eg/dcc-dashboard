@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07 21:56 МСК",
+  "updated": "2026-12-07 22:45 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:56:11 12/07/2026",
+  "report_updated": "19:45:41 12/07/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 719,
-  "ir_count": 86,
+  "active_count": 718,
+  "ir_count": 87,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -523,6 +523,12 @@
           "position": "C"
         },
         {
+          "sweater": 24,
+          "name": "ANDREAS ENGLUND",
+          "name_key": "andreas englund",
+          "position": "D"
+        },
+        {
           "sweater": 27,
           "name": "MATT CORONATO",
           "name_key": "matt coronato",
@@ -589,12 +595,6 @@
           "position": "C"
         },
         {
-          "sweater": 78,
-          "name": "BRENNAN OTHMANN",
-          "name_key": "brennan othmann",
-          "position": "L"
-        },
-        {
           "sweater": 86,
           "name": "JOEL FARABEE",
           "name_key": "joel farabee",
@@ -633,6 +633,13 @@
           "name_key": "jonathan huberdeau",
           "position": "L",
           "ir_date": "2026-02-21"
+        },
+        {
+          "sweater": 78,
+          "name": "BRENNAN OTHMANN",
+          "name_key": "brennan othmann",
+          "position": "L",
+          "ir_date": "2026-12-07"
         }
       ]
     },
@@ -1470,12 +1477,6 @@
           "name": "LUCAS RAYMOND",
           "name_key": "lucas raymond",
           "position": "L"
-        },
-        {
-          "sweater": 24,
-          "name": "ANDREAS ENGLUND",
-          "name_key": "andreas englund",
-          "position": "D"
         },
         {
           "sweater": 27,
@@ -5148,6 +5149,30 @@
   },
   "events": [
     {
+      "id": "NEW_IR:CGY:brennan othmann:2026-12-07",
+      "type": "NEW_IR",
+      "team": "CGY",
+      "player": "Brennan Othmann",
+      "player_key": "brennan othmann",
+      "detected_at": "2026-12-07T19:45:41Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:CGY:andreas englund:2026-12-07",
+      "type": "ACTIVE_ADDED",
+      "team": "CGY",
+      "player": "Andreas Englund",
+      "player_key": "andreas englund",
+      "detected_at": "2026-12-07T19:45:41Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:DET:andreas englund:2026-12-07",
+      "type": "ACTIVE_REMOVED",
+      "team": "DET",
+      "player": "Andreas Englund",
+      "player_key": "andreas englund",
+      "detected_at": "2026-12-07T19:45:41Z"
+    },
+    {
       "id": "ACTIVE_ADDED:STL:calle rosen:2026-12-07",
       "type": "ACTIVE_ADDED",
       "team": "STL",
@@ -5898,38 +5923,6 @@
       "player": "Ben McCartney",
       "player_key": "ben mccartney",
       "detected_at": "2026-12-01T07:38:54Z"
-    },
-    {
-      "id": "NEW_IR:SEA:berkly catton:2026-11-30",
-      "type": "NEW_IR",
-      "team": "SEA",
-      "player": "Berkly Catton",
-      "player_key": "berkly catton",
-      "detected_at": "2026-11-30T19:23:14Z"
-    },
-    {
-      "id": "NEW_IR:SEA:bobby mcmann:2026-11-30",
-      "type": "NEW_IR",
-      "team": "SEA",
-      "player": "Bobby McMann",
-      "player_key": "bobby mcmann",
-      "detected_at": "2026-11-30T19:23:14Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:SEA:jagger firkus:2026-11-30",
-      "type": "ACTIVE_ADDED",
-      "team": "SEA",
-      "player": "Jagger Firkus",
-      "player_key": "jagger firkus",
-      "detected_at": "2026-11-30T19:23:14Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:SEA:jani nyman:2026-11-30",
-      "type": "ACTIVE_ADDED",
-      "team": "SEA",
-      "player": "Jani Nyman",
-      "player_key": "jani nyman",
-      "detected_at": "2026-11-30T19:23:14Z"
     }
   ]
 }
