@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07 20:13 МСК",
+  "updated": "2026-12-07 21:56 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "17:13:36 12/07/2026",
+  "report_updated": "18:56:11 12/07/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 718,
+  "active_count": 719,
   "ir_count": 86,
   "teams": {
     "ANA": {
@@ -928,7 +928,7 @@
           "name": "KEVIN KORCHINSKI",
           "name_key": "kevin korchinski",
           "position": "D",
-          "ir_date": "2026-12-07"
+          "ir_date": "2026-12-06"
         },
         {
           "sweater": 24,
@@ -3912,16 +3912,16 @@
           "position": "G"
         },
         {
-          "sweater": 36,
-          "name": "ADAM JIRICEK",
-          "name_key": "adam jiricek",
-          "position": "D"
-        },
-        {
           "sweater": 41,
           "name": "ALEKSANTERI KASKIMAKI",
           "name_key": "aleksanteri kaskimaki",
           "position": "C"
+        },
+        {
+          "sweater": 43,
+          "name": "CALLE ROSEN",
+          "name_key": "calle rosen",
+          "position": "D"
         },
         {
           "sweater": 49,
@@ -4101,6 +4101,12 @@
           "position": "C"
         },
         {
+          "sweater": 77,
+          "name": "VICTOR HEDMAN",
+          "name_key": "victor hedman",
+          "position": "D"
+        },
+        {
           "sweater": 86,
           "name": "NIKITA KUCHEROV",
           "name_key": "nikita kucherov",
@@ -4145,13 +4151,6 @@
           "name_key": "brandon hagel",
           "position": "L",
           "ir_date": "2026-12-05"
-        },
-        {
-          "sweater": 77,
-          "name": "VICTOR HEDMAN",
-          "name_key": "victor hedman",
-          "position": "D",
-          "ir_date": "2026-12-02"
         },
         {
           "sweater": 78,
@@ -4546,12 +4545,6 @@
           "position": "R"
         },
         {
-          "sweater": 8,
-          "name": "ZEEV BUIUM",
-          "name_key": "zeev buium",
-          "position": "D"
-        },
-        {
           "sweater": 13,
           "name": "ARSHDEEP BAINS",
           "name_key": "arshdeep bains",
@@ -4636,6 +4629,12 @@
           "position": "L"
         },
         {
+          "sweater": 86,
+          "name": "BRAEDEN COOTES",
+          "name_key": "braeden cootes",
+          "position": "C"
+        },
+        {
           "sweater": 88,
           "name": "JONATHAN LEKKERIMAKI",
           "name_key": "jonathan lekkerimaki",
@@ -4661,6 +4660,13 @@
           "name_key": "brendan gallagher",
           "position": "R",
           "ir_date": "2026-11-21"
+        },
+        {
+          "sweater": 8,
+          "name": "ZEEV BUIUM",
+          "name_key": "zeev buium",
+          "position": "D",
+          "ir_date": "2026-12-07"
         },
         {
           "sweater": 40,
@@ -5141,6 +5147,46 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:STL:calle rosen:2026-12-07",
+      "type": "ACTIVE_ADDED",
+      "team": "STL",
+      "player": "Calle Rosen",
+      "player_key": "calle rosen",
+      "detected_at": "2026-12-07T18:56:11Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:STL:adam jiricek:2026-12-07",
+      "type": "ACTIVE_REMOVED",
+      "team": "STL",
+      "player": "Adam Jiricek",
+      "player_key": "adam jiricek",
+      "detected_at": "2026-12-07T18:56:11Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:TBL:victor hedman:2026-12-07",
+      "type": "RETURNED_FROM_IR",
+      "team": "TBL",
+      "player": "Victor Hedman",
+      "player_key": "victor hedman",
+      "detected_at": "2026-12-07T18:56:11Z"
+    },
+    {
+      "id": "NEW_IR:VAN:zeev buium:2026-12-07",
+      "type": "NEW_IR",
+      "team": "VAN",
+      "player": "Zeev Buium",
+      "player_key": "zeev buium",
+      "detected_at": "2026-12-07T18:56:11Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:VAN:braeden cootes:2026-12-07",
+      "type": "ACTIVE_ADDED",
+      "team": "VAN",
+      "player": "Braeden Cootes",
+      "player_key": "braeden cootes",
+      "detected_at": "2026-12-07T18:56:11Z"
+    },
     {
       "id": "ACTIVE_ADDED:BOS:ivan ivan:2026-12-07",
       "type": "ACTIVE_ADDED",
@@ -5884,30 +5930,6 @@
       "player": "Jani Nyman",
       "player_key": "jani nyman",
       "detected_at": "2026-11-30T19:23:14Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:MTL:ivan demidov:2026-11-30",
-      "type": "RETURNED_FROM_IR",
-      "team": "MTL",
-      "player": "Ivan Demidov",
-      "player_key": "ivan demidov",
-      "detected_at": "2026-11-30T18:52:43Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:PIT:bryan rust:2026-11-30",
-      "type": "RETURNED_FROM_IR",
-      "team": "PIT",
-      "player": "Bryan Rust",
-      "player_key": "bryan rust",
-      "detected_at": "2026-11-30T18:52:43Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:PIT:andrei kuzmenko:2026-11-30",
-      "type": "ACTIVE_REMOVED",
-      "team": "PIT",
-      "player": "Andrei Kuzmenko",
-      "player_key": "andrei kuzmenko",
-      "detected_at": "2026-11-30T18:52:43Z"
     }
   ]
 }
