@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07 10:36 МСК",
+  "updated": "2026-12-07 18:39 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "07:36:00 12/07/2026",
+  "report_updated": "15:39:16 12/07/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 720,
+  "active_count": 721,
   "ir_count": 83,
   "teams": {
     "ANA": {
@@ -3997,6 +3997,12 @@
       "name": "Tampa Bay Lightning",
       "active": [
         {
+          "sweater": 13,
+          "name": "TRISTAN ALLARD",
+          "name_key": "tristan allard",
+          "position": "L"
+        },
+        {
           "sweater": 17,
           "name": "DOMINIC JAMES",
           "name_key": "dominic james",
@@ -5133,6 +5139,14 @@
   },
   "events": [
     {
+      "id": "ACTIVE_ADDED:TBL:tristan allard:2026-12-07",
+      "type": "ACTIVE_ADDED",
+      "team": "TBL",
+      "player": "Tristan Allard",
+      "player_key": "tristan allard",
+      "detected_at": "2026-12-07T15:39:16Z"
+    },
+    {
       "id": "RETURNED_FROM_IR:ANA:a j greer:2026-12-07",
       "type": "RETURNED_FROM_IR",
       "team": "ANA",
@@ -5923,30 +5937,6 @@
       "player": "Pierre Engvall",
       "player_key": "pierre engvall",
       "detected_at": "2026-11-30T15:40:24Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:BOS:james hagens:2026-11-30",
-      "type": "RETURNED_FROM_IR",
-      "team": "BOS",
-      "player": "James Hagens",
-      "player_key": "james hagens",
-      "detected_at": "2026-11-30T09:21:22Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:BOS:michael eyssimont:2026-11-30",
-      "type": "ACTIVE_REMOVED",
-      "team": "BOS",
-      "player": "Michael Eyssimont",
-      "player_key": "michael eyssimont",
-      "detected_at": "2026-11-30T09:21:22Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:STL:nathan walker:2026-11-30",
-      "type": "ACTIVE_REMOVED",
-      "team": "STL",
-      "player": "Nathan Walker",
-      "player_key": "nathan walker",
-      "detected_at": "2026-11-30T09:21:22Z"
     }
   ]
 }
