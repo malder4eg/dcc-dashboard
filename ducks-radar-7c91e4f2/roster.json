@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07 18:39 МСК",
+  "updated": "2026-12-07 20:13 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:39:16 12/07/2026",
+  "report_updated": "17:13:36 12/07/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 721,
-  "ir_count": 83,
+  "active_count": 718,
+  "ir_count": 86,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -231,6 +231,12 @@
           "sweater": 47,
           "name": "MARK KASTELIC",
           "name_key": "mark kastelic",
+          "position": "C"
+        },
+        {
+          "sweater": 49,
+          "name": "IVAN IVAN",
+          "name_key": "ivan ivan",
           "position": "C"
         },
         {
@@ -802,9 +808,9 @@
           "position": "L"
         },
         {
-          "sweater": 14,
-          "name": "KEVIN KORCHINSKI",
-          "name_key": "kevin korchinski",
+          "sweater": 15,
+          "name": "CONNOR MACKEY",
+          "name_key": "connor mackey",
           "position": "D"
         },
         {
@@ -917,6 +923,13 @@
         }
       ],
       "ir": [
+        {
+          "sweater": 14,
+          "name": "KEVIN KORCHINSKI",
+          "name_key": "kevin korchinski",
+          "position": "D",
+          "ir_date": "2026-12-07"
+        },
         {
           "sweater": 24,
           "name": "BOWEN BYRAM",
@@ -3088,12 +3101,6 @@
           "position": "G"
         },
         {
-          "sweater": 32,
-          "name": "JACKSON PARSONS",
-          "name_key": "jackson parsons",
-          "position": "G"
-        },
-        {
           "sweater": 33,
           "name": "NIKOLAS MATINPALO",
           "name_key": "nikolas matinpalo",
@@ -3110,12 +3117,6 @@
           "name": "LINUS ULLMARK",
           "name_key": "linus ullmark",
           "position": "G"
-        },
-        {
-          "sweater": 37,
-          "name": "WARREN FOEGELE",
-          "name_key": "warren foegele",
-          "position": "L"
         },
         {
           "sweater": 42,
@@ -3167,6 +3168,13 @@
           "name_key": "william eklund",
           "position": "L",
           "ir_date": "2026-10-10"
+        },
+        {
+          "sweater": 37,
+          "name": "WARREN FOEGELE",
+          "name_key": "warren foegele",
+          "position": "L",
+          "ir_date": "2026-12-07"
         }
       ]
     },
@@ -3850,12 +3858,6 @@
           "position": "R"
         },
         {
-          "sweater": 15,
-          "name": "DALIBOR DVORSKY",
-          "name_key": "dalibor dvorsky",
-          "position": "R"
-        },
-        {
           "sweater": 17,
           "name": "CAM FOWLER",
           "name_key": "cam fowler",
@@ -4099,12 +4101,6 @@
           "position": "C"
         },
         {
-          "sweater": 78,
-          "name": "EMIL LILLEBERG",
-          "name_key": "emil lilleberg",
-          "position": "D"
-        },
-        {
           "sweater": 86,
           "name": "NIKITA KUCHEROV",
           "name_key": "nikita kucherov",
@@ -4156,6 +4152,13 @@
           "name_key": "victor hedman",
           "position": "D",
           "ir_date": "2026-12-02"
+        },
+        {
+          "sweater": 78,
+          "name": "EMIL LILLEBERG",
+          "name_key": "emil lilleberg",
+          "position": "D",
+          "ir_date": "2026-12-07"
         },
         {
           "sweater": 81,
@@ -5139,6 +5142,62 @@
   },
   "events": [
     {
+      "id": "ACTIVE_ADDED:BOS:ivan ivan:2026-12-07",
+      "type": "ACTIVE_ADDED",
+      "team": "BOS",
+      "player": "Ivan Ivan",
+      "player_key": "ivan ivan",
+      "detected_at": "2026-12-07T17:13:36Z"
+    },
+    {
+      "id": "NEW_IR:CHI:kevin korchinski:2026-12-07",
+      "type": "NEW_IR",
+      "team": "CHI",
+      "player": "Kevin Korchinski",
+      "player_key": "kevin korchinski",
+      "detected_at": "2026-12-07T17:13:36Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:CHI:connor mackey:2026-12-07",
+      "type": "ACTIVE_ADDED",
+      "team": "CHI",
+      "player": "Connor Mackey",
+      "player_key": "connor mackey",
+      "detected_at": "2026-12-07T17:13:36Z"
+    },
+    {
+      "id": "NEW_IR:OTT:warren foegele:2026-12-07",
+      "type": "NEW_IR",
+      "team": "OTT",
+      "player": "Warren Foegele",
+      "player_key": "warren foegele",
+      "detected_at": "2026-12-07T17:13:36Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:OTT:jackson parsons:2026-12-07",
+      "type": "ACTIVE_REMOVED",
+      "team": "OTT",
+      "player": "Jackson Parsons",
+      "player_key": "jackson parsons",
+      "detected_at": "2026-12-07T17:13:36Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:STL:dalibor dvorsky:2026-12-07",
+      "type": "ACTIVE_REMOVED",
+      "team": "STL",
+      "player": "Dalibor Dvorsky",
+      "player_key": "dalibor dvorsky",
+      "detected_at": "2026-12-07T17:13:36Z"
+    },
+    {
+      "id": "NEW_IR:TBL:emil lilleberg:2026-12-07",
+      "type": "NEW_IR",
+      "team": "TBL",
+      "player": "Emil Lilleberg",
+      "player_key": "emil lilleberg",
+      "detected_at": "2026-12-07T17:13:36Z"
+    },
+    {
       "id": "ACTIVE_ADDED:TBL:tristan allard:2026-12-07",
       "type": "ACTIVE_ADDED",
       "team": "TBL",
@@ -5849,94 +5908,6 @@
       "player": "Andrei Kuzmenko",
       "player_key": "andrei kuzmenko",
       "detected_at": "2026-11-30T18:52:43Z"
-    },
-    {
-      "id": "NEW_IR:BOS:david pastrnak:2026-11-30",
-      "type": "NEW_IR",
-      "team": "BOS",
-      "player": "David Pastrnak",
-      "player_key": "david pastrnak",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "NEW_IR:BOS:elias lindholm:2026-11-30",
-      "type": "NEW_IR",
-      "team": "BOS",
-      "player": "Elias Lindholm",
-      "player_key": "elias lindholm",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:BOS:riley duran:2026-11-30",
-      "type": "ACTIVE_ADDED",
-      "team": "BOS",
-      "player": "Riley Duran",
-      "player_key": "riley duran",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:MIN:tyler pitlick:2026-11-30",
-      "type": "ACTIVE_ADDED",
-      "team": "MIN",
-      "player": "Tyler Pitlick",
-      "player_key": "tyler pitlick",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:NYR:pavel dorofeyev:2026-11-30",
-      "type": "RETURNED_FROM_IR",
-      "team": "NYR",
-      "player": "Pavel Dorofeyev",
-      "player_key": "pavel dorofeyev",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "NEW_IR:VAN:filip chytil:2026-11-30",
-      "type": "NEW_IR",
-      "team": "VAN",
-      "player": "Filip Chytil",
-      "player_key": "filip chytil",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:VAN:kirill kudryavtsev:2026-11-30",
-      "type": "ACTIVE_ADDED",
-      "team": "VAN",
-      "player": "Kirill Kudryavtsev",
-      "player_key": "kirill kudryavtsev",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "NEW_IR:WSH:jakob chychrun:2026-11-30",
-      "type": "NEW_IR",
-      "team": "WSH",
-      "player": "Jakob Chychrun",
-      "player_key": "jakob chychrun",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:WSH:justin holl:2026-11-30",
-      "type": "ACTIVE_ADDED",
-      "team": "WSH",
-      "player": "Justin Holl",
-      "player_key": "justin holl",
-      "detected_at": "2026-11-30T17:06:04Z"
-    },
-    {
-      "id": "NEW_IR:NYI:anthony duclair:2026-11-30",
-      "type": "NEW_IR",
-      "team": "NYI",
-      "player": "Anthony Duclair",
-      "player_key": "anthony duclair",
-      "detected_at": "2026-11-30T15:40:24Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NYI:pierre engvall:2026-11-30",
-      "type": "ACTIVE_ADDED",
-      "team": "NYI",
-      "player": "Pierre Engvall",
-      "player_key": "pierre engvall",
-      "detected_at": "2026-11-30T15:40:24Z"
     }
   ]
 }
