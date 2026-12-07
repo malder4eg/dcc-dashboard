@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07 23:40 МСК",
+  "updated": "2026-12-07 23:46 МСК",
   "method": "Exact normalized full name with canonical NHL/ESPN team aliases and position validation; no surname-only fuzzy joins.",
   "mapped": [
     {
@@ -2678,6 +2678,19 @@
       "espn_team_id": 13,
       "espn_pro_team_id": 13,
       "percent_owned": 0.84,
+      "method": "exact_normalized_full_name+team+position",
+      "confidence": "HIGH"
+    },
+    {
+      "nhl_player_id": 8477971,
+      "espn_player_id": 3114997,
+      "name": "Andreas Englund",
+      "nhl_team": "CGY",
+      "position": "D",
+      "espn_status": "FREEAGENT",
+      "espn_team_id": 0,
+      "espn_pro_team_id": 3,
+      "percent_owned": 0.09,
       "method": "exact_normalized_full_name+team+position",
       "confidence": "HIGH"
     },
@@ -10200,13 +10213,6 @@
       "reason": "no_exact_name"
     },
     {
-      "nhl_player_id": 8477971,
-      "name": "Andreas Englund",
-      "reason": "ambiguous_or_team_position_mismatch",
-      "candidate_count": 1,
-      "filtered_count": 0
-    },
-    {
       "nhl_player_id": 8478104,
       "name": "Samuel Blais",
       "reason": "no_exact_name"
@@ -10312,8 +10318,8 @@
     }
   ],
   "coverage": {
-    "mapped": 781,
-    "unmatched": 26,
-    "ratio": 0.9678
+    "mapped": 782,
+    "unmatched": 25,
+    "ratio": 0.969
   }
 }
