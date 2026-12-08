@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08 21:38 МСК",
+  "updated": "2026-12-08 22:26 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:38:51 12/08/2026",
+  "report_updated": "19:26:23 12/08/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 718,
+  "active_count": 717,
   "ir_count": 89,
   "teams": {
     "ANA": {
@@ -4001,18 +4001,6 @@
       "name": "Tampa Bay Lightning",
       "active": [
         {
-          "sweater": 13,
-          "name": "TRISTAN ALLARD",
-          "name_key": "tristan allard",
-          "position": "L"
-        },
-        {
-          "sweater": 17,
-          "name": "DOMINIC JAMES",
-          "name_key": "dominic james",
-          "position": "C"
-        },
-        {
           "sweater": 21,
           "name": "BRAYDEN POINT",
           "name_key": "brayden point",
@@ -4233,6 +4221,12 @@
           "name": "DAKOTA MERMIS",
           "name_key": "dakota mermis",
           "position": "D"
+        },
+        {
+          "sweater": 37,
+          "name": "LUKE HAYMES",
+          "name_key": "luke haymes",
+          "position": "C"
         },
         {
           "sweater": 41,
@@ -5162,6 +5156,30 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_REMOVED:TBL:dominic james:2026-12-08",
+      "type": "ACTIVE_REMOVED",
+      "team": "TBL",
+      "player": "Dominic James",
+      "player_key": "dominic james",
+      "detected_at": "2026-12-08T19:26:23Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:TBL:tristan allard:2026-12-08",
+      "type": "ACTIVE_REMOVED",
+      "team": "TBL",
+      "player": "Tristan Allard",
+      "player_key": "tristan allard",
+      "detected_at": "2026-12-08T19:26:23Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TOR:luke haymes:2026-12-08",
+      "type": "ACTIVE_ADDED",
+      "team": "TOR",
+      "player": "Luke Haymes",
+      "player_key": "luke haymes",
+      "detected_at": "2026-12-08T19:26:23Z"
+    },
     {
       "id": "NEW_IR:NYR:eeli tolvanen:2026-12-08",
       "type": "NEW_IR",
