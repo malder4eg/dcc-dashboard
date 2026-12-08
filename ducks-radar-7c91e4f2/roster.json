@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08 19:52 МСК",
+  "updated": "2026-12-08 20:58 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:52:38 12/08/2026",
+  "report_updated": "17:58:36 12/08/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 720,
-  "ir_count": 88,
+  "active_count": 718,
+  "ir_count": 89,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2884,12 +2884,6 @@
           "position": "C"
         },
         {
-          "sweater": 17,
-          "name": "EELI TOLVANEN",
-          "name_key": "eeli tolvanen",
-          "position": "R"
-        },
-        {
           "sweater": 23,
           "name": "ADAM FOX",
           "name_key": "adam fox",
@@ -2905,12 +2899,6 @@
           "sweater": 26,
           "name": "MARCUS PETTERSSON",
           "name_key": "marcus pettersson",
-          "position": "D"
-        },
-        {
-          "sweater": 27,
-          "name": "MARC DEL GAIZO",
-          "name_key": "marc del gaizo",
           "position": "D"
         },
         {
@@ -2978,12 +2966,6 @@
           "name": "VLADIMIR TARASENKO",
           "name_key": "vladimir tarasenko",
           "position": "R"
-        },
-        {
-          "sweater": 93,
-          "name": "MIKA ZIBANEJAD",
-          "name_key": "mika zibanejad",
-          "position": "C"
         }
       ],
       "ir": [
@@ -3000,6 +2982,12 @@
           "name_key": "pavel dorofeyev",
           "position": "R",
           "ir_date": "2026-12-05"
+        },
+        {
+          "sweater": 17,
+          "name": "EELI TOLVANEN",
+          "name_key": "eeli tolvanen",
+          "position": "R"
         },
         {
           "sweater": 28,
@@ -4270,6 +4258,12 @@
           "position": "R"
         },
         {
+          "sweater": 58,
+          "name": "NOAH CHADWICK",
+          "name_key": "noah chadwick",
+          "position": "D"
+        },
+        {
           "sweater": 72,
           "name": "SERGEI BOBROVSKY",
           "name_key": "sergei bobrovsky",
@@ -5167,6 +5161,38 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:NYR:eeli tolvanen:2026-12-08",
+      "type": "NEW_IR",
+      "team": "NYR",
+      "player": "Eeli Tolvanen",
+      "player_key": "eeli tolvanen",
+      "detected_at": "2026-12-08T17:58:36Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NYR:marc del gaizo:2026-12-08",
+      "type": "ACTIVE_REMOVED",
+      "team": "NYR",
+      "player": "Marc Del Gaizo",
+      "player_key": "marc del gaizo",
+      "detected_at": "2026-12-08T17:58:36Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NYR:mika zibanejad:2026-12-08",
+      "type": "ACTIVE_REMOVED",
+      "team": "NYR",
+      "player": "Mika Zibanejad",
+      "player_key": "mika zibanejad",
+      "detected_at": "2026-12-08T17:58:36Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TOR:noah chadwick:2026-12-08",
+      "type": "ACTIVE_ADDED",
+      "team": "TOR",
+      "player": "Noah Chadwick",
+      "player_key": "noah chadwick",
+      "detected_at": "2026-12-08T17:58:36Z"
+    },
     {
       "id": "ACTIVE_ADDED:OTT:carter yakemchuk:2026-12-08",
       "type": "ACTIVE_ADDED",
