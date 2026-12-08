@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08 22:31 МСК",
+  "updated": "2026-12-08 23:16 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "19:31:30 12/08/2026",
+  "report_updated": "20:16:04 12/08/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 717,
@@ -2072,12 +2072,6 @@
           "position": "L"
         },
         {
-          "sweater": 13,
-          "name": "YAKOV TRENIN",
-          "name_key": "yakov trenin",
-          "position": "C"
-        },
-        {
           "sweater": 14,
           "name": "JOEL ERIKSSON EK",
           "name_key": "joel eriksson ek",
@@ -2199,6 +2193,13 @@
           "name_key": "olli maatta",
           "position": "D",
           "ir_date": "2026-11-16"
+        },
+        {
+          "sweater": 13,
+          "name": "YAKOV TRENIN",
+          "name_key": "yakov trenin",
+          "position": "C",
+          "ir_date": "2026-12-08"
         },
         {
           "sweater": 22,
@@ -2564,12 +2565,6 @@
           "position": "C"
         },
         {
-          "sweater": 18,
-          "name": "VLADISLAV KOLYACHONOK",
-          "name_key": "vladislav kolyachonok",
-          "position": "D"
-        },
-        {
           "sweater": 22,
           "name": "BRETT PESCE",
           "name_key": "brett pesce",
@@ -2790,12 +2785,6 @@
           "position": "L"
         },
         {
-          "sweater": 64,
-          "name": "CALUM RITCHIE",
-          "name_key": "calum ritchie",
-          "position": "C"
-        },
-        {
           "sweater": 71,
           "name": "BEN HUTTON",
           "name_key": "ben hutton",
@@ -2896,6 +2885,12 @@
           "position": "L"
         },
         {
+          "sweater": 25,
+          "name": "ANTON BLIDH",
+          "name_key": "anton blidh",
+          "position": "L"
+        },
+        {
           "sweater": 26,
           "name": "MARCUS PETTERSSON",
           "name_key": "marcus pettersson",
@@ -2912,6 +2907,12 @@
           "name": "DYLAN GARAND",
           "name_key": "dylan garand",
           "position": "G"
+        },
+        {
+          "sweater": 37,
+          "name": "JUSTIN DOWLING",
+          "name_key": "justin dowling",
+          "position": "C"
         },
         {
           "sweater": 42,
@@ -5011,6 +5012,12 @@
           "position": "D"
         },
         {
+          "sweater": 7,
+          "name": "VLADISLAV NAMESTNIKOV",
+          "name_key": "vladislav namestnikov",
+          "position": "C"
+        },
+        {
           "sweater": 8,
           "name": "HENRY THRUN",
           "name_key": "henry thrun",
@@ -5144,18 +5151,59 @@
           "name_key": "dylan demelo",
           "position": "D",
           "ir_date": "2026-11-13"
-        },
-        {
-          "sweater": 7,
-          "name": "VLADISLAV NAMESTNIKOV",
-          "name_key": "vladislav namestnikov",
-          "position": "C",
-          "ir_date": "2026-10-23"
         }
       ]
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:MIN:yakov trenin:2026-12-08",
+      "type": "NEW_IR",
+      "team": "MIN",
+      "player": "Yakov Trenin",
+      "player_key": "yakov trenin",
+      "detected_at": "2026-12-08T20:16:04Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NJD:vladislav kolyachonok:2026-12-08",
+      "type": "ACTIVE_REMOVED",
+      "team": "NJD",
+      "player": "Vladislav Kolyachonok",
+      "player_key": "vladislav kolyachonok",
+      "detected_at": "2026-12-08T20:16:04Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NYI:calum ritchie:2026-12-08",
+      "type": "ACTIVE_REMOVED",
+      "team": "NYI",
+      "player": "Calum Ritchie",
+      "player_key": "calum ritchie",
+      "detected_at": "2026-12-08T20:16:04Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NYR:anton blidh:2026-12-08",
+      "type": "ACTIVE_ADDED",
+      "team": "NYR",
+      "player": "Anton Blidh",
+      "player_key": "anton blidh",
+      "detected_at": "2026-12-08T20:16:04Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NYR:justin dowling:2026-12-08",
+      "type": "ACTIVE_ADDED",
+      "team": "NYR",
+      "player": "Justin Dowling",
+      "player_key": "justin dowling",
+      "detected_at": "2026-12-08T20:16:04Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:WPG:vladislav namestnikov:2026-12-08",
+      "type": "RETURNED_FROM_IR",
+      "team": "WPG",
+      "player": "Vladislav Namestnikov",
+      "player_key": "vladislav namestnikov",
+      "detected_at": "2026-12-08T20:16:04Z"
+    },
     {
       "id": "ACTIVE_REMOVED:TBL:dominic james:2026-12-08",
       "type": "ACTIVE_REMOVED",
