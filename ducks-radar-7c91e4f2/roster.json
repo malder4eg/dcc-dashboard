@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07 23:46 МСК",
+  "updated": "2026-12-08 18:39 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "20:46:23 12/07/2026",
+  "report_updated": "15:39:56 12/08/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 719,
+  "active_count": 720,
   "ir_count": 87,
   "teams": {
     "ANA": {
@@ -2088,6 +2088,12 @@
           "name": "MARCUS FOLIGNO",
           "name_key": "marcus foligno",
           "position": "L"
+        },
+        {
+          "sweater": 18,
+          "name": "DYLAN GAMBRELL",
+          "name_key": "dylan gambrell",
+          "position": "C"
         },
         {
           "sweater": 19,
@@ -5155,6 +5161,14 @@
   },
   "events": [
     {
+      "id": "ACTIVE_ADDED:MIN:dylan gambrell:2026-12-08",
+      "type": "ACTIVE_ADDED",
+      "team": "MIN",
+      "player": "Dylan Gambrell",
+      "player_key": "dylan gambrell",
+      "detected_at": "2026-12-08T15:39:56Z"
+    },
+    {
       "id": "ACTIVE_ADDED:WSH:rasmus sandin:2026-12-07",
       "type": "ACTIVE_ADDED",
       "team": "WSH",
@@ -5905,38 +5919,6 @@
       "player": "Ben McCartney",
       "player_key": "ben mccartney",
       "detected_at": "2026-12-02T06:33:09Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:OTT:djibril toure:2026-12-01",
-      "type": "ACTIVE_REMOVED",
-      "team": "OTT",
-      "player": "Djibril Toure",
-      "player_key": "djibril toure",
-      "detected_at": "2026-12-01T07:38:54Z"
-    },
-    {
-      "id": "NEW_IR:UTA:mikhail sergachev:2026-12-01",
-      "type": "NEW_IR",
-      "team": "UTA",
-      "player": "Mikhail Sergachev",
-      "player_key": "mikhail sergachev",
-      "detected_at": "2026-12-01T07:38:54Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:UTA:artem duda:2026-12-01",
-      "type": "RETURNED_FROM_IR",
-      "team": "UTA",
-      "player": "Artem Duda",
-      "player_key": "artem duda",
-      "detected_at": "2026-12-01T07:38:54Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:UTA:ben mccartney:2026-12-01",
-      "type": "ACTIVE_ADDED",
-      "team": "UTA",
-      "player": "Ben McCartney",
-      "player_key": "ben mccartney",
-      "detected_at": "2026-12-01T07:38:54Z"
     }
   ]
 }
