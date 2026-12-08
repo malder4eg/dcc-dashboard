@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08 18:39 МСК",
+  "updated": "2026-12-08 19:52 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:39:56 12/08/2026",
+  "report_updated": "16:52:38 12/08/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 720,
-  "ir_count": 87,
+  "ir_count": 88,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2090,12 +2090,6 @@
           "position": "L"
         },
         {
-          "sweater": 18,
-          "name": "DYLAN GAMBRELL",
-          "name_key": "dylan gambrell",
-          "position": "C"
-        },
-        {
           "sweater": 19,
           "name": "TYLER PITLICK",
           "name_key": "tyler pitlick",
@@ -2106,6 +2100,12 @@
           "name": "BLAKE COLEMAN",
           "name_key": "blake coleman",
           "position": "L"
+        },
+        {
+          "sweater": 23,
+          "name": "DYLAN GAMBRELL",
+          "name_key": "dylan gambrell",
+          "position": "C"
         },
         {
           "sweater": 24,
@@ -3094,6 +3094,12 @@
           "name": "DYLAN COZENS",
           "name_key": "dylan cozens",
           "position": "C"
+        },
+        {
+          "sweater": 26,
+          "name": "CARTER YAKEMCHUK",
+          "name_key": "carter yakemchuk",
+          "position": "D"
         },
         {
           "sweater": 28,
@@ -4300,12 +4306,6 @@
           "position": "C"
         },
         {
-          "sweater": 92,
-          "name": "GAVIN MCKENNA",
-          "name_key": "gavin mckenna",
-          "position": "L"
-        },
-        {
           "sweater": 95,
           "name": "OLIVER EKMAN-LARSSON",
           "name_key": "oliver ekman larsson",
@@ -4346,6 +4346,13 @@
           "name_key": "marshall rifai",
           "position": "D",
           "ir_date": "2026-10-22"
+        },
+        {
+          "sweater": 92,
+          "name": "GAVIN MCKENNA",
+          "name_key": "gavin mckenna",
+          "position": "L",
+          "ir_date": "2026-12-08"
         }
       ]
     },
@@ -5160,6 +5167,22 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:OTT:carter yakemchuk:2026-12-08",
+      "type": "ACTIVE_ADDED",
+      "team": "OTT",
+      "player": "Carter Yakemchuk",
+      "player_key": "carter yakemchuk",
+      "detected_at": "2026-12-08T16:52:38Z"
+    },
+    {
+      "id": "NEW_IR:TOR:gavin mckenna:2026-12-08",
+      "type": "NEW_IR",
+      "team": "TOR",
+      "player": "Gavin McKenna",
+      "player_key": "gavin mckenna",
+      "detected_at": "2026-12-08T16:52:38Z"
+    },
     {
       "id": "ACTIVE_ADDED:MIN:dylan gambrell:2026-12-08",
       "type": "ACTIVE_ADDED",
