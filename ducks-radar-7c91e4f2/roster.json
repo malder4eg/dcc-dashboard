@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09 22:06 МСК",
+  "updated": "2026-12-09 23:25 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "19:06:18 12/09/2026",
+  "report_updated": "20:25:01 12/09/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 715,
-  "ir_count": 89,
+  "active_count": 714,
+  "ir_count": 90,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -90,12 +90,6 @@
           "position": "L"
         },
         {
-          "sweater": 42,
-          "name": "TIM WASHE",
-          "name_key": "tim washe",
-          "position": "C"
-        },
-        {
           "sweater": 45,
           "name": "BECKETT SENNECKE",
           "name_key": "beckett sennecke",
@@ -150,7 +144,15 @@
           "position": "D"
         }
       ],
-      "ir": []
+      "ir": [
+        {
+          "sweater": 42,
+          "name": "TIM WASHE",
+          "name_key": "tim washe",
+          "position": "C",
+          "ir_date": "2026-12-09"
+        }
+      ]
     },
     "BOS": {
       "name": "Boston Bruins",
@@ -5143,6 +5145,14 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:ANA:tim washe:2026-12-09",
+      "type": "NEW_IR",
+      "team": "ANA",
+      "player": "Tim Washe",
+      "player_key": "tim washe",
+      "detected_at": "2026-12-09T20:25:01Z"
+    },
     {
       "id": "ACTIVE_REMOVED:EDM:isaac howard:2026-12-09",
       "type": "ACTIVE_REMOVED",
