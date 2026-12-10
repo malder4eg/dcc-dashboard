@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09 23:25 МСК",
+  "updated": "2026-12-10 12:31 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "20:25:01 12/09/2026",
+  "report_updated": "09:31:54 12/10/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 714,
-  "ir_count": 90,
+  "ir_count": 91,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -64,6 +64,12 @@
           "name": "TROY TERRY",
           "name_key": "troy terry",
           "position": "R"
+        },
+        {
+          "sweater": 24,
+          "name": "ANTON WAHLBERG",
+          "name_key": "anton wahlberg",
+          "position": "C"
         },
         {
           "sweater": 25,
@@ -194,6 +200,12 @@
           "position": "C"
         },
         {
+          "sweater": 21,
+          "name": "ALEX STEEVES",
+          "name_key": "alex steeves",
+          "position": "C"
+        },
+        {
           "sweater": 27,
           "name": "HAMPUS LINDHOLM",
           "name_key": "hampus lindholm",
@@ -272,12 +284,6 @@
           "position": "L"
         },
         {
-          "sweater": 88,
-          "name": "DAVID PASTRNAK",
-          "name_key": "david pastrnak",
-          "position": "R"
-        },
-        {
           "sweater": 91,
           "name": "NIKITA ZADOROV",
           "name_key": "nikita zadorov",
@@ -303,6 +309,13 @@
           "name_key": "elias lindholm",
           "position": "C",
           "ir_date": "2026-11-30"
+        },
+        {
+          "sweater": 88,
+          "name": "DAVID PASTRNAK",
+          "name_key": "david pastrnak",
+          "position": "R",
+          "ir_date": "2026-12-09"
         }
       ]
     },
@@ -2937,12 +2950,6 @@
           "position": "D"
         },
         {
-          "sweater": 62,
-          "name": "CAREY TERRANCE",
-          "name_key": "carey terrance",
-          "position": "C"
-        },
-        {
           "sweater": 63,
           "name": "MAX SASSON",
           "name_key": "max sasson",
@@ -5146,6 +5153,38 @@
   },
   "events": [
     {
+      "id": "ACTIVE_ADDED:ANA:anton wahlberg:2026-12-10",
+      "type": "ACTIVE_ADDED",
+      "team": "ANA",
+      "player": "Anton Wahlberg",
+      "player_key": "anton wahlberg",
+      "detected_at": "2026-12-10T09:31:54Z"
+    },
+    {
+      "id": "NEW_IR:BOS:david pastrnak:2026-12-10",
+      "type": "NEW_IR",
+      "team": "BOS",
+      "player": "David Pastrnak",
+      "player_key": "david pastrnak",
+      "detected_at": "2026-12-10T09:31:54Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:BOS:alex steeves:2026-12-10",
+      "type": "ACTIVE_ADDED",
+      "team": "BOS",
+      "player": "Alex Steeves",
+      "player_key": "alex steeves",
+      "detected_at": "2026-12-10T09:31:54Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NYR:carey terrance:2026-12-10",
+      "type": "ACTIVE_REMOVED",
+      "team": "NYR",
+      "player": "Carey Terrance",
+      "player_key": "carey terrance",
+      "detected_at": "2026-12-10T09:31:54Z"
+    },
+    {
       "id": "NEW_IR:ANA:tim washe:2026-12-09",
       "type": "NEW_IR",
       "team": "ANA",
@@ -6008,134 +6047,6 @@
       "player": "Alexander Holtz",
       "player_key": "alexander holtz",
       "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "NEW_IR:DAL:radek faksa:2026-12-03",
-      "type": "NEW_IR",
-      "team": "DAL",
-      "player": "Radek Faksa",
-      "player_key": "radek faksa",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:LAK:kirill kirsanov:2026-12-03",
-      "type": "ACTIVE_REMOVED",
-      "team": "LAK",
-      "player": "Kirill Kirsanov",
-      "player_key": "kirill kirsanov",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:MTL:josh anderson:2026-12-03",
-      "type": "RETURNED_FROM_IR",
-      "team": "MTL",
-      "player": "Josh Anderson",
-      "player_key": "josh anderson",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:MTL:brett berard:2026-12-03",
-      "type": "ACTIVE_REMOVED",
-      "team": "MTL",
-      "player": "Brett Berard",
-      "player_key": "brett berard",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NJD:lenni hameenaho:2026-12-03",
-      "type": "ACTIVE_ADDED",
-      "team": "NJD",
-      "player": "Lenni Hameenaho",
-      "player_key": "lenni hameenaho",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:PHI:cole knuble:2026-12-03",
-      "type": "ACTIVE_REMOVED",
-      "team": "PHI",
-      "player": "Cole Knuble",
-      "player_key": "cole knuble",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:PIT:avery hayes:2026-12-03",
-      "type": "ACTIVE_REMOVED",
-      "team": "PIT",
-      "player": "Avery Hayes",
-      "player_key": "avery hayes",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:STL:brandon carlo:2026-12-03",
-      "type": "RETURNED_FROM_IR",
-      "team": "STL",
-      "player": "Brandon Carlo",
-      "player_key": "brandon carlo",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:STL:jimmy snuggerud:2026-12-03",
-      "type": "RETURNED_FROM_IR",
-      "team": "STL",
-      "player": "Jimmy Snuggerud",
-      "player_key": "jimmy snuggerud",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:STL:calle rosen:2026-12-03",
-      "type": "ACTIVE_REMOVED",
-      "team": "STL",
-      "player": "Calle Rosen",
-      "player_key": "calle rosen",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "NEW_IR:TBL:erik cernak:2026-12-03",
-      "type": "NEW_IR",
-      "team": "TBL",
-      "player": "Erik Cernak",
-      "player_key": "erik cernak",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "NEW_IR:TBL:victor hedman:2026-12-03",
-      "type": "NEW_IR",
-      "team": "TBL",
-      "player": "Victor Hedman",
-      "player_key": "victor hedman",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:TBL:dominic james:2026-12-03",
-      "type": "ACTIVE_ADDED",
-      "team": "TBL",
-      "player": "Dominic James",
-      "player_key": "dominic james",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:TBL:nicholas abruzzese:2026-12-03",
-      "type": "ACTIVE_ADDED",
-      "team": "TBL",
-      "player": "Nicholas Abruzzese",
-      "player_key": "nicholas abruzzese",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:WSH:ryan chesley:2026-12-03",
-      "type": "ACTIVE_ADDED",
-      "team": "WSH",
-      "player": "Ryan Chesley",
-      "player_key": "ryan chesley",
-      "detected_at": "2026-12-03T06:48:36Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:WSH:justin holl:2026-12-03",
-      "type": "ACTIVE_REMOVED",
-      "team": "WSH",
-      "player": "Justin Holl",
-      "player_key": "justin holl",
-      "detected_at": "2026-12-03T06:48:36Z"
     }
   ]
 }
