@@ -407,6 +407,12 @@ function placeHeat(place, teamCount) {
   );
 }
 
+function weekTabLabel(week) {
+  return Number(week) === Number(state.data.current_week)
+    ? `${week} неделя`
+    : String(week);
+}
+
 function renderRankTabs() {
   const el =
     document.getElementById(
@@ -426,8 +432,7 @@ function renderRankTabs() {
       .sort((a, b) => Number(a) - Number(b))
       .map(w => ({
         key: `week:${w}`,
-        label: `Неделя ${w}` +
-          (Number(w) === state.data.current_week ? " · сейчас" : "")
+        label: weekTabLabel(w)
       }))
   ];
 
@@ -610,13 +615,7 @@ function renderTabs() {
     },
     ...weeks.map(w => ({
       key: w,
-      label:
-        `Неделя ${w}` +
-        (
-          Number(w) === state.data.current_week
-            ? " · сейчас"
-            : ""
-        )
+      label: weekTabLabel(w)
     }))
   ];
 
