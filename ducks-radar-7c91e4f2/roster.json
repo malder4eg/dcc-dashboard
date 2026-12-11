@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10 22:50 МСК",
+  "updated": "2026-12-11 15:58 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "19:50:47 12/10/2026",
+  "report_updated": "12:58:22 12/11/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 712,
-  "ir_count": 91,
+  "active_count": 715,
+  "ir_count": 87,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -419,6 +419,12 @@
           "position": "D"
         },
         {
+          "sweater": 48,
+          "name": "TYSON KOZAK",
+          "name_key": "tyson kozak",
+          "position": "C"
+        },
+        {
           "sweater": 71,
           "name": "RYAN MCLEOD",
           "name_key": "ryan mcleod",
@@ -434,12 +440,6 @@
           "sweater": 73,
           "name": "ZACH METSA",
           "name_key": "zach metsa",
-          "position": "D"
-        },
-        {
-          "sweater": 82,
-          "name": "CALEB JONES",
-          "name_key": "caleb jones",
           "position": "D"
         },
         {
@@ -475,13 +475,6 @@
           "name_key": "matt grzelcyk",
           "position": "D",
           "ir_date": "2026-10-12"
-        },
-        {
-          "sweater": 48,
-          "name": "TYSON KOZAK",
-          "name_key": "tyson kozak",
-          "position": "C",
-          "ir_date": "2026-11-27"
         },
         {
           "sweater": 86,
@@ -3361,6 +3354,12 @@
           "position": "D"
         },
         {
+          "sweater": 14,
+          "name": "NICK ROBERTSON",
+          "name_key": "nick robertson",
+          "position": "L"
+        },
+        {
           "sweater": 16,
           "name": "JUSTIN BRAZEAU",
           "name_key": "justin brazeau",
@@ -3476,13 +3475,6 @@
         }
       ],
       "ir": [
-        {
-          "sweater": 14,
-          "name": "NICK ROBERTSON",
-          "name_key": "nick robertson",
-          "position": "L",
-          "ir_date": "2026-11-20"
-        },
         {
           "sweater": 25,
           "name": "ELMER SODERBLOM",
@@ -4349,6 +4341,18 @@
       "name": "Utah Mammoth",
       "active": [
         {
+          "sweater": 6,
+          "name": "JOHN MARINO",
+          "name_key": "john marino",
+          "position": "D"
+        },
+        {
+          "sweater": 8,
+          "name": "NICK SCHMALTZ",
+          "name_key": "nick schmaltz",
+          "position": "C"
+        },
+        {
           "sweater": 9,
           "name": "CLAYTON KELLER",
           "name_key": "clayton keller",
@@ -4470,20 +4474,6 @@
         }
       ],
       "ir": [
-        {
-          "sweater": 6,
-          "name": "JOHN MARINO",
-          "name_key": "john marino",
-          "position": "D",
-          "ir_date": "2026-11-01"
-        },
-        {
-          "sweater": 8,
-          "name": "NICK SCHMALTZ",
-          "name_key": "nick schmaltz",
-          "position": "C",
-          "ir_date": "2026-11-17"
-        },
         {
           "sweater": 10,
           "name": "MAVERIC LAMOUREUX",
@@ -5140,6 +5130,46 @@
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:BUF:tyson kozak:2026-12-11",
+      "type": "RETURNED_FROM_IR",
+      "team": "BUF",
+      "player": "Tyson Kozak",
+      "player_key": "tyson kozak",
+      "detected_at": "2026-12-11T12:58:22Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:BUF:caleb jones:2026-12-11",
+      "type": "ACTIVE_REMOVED",
+      "team": "BUF",
+      "player": "Caleb Jones",
+      "player_key": "caleb jones",
+      "detected_at": "2026-12-11T12:58:22Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:PIT:nick robertson:2026-12-11",
+      "type": "RETURNED_FROM_IR",
+      "team": "PIT",
+      "player": "Nick Robertson",
+      "player_key": "nick robertson",
+      "detected_at": "2026-12-11T12:58:22Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:UTA:john marino:2026-12-11",
+      "type": "RETURNED_FROM_IR",
+      "team": "UTA",
+      "player": "John Marino",
+      "player_key": "john marino",
+      "detected_at": "2026-12-11T12:58:22Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:UTA:nick schmaltz:2026-12-11",
+      "type": "RETURNED_FROM_IR",
+      "team": "UTA",
+      "player": "Nick Schmaltz",
+      "player_key": "nick schmaltz",
+      "detected_at": "2026-12-11T12:58:22Z"
+    },
     {
       "id": "ACTIVE_REMOVED:DAL:trey taylor:2026-12-10",
       "type": "ACTIVE_REMOVED",
@@ -6059,94 +6089,6 @@
       "player": "Avery Hayes",
       "player_key": "avery hayes",
       "detected_at": "2026-12-04T16:53:52Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:BOS:ivan ivan:2026-12-04",
-      "type": "ACTIVE_ADDED",
-      "team": "BOS",
-      "player": "Ivan Ivan",
-      "player_key": "ivan ivan",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:CGY:aydar suniev:2026-12-04",
-      "type": "ACTIVE_REMOVED",
-      "team": "CGY",
-      "player": "Aydar Suniev",
-      "player_key": "aydar suniev",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "NEW_IR:MIN:danila yurov:2026-12-04",
-      "type": "NEW_IR",
-      "team": "MIN",
-      "player": "Danila Yurov",
-      "player_key": "danila yurov",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:MIN:quinn hughes:2026-12-04",
-      "type": "RETURNED_FROM_IR",
-      "team": "MIN",
-      "player": "Quinn Hughes",
-      "player_key": "quinn hughes",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NYR:anton blidh:2026-12-04",
-      "type": "ACTIVE_ADDED",
-      "team": "NYR",
-      "player": "Anton Blidh",
-      "player_key": "anton blidh",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:OTT:warren foegele:2026-12-04",
-      "type": "RETURNED_FROM_IR",
-      "team": "OTT",
-      "player": "Warren Foegele",
-      "player_key": "warren foegele",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:PHI:cole knuble:2026-12-04",
-      "type": "ACTIVE_ADDED",
-      "team": "PHI",
-      "player": "Cole Knuble",
-      "player_key": "cole knuble",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:TBL:nicholas abruzzese:2026-12-04",
-      "type": "ACTIVE_REMOVED",
-      "team": "TBL",
-      "player": "Nicholas Abruzzese",
-      "player_key": "nicholas abruzzese",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:UTA:tomas lavoie:2026-12-04",
-      "type": "ACTIVE_ADDED",
-      "team": "UTA",
-      "player": "Tomas Lavoie",
-      "player_key": "tomas lavoie",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:UTA:gregor biber:2026-12-04",
-      "type": "ACTIVE_REMOVED",
-      "team": "UTA",
-      "player": "Gregor Biber",
-      "player_key": "gregor biber",
-      "detected_at": "2026-12-04T08:37:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:VGK:alexander holtz:2026-12-04",
-      "type": "ACTIVE_ADDED",
-      "team": "VGK",
-      "player": "Alexander Holtz",
-      "player_key": "alexander holtz",
-      "detected_at": "2026-12-04T08:37:53Z"
     }
   ]
 }
