@@ -66,7 +66,8 @@
           <p id="trend-note" class="note"></p>
         </div>
         <div class="tabs trend-modes" aria-label="Показатель графика">
-          <button type="button" data-trend-mode="cumulative" class="active">Место за сезон</button>
+          <button type="button" data-trend-mode="h2h" class="active">Турнирная таблица H2H</button>
+          <button type="button" data-trend-mode="cumulative">Категорийный рейтинг</button>
           <button type="button" data-trend-mode="weekly-rank">Место за неделю</button>
           <button type="button" data-trend-mode="weekly-average">Среднее за неделю</button>
         </div>
@@ -78,7 +79,7 @@
             <button type="button" id="trend-ducks">Mighty Ducks</button>
             <button type="button" id="trend-none">Снять все</button>
           </div>
-          <label class="trend-current"><input type="checkbox" id="trend-current" checked> Текущая неделя</label>
+          <label class="trend-current"><input type="checkbox" id="trend-current"> Текущая неделя</label>
         </div>
         <div id="trend-teams" class="trend-teams" aria-label="Выбор команд"></div>
         <div class="trend-scroll"><div id="trend-chart"></div></div>
@@ -115,7 +116,7 @@
   </main>
 
   <footer>Данные ESPN проверяются примерно раз в час. Секреты авторизации не передаются в браузер.</footer>
-  <script src="app.js?v=trend1"></script>
+  <script src="app.js?v=trend2"></script>
   <script src="players.js"></script>
 </body>
 </html>

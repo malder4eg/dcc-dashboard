@@ -987,14 +987,14 @@ function renderAll(refreshOptions = true) {
 
 
 const trend = {
-  mode: "cumulative",
+  mode: "h2h",
   selected: new Set(),
-  includeCurrent: true,
+  includeCurrent: false,
   teams: [],
   weeks: [],
   series: {}
 };
-const trendColors = ["#2563eb","#dc2626","#059669","#9333ea","#c2410c","#0891b2","#a21caf","#475569","#b45309","#0f766e","#db2777","#4f46e5","#65a30d","#0369a1","#9f1239","#7c3aed"];
+const trendColors = ["#2563eb","#dc2626","#059669","#9333ea","#c2410c","#0891b2","#a21caf","#475569","#ff7900","#0f766e","#db2777","#4f46e5","#65a30d","#0369a1","#9f1239","#7c3aed"];
 
 function rankAverages(places) {
   const values = Object.values(places).map(p=>p.avg).filter(v=>v!==null);
@@ -1003,12 +1003,56 @@ function rankAverages(places) {
   ]));
 }
 
+
+function buildH2hHistory(weeks, teams) {
+  const records = Object.fromEntries(teams.map(t=>[t.id,{wins:0,losses:0,ties:0}]));
+  const history = {};
+  for(const w of weeks) {
+    const week=state.data.weeks[w];
+    const byName=new Map(week.teams.map(t=>[t.name,t]));
+    const pairs=week.pairs||[];
+    // Only calculate a week when all teams have a matchup and usable stats.
+    const ready=pairs.length*2===teams.length && new Set(pairs.flat()).size===teams.length &&
+      pairs.every(pair=>pair.length===2 && pair.every(name=>{
+        const team=byName.get(name);
+        return team && Object.values(team.stats).some(v=>v!==null&&v!==undefined);
+      }));
+    if(!ready){history[w]=null;continue;}
+    for(const [a,b] of pairs) {
+      const x=byName.get(a),y=byName.get(b);
+      for(const cat of state.data.categories){
+        let diff=0;
+        const av=x.stats[cat.key],bv=y.stats[cat.key];
+        // ESPN minimum applies to ratio categories only, not W/SV/SO.
+        if(["GAA","SV%"].includes(cat.key)&&(x.ineligible_goalies||y.ineligible_goalies)){
+          diff=Number(!x.ineligible_goalies)-Number(!y.ineligible_goalies);
+        }else if(av!=null&&bv!=null){
+          diff=Math.sign(Number(av)-Number(bv))*(cat.lower?-1:1);
+        }else if(av!=null||bv!=null){
+          diff=av!=null?1:-1;
+        }
+        records[x.id][diff>0?"wins":diff<0?"losses":"ties"]++;
+        records[y.id][diff<0?"wins":diff>0?"losses":"ties"]++;
+      }
+    }
+    const snapshot=Object.fromEntries(Object.entries(records).map(([id,r])=>{
+      const total=r.wins+r.losses+r.ties;
+      return [id,{...r,pct:total?(r.wins+r.ties/2)/total:null}];
+    }));
+    const vals=Object.values(snapshot).map(r=>r.pct).filter(v=>v!==null);
+    Object.values(snapshot).forEach(r=>{r.rank=r.pct===null?null:1+vals.filter(v=>v>r.pct).length;});
+    history[w]=snapshot;
+  }
+  return history;
+}
+
 function buildTrendData() {
   trend.weeks = Object.keys(state.data.weeks).sort((a,b)=>Number(a)-Number(b));
   const allTeams = new Map();
   trend.weeks.forEach(w=>state.data.weeks[w].teams.forEach(t=>allTeams.set(String(t.id),t.name)));
-  trend.teams = [...allTeams.entries()].sort((a,b)=>Number(a[0])-Number(b[0])).map(([id,name],i)=>({id,name,color:trendColors[i%trendColors.length]}));
+  trend.teams = [...allTeams.entries()].sort((a,b)=>Number(a[0])-Number(b[0])).map(([id,name],i)=>({id,name,color:id==="12"?"#ff7900":trendColors[i%trendColors.length]}));
   trend.series = Object.fromEntries(trend.teams.map(t=>[t.id,[]]));
+  const h2hHistory=buildH2hHistory(trend.weeks,trend.teams);
   for (const w of trend.weeks) {
     const weekly = categoryPlaces(state.data.weeks[w].teams);
     const weeklyRanks = rankAverages(weekly);
@@ -1018,6 +1062,8 @@ function buildTrendData() {
       const avg=weekly[t.id]?.avg ?? null;
       trend.series[t.id].push({
         week:w,
+        h2h:h2hHistory[w]?.[t.id]?.rank ?? null,
+        h2hRecord:h2hHistory[w]?.[t.id] ?? null,
         "weekly-average":avg,
         "weekly-rank":weeklyRanks[t.id] ?? null,
         cumulative:avg===null ? null : cumulativeRanks[t.id] ?? null
@@ -1035,7 +1081,8 @@ function renderTrend() {
   const lastWeek=weeks[weeks.length-1];
   const teams=trend.teams.filter(t=>trend.selected.has(t.id));
   const labels={
-    cumulative:"Накопленное место среди команд по среднему месту в 16 категориях. Не официальная таблица H2H ESPN.",
+    h2h:"Турнирная динамика H2H: место среди 16 команд по накопленному PCT (победы + половина ничьих). При равном PCT — одинаковое место; дополнительные тай-брейки ESPN не учитываются. Текущая неделя при включении — предварительная проекция.",
+    cumulative:"Накопленное место среди команд по среднему месту в 16 категориях. Не турнирная таблица H2H ESPN.",
     "weekly-rank":"Место среди 16 команд по среднему месту в категориях за каждую отдельную неделю.",
     "weekly-average":"Среднее арифметическое мест по доступным категориям за каждую отдельную неделю."
   };
@@ -1080,7 +1127,9 @@ function renderTrend() {
     vals.forEach((v,i)=>{
       if(v===null)return;
       const pending=Number(weeks[i])===Number(state.data.current_week);
-      const caption=t.name+' · неделя '+weeks[i]+': '+trendFormat(v)+(pending?' (текущий срез)':'');
+      const rec=trend.series[t.id].find(p=>p.week===weeks[i])?.h2hRecord;
+      const recordText=trend.mode==='h2h'&&rec?' · '+rec.wins+'–'+rec.losses+'–'+rec.ties+' · PCT '+rec.pct.toFixed(3):'';
+      const caption=t.name+' · неделя '+weeks[i]+': '+trendFormat(v)+recordText+(pending?' (предварительно)':'');
       svg+='<circle class="trend-point" tabindex="0" role="button" aria-label="'+esc(caption)+'" data-caption="'+esc(caption)+'" cx="'+x(i)+'" cy="'+y(v)+'" r="'+(teams.length<=3?4.8:3.3)+'" fill="'+(pending?'white':t.color)+'" stroke="'+t.color+'" stroke-width="1.8"><title>'+esc(caption)+'</title></circle>';
     });
   });
