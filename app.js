@@ -5,7 +5,8 @@ const state = {
   sortDir: -1,
   rankSortKey: "avg",
   rankSortDir: 1,
-  rankScope: "week"
+  rankScope: "week",
+  rankWeek: null
 };
 
 function esc(value) {
@@ -226,8 +227,8 @@ function currentView() {
 }
 
 function rankView() {
-  if (state.rankScope === "week" && state.period !== "season") {
-    return currentView();
+  if (state.rankScope === "week") {
+    return state.data.weeks[state.rankWeek || String(state.data.current_week)];
   }
 
   return buildSeasonView(
@@ -413,11 +414,6 @@ function renderRankTabs() {
     );
 
   const buttons = [
-    ...(state.period !== "season" ? [{
-      key: "week",
-      label: `Неделя ${state.period}` +
-        (Number(state.period) === state.data.current_week ? " · сейчас" : "")
-    }] : []),
     {
       key: "season",
       label: "Сезон ESPN"
@@ -425,14 +421,21 @@ function renderRankTabs() {
     {
       key: "completed",
       label: "Только завершённые"
-    }
+    },
+    ...Object.keys(state.data.weeks)
+      .sort((a, b) => Number(a) - Number(b))
+      .map(w => ({
+        key: `week:${w}`,
+        label: `Неделя ${w}` +
+          (Number(w) === state.data.current_week ? " · сейчас" : "")
+      }))
   ];
 
   el.innerHTML = buttons
     .map(
       item =>
         `<button data-rank-scope="${item.key}" ` +
-        `class="${state.rankScope === item.key ? "active" : ""}">` +
+        `class="${(state.rankScope === "week" ? `week:${state.rankWeek || state.data.current_week}` : state.rankScope) === item.key ? "active" : ""}">` +
         `${item.label}</button>`
     )
     .join("");
@@ -443,9 +446,15 @@ function renderRankTabs() {
       button.addEventListener(
         "click",
         () => {
-          state.rankScope =
-            button.dataset.rankScope;
-
+          const scope = button.dataset.rankScope;
+          if (scope.startsWith("week:")) {
+            state.rankScope = "week";
+            state.rankWeek = scope.slice(5);
+          } else {
+            state.rankScope = scope;
+          }
+          state.rankSortKey = "avg";
+          state.rankSortDir = 1;
           renderRanks();
         }
       );
@@ -573,9 +582,10 @@ function renderRanks() {
     });
 
   const weeksText = view.included_weeks?.join(", ") || "—";
-  const isWeek = state.rankScope === "week" && state.period !== "season";
+  const isWeek = state.rankScope === "week";
+  const rankWeek = state.rankWeek || String(state.data.current_week);
   const periodNote = isWeek
-    ? `Неделя ${state.period}: ${Number(state.period) === state.data.current_week
+    ? `Неделя ${rankWeek}: ${Number(rankWeek) === state.data.current_week
         ? "текущий срез матчапа"
         : "итоги завершённой недели"}.`
     : state.rankScope === "completed"
@@ -623,6 +633,7 @@ function renderTabs() {
     button.addEventListener("click", () => {
       state.period = button.dataset.period;
       state.rankScope = state.period === "season" ? "season" : "week";
+      if (state.period !== "season") state.rankWeek = state.period;
       state.rankSortKey = "avg";
       state.rankSortDir = 1;
       renderAll();
@@ -918,6 +929,7 @@ function setOpponent() {
     );
 
     state.rankScope = "week";
+    state.rankWeek = state.period;
     state.rankSortKey = "avg";
     state.rankSortDir = 1;
     renderTabs();
@@ -995,6 +1007,7 @@ async function init() {
     state.period = String(
       state.data.current_week
     );
+    state.rankWeek = state.period;
 
     document.title =
       `${state.data.league} — категорийная таблица`;
