@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#111b2e">
   <title>Don Cherry Cup — категорийная таблица</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=trend1">
 </head>
 <body>
   <header class="hero">
@@ -59,6 +59,33 @@
       </div>
       <div id="compare" class="compare-card"></div>
     </section>
+    <section aria-labelledby="trend-heading" class="compare-section">
+      <div class="section-head">
+        <div>
+          <h2 id="trend-heading">Динамика команд</h2>
+          <p id="trend-note" class="note"></p>
+        </div>
+        <div class="tabs trend-modes" aria-label="Показатель графика">
+          <button type="button" data-trend-mode="cumulative" class="active">Место за сезон</button>
+          <button type="button" data-trend-mode="weekly-rank">Место за неделю</button>
+          <button type="button" data-trend-mode="weekly-average">Среднее за неделю</button>
+        </div>
+      </div>
+      <div class="trend-card">
+        <div class="trend-toolbar">
+          <div class="tabs">
+            <button type="button" id="trend-all">Все команды</button>
+            <button type="button" id="trend-ducks">Mighty Ducks</button>
+            <button type="button" id="trend-none">Снять все</button>
+          </div>
+          <label class="trend-current"><input type="checkbox" id="trend-current" checked> Текущая неделя</label>
+        </div>
+        <div id="trend-teams" class="trend-teams" aria-label="Выбор команд"></div>
+        <div class="trend-scroll"><div id="trend-chart"></div></div>
+        <p id="trend-detail" class="trend-detail" aria-live="polite"></p>
+      </div>
+      <p class="legend">Выберите любые команды. Наведите на точку или нажмите на неё, чтобы увидеть значение. Пунктир до текущей недели — предварительный результат.</p>
+    </section>
     <section aria-labelledby="roster-heading" class="compare-section">
       <div class="section-head">
         <div>
@@ -88,7 +115,7 @@
   </main>
 
   <footer>Данные ESPN проверяются примерно раз в час. Секреты авторизации не передаются в браузер.</footer>
-  <script src="app.js"></script>
+  <script src="app.js?v=trend1"></script>
   <script src="players.js"></script>
 </body>
 </html>

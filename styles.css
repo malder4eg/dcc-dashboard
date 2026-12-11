@@ -344,3 +344,24 @@ button:disabled { opacity: .45; cursor: default; }
     min-width: 170px;
   }
 }
+
+/* Team progress chart */
+.trend-card { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:16px 18px 12px; box-shadow:0 6px 22px rgba(16,24,40,.05); }
+.trend-toolbar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:13px; }
+.trend-toolbar .tabs { justify-content:flex-start; }
+.trend-current { display:flex; align-items:center; gap:7px; color:var(--muted); font-size:13px; cursor:pointer; }
+.trend-current input,.trend-team input { accent-color:var(--navy); }
+.trend-teams { display:grid; grid-template-columns:repeat(auto-fit,minmax(205px,1fr)); gap:7px; margin-bottom:18px; }
+.trend-team { display:flex; align-items:center; gap:7px; border:1px solid var(--line); border-radius:8px; padding:7px 9px; font-size:12px; cursor:pointer; min-width:0; }
+.trend-team.is-selected { background:#f7f9fc; border-color:#c4cbd6; }
+.trend-team input { margin:0; flex-shrink:0; }
+.trend-team .trend-swatch { width:13px; height:4px; border-radius:2px; flex-shrink:0; }
+.trend-team .trend-name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.trend-team .trend-last { margin-left:auto; color:var(--muted); font-variant-numeric:tabular-nums; flex-shrink:0; font-weight:650; }
+.trend-scroll { overflow-x:auto; }
+#trend-chart svg { display:block; width:100%; min-width:570px; height:auto; font-family:inherit; }
+#trend-chart .trend-point { cursor:pointer; outline:none; }
+#trend-chart .trend-point:focus { stroke:#111b2e; stroke-width:3; }
+.trend-detail { min-height:20px; margin:9px 0 0; color:var(--muted); font-size:13px; font-variant-numeric:tabular-nums; }
+.trend-empty { padding:55px 10px; text-align:center; color:var(--muted); }
+@media(max-width:760px){.trend-card{padding:12px}.trend-teams{grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}.trend-toolbar{align-items:flex-start}.trend-team{padding:7px 6px}}

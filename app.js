@@ -91,16 +91,15 @@ function heat(cat, value, values) {
   return `background:hsl(148 ${sat}% ${light}%);color:${text}`;
 }
 
-function buildSeasonView(includeCurrent = true) {
+function buildSeasonView(includeCurrent = true, throughWeek = Infinity) {
   const cats = state.data.categories;
 
   const selectedWeeks = Object.entries(
     state.data.weeks
   )
     .filter(([weekNumber]) =>
-      includeCurrent ||
-      Number(weekNumber) <
-        Number(state.data.current_week)
+      Number(weekNumber) <= throughWeek && (includeCurrent ||
+      Number(weekNumber) < Number(state.data.current_week))
     )
     .map(([, week]) => week);
 
@@ -986,6 +985,125 @@ function renderAll(refreshOptions = true) {
   renderCompare();
 }
 
+
+const trend = {
+  mode: "cumulative",
+  selected: new Set(),
+  includeCurrent: true,
+  teams: [],
+  weeks: [],
+  series: {}
+};
+const trendColors = ["#2563eb","#dc2626","#059669","#9333ea","#c2410c","#0891b2","#a21caf","#475569","#b45309","#0f766e","#db2777","#4f46e5","#65a30d","#0369a1","#9f1239","#7c3aed"];
+
+function rankAverages(places) {
+  const values = Object.values(places).map(p=>p.avg).filter(v=>v!==null);
+  return Object.fromEntries(Object.entries(places).map(([id,p])=>[
+    id, p.avg===null ? null : 1+values.filter(v=>v<p.avg).length
+  ]));
+}
+
+function buildTrendData() {
+  trend.weeks = Object.keys(state.data.weeks).sort((a,b)=>Number(a)-Number(b));
+  const allTeams = new Map();
+  trend.weeks.forEach(w=>state.data.weeks[w].teams.forEach(t=>allTeams.set(String(t.id),t.name)));
+  trend.teams = [...allTeams.entries()].sort((a,b)=>Number(a[0])-Number(b[0])).map(([id,name],i)=>({id,name,color:trendColors[i%trendColors.length]}));
+  trend.series = Object.fromEntries(trend.teams.map(t=>[t.id,[]]));
+  for (const w of trend.weeks) {
+    const weekly = categoryPlaces(state.data.weeks[w].teams);
+    const weeklyRanks = rankAverages(weekly);
+    const cumulative = categoryPlaces(buildSeasonView(true,Number(w)).teams);
+    const cumulativeRanks = rankAverages(cumulative);
+    for(const t of trend.teams) {
+      const avg=weekly[t.id]?.avg ?? null;
+      trend.series[t.id].push({
+        week:w,
+        "weekly-average":avg,
+        "weekly-rank":weeklyRanks[t.id] ?? null,
+        cumulative:avg===null ? null : cumulativeRanks[t.id] ?? null
+      });
+    }
+  }
+}
+
+function trendFormat(v) {
+  return v===null || v===undefined ? "–" : trend.mode==="weekly-average" ? v.toFixed(2).replace(".",",") : String(v);
+}
+
+function renderTrend() {
+  const weeks=trend.weeks.filter(w=>trend.includeCurrent || Number(w)<Number(state.data.current_week));
+  const lastWeek=weeks[weeks.length-1];
+  const teams=trend.teams.filter(t=>trend.selected.has(t.id));
+  const labels={
+    cumulative:"Накопленное место среди команд по среднему месту в 16 категориях. Не официальная таблица H2H ESPN.",
+    "weekly-rank":"Место среди 16 команд по среднему месту в категориях за каждую отдельную неделю.",
+    "weekly-average":"Среднее арифметическое мест по доступным категориям за каждую отдельную неделю."
+  };
+  document.getElementById("trend-note").textContent=labels[trend.mode]+" Чем выше линия, тем лучше.";
+  document.querySelectorAll("[data-trend-mode]").forEach(b=>b.classList.toggle("active",b.dataset.trendMode===trend.mode));
+  const list=document.getElementById("trend-teams");
+  list.innerHTML=[...trend.teams].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>{
+    const checked=trend.selected.has(t.id);
+    const v=trend.series[t.id].find(p=>p.week===lastWeek)?.[trend.mode]??null;
+    return '<label class="trend-team '+(checked?'is-selected':'')+'"><input type="checkbox" data-trend-team="'+t.id+'" '+(checked?'checked':'')+'><span class="trend-swatch" style="background:'+t.color+'"></span><span class="trend-name" title="'+esc(t.name)+'">'+esc(t.name)+'</span><span class="trend-last">'+trendFormat(v)+'</span></label>';
+  }).join("");
+  list.querySelectorAll("input").forEach(input=>input.addEventListener("change",()=>{
+    if(input.checked) trend.selected.add(input.dataset.trendTeam);else trend.selected.delete(input.dataset.trendTeam);
+    renderTrend();
+    list.querySelector('[data-trend-team="'+input.dataset.trendTeam+'"]')?.focus();
+  }));
+  const detail=document.getElementById("trend-detail");
+  detail.textContent=teams.length+" из "+trend.teams.length+" команд · "+weeks.length+" нед.";
+  const host=document.getElementById("trend-chart");
+  if(!teams.length||!weeks.length){host.innerHTML='<div class="trend-empty">Выберите команды и доступные недели для отображения графика.</div>';return;}
+  const W=1120,H=440,L=48,R=25,T=23,B=47, N=Math.max(2,trend.teams.length);
+  const x=i=>L+(W-L-R)*(weeks.length===1?.5:i/(weeks.length-1));
+  const y=v=>T+(H-T-B)*(v-1)/(N-1);
+  let svg='<svg viewBox="0 0 '+W+' '+H+'" role="group" aria-label="Динамика мест команд по неделям">';
+  const grid=[1,4,7,10,13,N].filter((v,i,a)=>v<=N&&a.indexOf(v)===i);
+  grid.forEach(v=>{svg+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#e4e7ec"/><text x="'+(L-12)+'" y="'+(y(v)+4)+'" text-anchor="end" fill="#667085" font-size="12">'+v+'</text>';});
+  weeks.forEach((w,i)=>{
+    const xx=x(i),current=Number(w)===Number(state.data.current_week);
+    svg+='<line x1="'+xx+'" x2="'+xx+'" y1="'+T+'" y2="'+(H-B)+'" stroke="'+(current?'#aab5c5':'#f0f2f5')+'" '+(current?'stroke-dasharray="4 4"':'')+'/><text x="'+xx+'" y="'+(H-B+23)+'" text-anchor="middle" fill="'+(current?'#111b2e':'#667085')+'" font-size="12" font-weight="'+(current?'700':'400')+'">'+w+(current?'*':'')+'</text>';
+  });
+  svg+='<text x="'+((L+W-R)/2)+'" y="'+(H-5)+'" text-anchor="middle" fill="#667085" font-size="12">Неделя</text>';
+  // Draw the selected series with stable colors; draw Mighty Ducks last.
+  const ordered=[...teams].sort((a,b)=>Number(a.id==="12")-Number(b.id==="12"));
+  ordered.forEach(t=>{
+    const vals=weeks.map(w=>trend.series[t.id].find(p=>p.week===w)?.[trend.mode]??null);
+    const thick=teams.length<=3||t.id==="12"?3:1.9;
+    for(let i=1;i<vals.length;i++){
+      if(vals[i]===null||vals[i-1]===null)continue;
+      const pending=Number(weeks[i])===Number(state.data.current_week);
+      svg+='<line x1="'+x(i-1)+'" y1="'+y(vals[i-1])+'" x2="'+x(i)+'" y2="'+y(vals[i])+'" stroke="'+t.color+'" stroke-width="'+thick+'" stroke-linecap="round" '+(pending?'stroke-dasharray="7 5"':'')+'/>';
+    }
+    vals.forEach((v,i)=>{
+      if(v===null)return;
+      const pending=Number(weeks[i])===Number(state.data.current_week);
+      const caption=t.name+' · неделя '+weeks[i]+': '+trendFormat(v)+(pending?' (текущий срез)':'');
+      svg+='<circle class="trend-point" tabindex="0" role="button" aria-label="'+esc(caption)+'" data-caption="'+esc(caption)+'" cx="'+x(i)+'" cy="'+y(v)+'" r="'+(teams.length<=3?4.8:3.3)+'" fill="'+(pending?'white':t.color)+'" stroke="'+t.color+'" stroke-width="1.8"><title>'+esc(caption)+'</title></circle>';
+    });
+  });
+  host.innerHTML=svg+'</svg>';
+  host.querySelectorAll(".trend-point").forEach(p=>{
+    const show=()=>{detail.textContent=p.dataset.caption;};
+    p.addEventListener("mouseenter",show);p.addEventListener("focus",show);p.addEventListener("click",show);
+    p.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();show();}});
+  });
+}
+
+function initTrend() {
+  buildTrendData();
+  const ducks=trend.teams.find(t=>t.id==="12")||trend.teams[0];
+  if(ducks)trend.selected.add(ducks.id);
+  document.getElementById("trend-all").addEventListener("click",()=>{trend.selected=new Set(trend.teams.map(t=>t.id));renderTrend();});
+  document.getElementById("trend-none").addEventListener("click",()=>{trend.selected.clear();renderTrend();});
+  document.getElementById("trend-ducks").addEventListener("click",()=>{trend.selected=new Set(ducks?[ducks.id]:[]);renderTrend();});
+  document.getElementById("trend-current").addEventListener("change",e=>{trend.includeCurrent=e.target.checked;renderTrend();});
+  document.querySelectorAll("[data-trend-mode]").forEach(b=>b.addEventListener("click",()=>{trend.mode=b.dataset.trendMode;renderTrend();}));
+  renderTrend();
+}
+
 async function init() {
   try {
     const response = await fetch(
@@ -1038,6 +1156,7 @@ async function init() {
       );
 
     renderAll();
+    initTrend();
 
   } catch (error) {
     document.querySelector("main").innerHTML =
