@@ -1137,11 +1137,11 @@ function renderTrend() {
     svg+='<line x1="'+xx+'" x2="'+xx+'" y1="'+T+'" y2="'+(H-B)+'" stroke="'+(current?'#aab5c5':'#f0f2f5')+'" '+(current?'stroke-dasharray="4 4"':'')+'/><text x="'+xx+'" y="'+(H-B+23)+'" text-anchor="middle" fill="'+(current?'#111b2e':'#667085')+'" font-size="12" font-weight="'+(current?'700':'400')+'">'+w+(current?'*':'')+'</text>';
   });
   svg+='<text x="'+((L+W-R)/2)+'" y="'+(H-5)+'" text-anchor="middle" fill="#667085" font-size="12">Неделя</text>';
-  // Draw the selected series with stable colors; draw Mighty Ducks last.
-  const ordered=[...teams].sort((a,b)=>Number(a.id==="12")-Number(b.id==="12"));
+  // Draw all selected teams with equal emphasis and stable colors.
+  const ordered=[...teams];
   ordered.forEach(t=>{
     const vals=weeks.map(w=>trend.series[t.id].find(p=>p.week===w)?.[trend.mode]??null);
-    const thick=teams.length<=3||t.id==="12"?3:1.9;
+    const thick=teams.length<=3?3:1.9;
     for(let i=1;i<vals.length;i++){
       if(vals[i]===null||vals[i-1]===null)continue;
       const pending=Number(weeks[i])===Number(state.data.current_week);
@@ -1166,11 +1166,9 @@ function renderTrend() {
 
 function initTrend() {
   buildTrendData();
-  const ducks=trend.teams.find(t=>t.id==="12")||trend.teams[0];
-  if(ducks)trend.selected.add(ducks.id);
+  trend.selected=new Set(trend.teams.map(t=>t.id));
   document.getElementById("trend-all").addEventListener("click",()=>{trend.selected=new Set(trend.teams.map(t=>t.id));renderTrend();});
   document.getElementById("trend-none").addEventListener("click",()=>{trend.selected.clear();renderTrend();});
-  document.getElementById("trend-ducks").addEventListener("click",()=>{trend.selected=new Set(ducks?[ducks.id]:[]);renderTrend();});
   document.getElementById("trend-current").addEventListener("change",e=>{trend.includeCurrent=e.target.checked;renderTrend();});
   document.querySelectorAll("[data-trend-mode]").forEach(b=>b.addEventListener("click",()=>{trend.mode=b.dataset.trendMode;renderTrend();}));
   renderTrend();
