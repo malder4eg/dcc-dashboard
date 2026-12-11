@@ -5,7 +5,7 @@ const state = {
   sortDir: -1,
   rankSortKey: "avg",
   rankSortDir: 1,
-  rankScope: "season"
+  rankScope: "week"
 };
 
 function esc(value) {
@@ -226,8 +226,12 @@ function currentView() {
 }
 
 function rankView() {
+  if (state.rankScope === "week" && state.period !== "season") {
+    return currentView();
+  }
+
   return buildSeasonView(
-    state.rankScope === "season"
+    state.rankScope !== "completed"
   );
 }
 
@@ -409,6 +413,11 @@ function renderRankTabs() {
     );
 
   const buttons = [
+    ...(state.period !== "season" ? [{
+      key: "week",
+      label: `Неделя ${state.period}` +
+        (Number(state.period) === state.data.current_week ? " · сейчас" : "")
+    }] : []),
     {
       key: "season",
       label: "Сезон ESPN"
@@ -563,22 +572,19 @@ function renderRanks() {
       });
     });
 
-  const weeksText =
-    view.included_weeks.length
-      ? view.included_weeks.join(", ")
-      : "—";
+  const weeksText = view.included_weeks?.join(", ") || "—";
+  const isWeek = state.rankScope === "week" && state.period !== "season";
+  const periodNote = isWeek
+    ? `Неделя ${state.period}: ${Number(state.period) === state.data.current_week
+        ? "текущий срез матчапа"
+        : "итоги завершённой недели"}.`
+    : state.rankScope === "completed"
+      ? `Только завершённые недели: ${weeksText}. Текущий матчап не учитывается.`
+      : `Сезон ESPN: недели ${weeksText}, включая текущий матчап.`;
 
   document.getElementById("ranks-note").textContent =
-    state.rankScope === "season"
-      ? (
-          `Сезон ESPN: недели ${weeksText}, включая текущий матчап. ` +
-          `Эти исходные цифры должны совпадать с ESPN Season Stats. ` +
-          `1 — лучшее место, GAA ранжируется наоборот.`
-        )
-      : (
-          `Только завершённые недели: ${weeksText}. Текущий матчап не учитывается. ` +
-          `1 — лучшее место, GAA ранжируется наоборот.`
-        );
+    periodNote + " 1 — лучшее место, GAA ранжируется наоборот. " +
+    "Среднее рассчитывается по доступным категориям; пропуски не учитываются.";
 }
 
 function renderTabs() {
@@ -616,6 +622,9 @@ function renderTabs() {
   el.querySelectorAll("button").forEach(button => {
     button.addEventListener("click", () => {
       state.period = button.dataset.period;
+      state.rankScope = state.period === "season" ? "season" : "week";
+      state.rankSortKey = "avg";
+      state.rankSortDir = 1;
       renderAll();
     });
   });
@@ -908,8 +917,12 @@ function setOpponent() {
       state.data.current_week
     );
 
+    state.rankScope = "week";
+    state.rankSortKey = "avg";
+    state.rankSortDir = 1;
     renderTabs();
     renderTable();
+    renderRanks();
     teamOptions();
   }
 
