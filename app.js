@@ -1004,6 +1004,29 @@ function rankAverages(places) {
 }
 
 
+// 2026/27 DCC division membership, verified against the ESPN standings.
+const dccDivisions = [["6","12","15","3","17","11","1","9"],["19","18","14","2","13","16","4","8"]];
+
+function h2hStandingsRanks(snapshot) {
+  const valid=Object.entries(snapshot).filter(([,r])=>r.pct!==null);
+  const known=new Set(dccDivisions.flat());
+  const divisionComplete=valid.length===known.size && valid.every(([id])=>known.has(id));
+  // ESPN lists division winners before the remaining teams. In a division
+  // lead tie, the historical ESPN tie-break is not present in the snapshot.
+  // Return null rather than assign an unverified division winner.
+  if(!divisionComplete)return null;
+  const leaders=[];
+  for(const division of dccDivisions){
+    const sorted=division.slice().sort((a,b)=>snapshot[b].pct-snapshot[a].pct);
+    if(snapshot[sorted[0]].pct===snapshot[sorted[1]].pct)return null;
+    leaders.push(sorted[0]);
+  }
+  const leadersSet=new Set(leaders);
+  const groupRank=(id,group,offset)=>offset+1+group.filter(other=>snapshot[other].pct>snapshot[id].pct).length;
+  const others=valid.map(([id])=>id).filter(id=>!leadersSet.has(id));
+  return Object.fromEntries(valid.map(([id])=>[id,leadersSet.has(id)?groupRank(id,leaders,0):groupRank(id,others,leaders.length)]));
+}
+
 function buildH2hHistory(weeks, teams) {
   const records = Object.fromEntries(teams.map(t=>[t.id,{wins:0,losses:0,ties:0}]));
   const history = {};
@@ -1039,8 +1062,8 @@ function buildH2hHistory(weeks, teams) {
       const total=r.wins+r.losses+r.ties;
       return [id,{...r,pct:total?(r.wins+r.ties/2)/total:null}];
     }));
-    const vals=Object.values(snapshot).map(r=>r.pct).filter(v=>v!==null);
-    Object.values(snapshot).forEach(r=>{r.rank=r.pct===null?null:1+vals.filter(v=>v>r.pct).length;});
+    const ranks=h2hStandingsRanks(snapshot);
+    Object.entries(snapshot).forEach(([id,r])=>{r.rank=ranks?.[id]??null;});
     history[w]=snapshot;
   }
   return history;
@@ -1081,7 +1104,7 @@ function renderTrend() {
   const lastWeek=weeks[weeks.length-1];
   const teams=trend.teams.filter(t=>trend.selected.has(t.id));
   const labels={
-    h2h:"Турнирная динамика H2H: место среди 16 команд по накопленному PCT (победы + половина ничьих). При равном PCT — одинаковое место; дополнительные тай-брейки ESPN не учитываются. Текущая неделя при включении — предварительная проекция.",
+    h2h:"Турнирная динамика H2H: лидеры дивизионов занимают первые два места, остальные — по накопленному PCT (победы + половина ничьих). При равном PCT — одинаковое место, при ничьей за лидерство дивизиона точка пропускается: исторические тай-брейки ESPN недоступны. Текущая неделя при включении — предварительная проекция.",
     cumulative:"Накопленное место среди команд по среднему месту в 16 категориях. Не турнирная таблица H2H ESPN.",
     "weekly-rank":"Место среди 16 команд по среднему месту в категориях за каждую отдельную неделю.",
     "weekly-average":"Среднее арифметическое мест по доступным категориям за каждую отдельную неделю."
