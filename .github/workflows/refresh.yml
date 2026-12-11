@@ -83,8 +83,12 @@ jobs:
       - name: Calculate DCC daily impact as part of morning refresh
         shell: bash
         run: |
-          python daily_impact.py
-          python -c 'import json; from datetime import datetime,timedelta; from zoneinfo import ZoneInfo; d=json.load(open("ducks-radar-7c91e4f2/daily_impact.json")); expected=(datetime.now(ZoneInfo("Europe/Moscow")).date()-timedelta(days=1)).isoformat(); assert d["game_date"]==expected and d["complete"], "Daily impact incomplete or stale"'
+          if python daily_impact.py && python -c 'import json; from datetime import datetime,timedelta; from zoneinfo import ZoneInfo; d=json.load(open("ducks-radar-7c91e4f2/daily_impact.json")); expected=(datetime.now(ZoneInfo("Europe/Moscow")).date()-timedelta(days=1)).isoformat(); assert d["game_date"]==expected and d["complete"], "Daily impact incomplete or stale"'; then
+            echo "Complete daily impact ready."
+          else
+            echo "::warning::Daily impact incomplete or unavailable; retaining previous published ranking and continuing ESPN dashboard refresh."
+            git restore --source=HEAD -- ducks-radar-7c91e4f2/daily_impact.json
+          fi
 
       - name: Commit updated dashboard data
         id: commit
