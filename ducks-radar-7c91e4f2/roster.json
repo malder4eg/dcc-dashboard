@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12 13:39 МСК",
+  "updated": "2026-12-12 22:47 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "10:39:37 12/12/2026",
+  "report_updated": "19:47:37 12/12/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 720,
+  "active_count": 722,
   "ir_count": 81,
   "teams": {
     "ANA": {
@@ -1499,6 +1499,12 @@
           "position": "L"
         },
         {
+          "sweater": 35,
+          "name": "MICHAL POSTAVA",
+          "name_key": "michal postava",
+          "position": "G"
+        },
+        {
           "sweater": 36,
           "name": "JOHN GIBSON",
           "name_key": "john gibson",
@@ -2078,6 +2084,12 @@
           "position": "L"
         },
         {
+          "sweater": 19,
+          "name": "TYLER PITLICK",
+          "name_key": "tyler pitlick",
+          "position": "C"
+        },
+        {
           "sweater": 20,
           "name": "BLAKE COLEMAN",
           "name_key": "blake coleman",
@@ -2172,12 +2184,6 @@
           "name": "DAVID SPACEK",
           "name_key": "david spacek",
           "position": "D"
-        },
-        {
-          "sweater": 97,
-          "name": "KIRILL KAPRIZOV",
-          "name_key": "kirill kaprizov",
-          "position": "L"
         }
       ],
       "ir": [
@@ -2187,6 +2193,13 @@
           "name_key": "yakov trenin",
           "position": "C",
           "ir_date": "2026-12-08"
+        },
+        {
+          "sweater": 97,
+          "name": "KIRILL KAPRIZOV",
+          "name_key": "kirill kaprizov",
+          "position": "L",
+          "ir_date": "2026-12-12"
         }
       ]
     },
@@ -2228,12 +2241,6 @@
           "name": "JURAJ SLAFKOVSKÝ",
           "name_key": "juraj slafkovsky",
           "position": "L"
-        },
-        {
-          "sweater": 21,
-          "name": "KAIDEN GUHLE",
-          "name_key": "kaiden guhle",
-          "position": "D"
         },
         {
           "sweater": 24,
@@ -2308,6 +2315,12 @@
           "position": "G"
         },
         {
+          "sweater": 76,
+          "name": "ZACHARY BOLDUC",
+          "name_key": "zachary bolduc",
+          "position": "R"
+        },
+        {
           "sweater": 85,
           "name": "ALEXANDRE TEXIER",
           "name_key": "alexandre texier",
@@ -2334,18 +2347,18 @@
       ],
       "ir": [
         {
+          "sweater": 21,
+          "name": "KAIDEN GUHLE",
+          "name_key": "kaiden guhle",
+          "position": "D",
+          "ir_date": "2026-12-12"
+        },
+        {
           "sweater": 22,
           "name": "CHRIS KREIDER",
           "name_key": "chris kreider",
           "position": "L",
           "ir_date": "2026-11-15"
-        },
-        {
-          "sweater": 76,
-          "name": "ZACHARY BOLDUC",
-          "name_key": "zachary bolduc",
-          "position": "R",
-          "ir_date": "2026-12-10"
         }
       ]
     },
@@ -3710,15 +3723,15 @@
           "position": "D"
         },
         {
-          "sweater": 35,
-          "name": "JOEY DACCORD",
-          "name_key": "joey daccord",
+          "sweater": 31,
+          "name": "PHILIPP GRUBAUER",
+          "name_key": "philipp grubauer",
           "position": "G"
         },
         {
-          "sweater": 39,
-          "name": "NIKKE KOKKO",
-          "name_key": "nikke kokko",
+          "sweater": 35,
+          "name": "JOEY DACCORD",
+          "name_key": "joey daccord",
           "position": "G"
         },
         {
@@ -3821,13 +3834,6 @@
           "name_key": "berkly catton",
           "position": "C",
           "ir_date": "2026-11-30"
-        },
-        {
-          "sweater": 31,
-          "name": "PHILIPP GRUBAUER",
-          "name_key": "philipp grubauer",
-          "position": "G",
-          "ir_date": "2026-11-28"
         }
       ]
     },
@@ -4219,6 +4225,12 @@
           "sweater": 36,
           "name": "DAKOTA MERMIS",
           "name_key": "dakota mermis",
+          "position": "D"
+        },
+        {
+          "sweater": 38,
+          "name": "BEN DANFORD",
+          "name_key": "ben danford",
           "position": "D"
         },
         {
@@ -5118,6 +5130,70 @@
   },
   "events": [
     {
+      "id": "ACTIVE_ADDED:DET:michal postava:2026-12-12",
+      "type": "ACTIVE_ADDED",
+      "team": "DET",
+      "player": "Michal Postava",
+      "player_key": "michal postava",
+      "detected_at": "2026-12-12T19:47:37Z"
+    },
+    {
+      "id": "NEW_IR:MIN:kirill kaprizov:2026-12-12",
+      "type": "NEW_IR",
+      "team": "MIN",
+      "player": "Kirill Kaprizov",
+      "player_key": "kirill kaprizov",
+      "detected_at": "2026-12-12T19:47:37Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:MIN:tyler pitlick:2026-12-12",
+      "type": "ACTIVE_ADDED",
+      "team": "MIN",
+      "player": "Tyler Pitlick",
+      "player_key": "tyler pitlick",
+      "detected_at": "2026-12-12T19:47:37Z"
+    },
+    {
+      "id": "NEW_IR:MTL:kaiden guhle:2026-12-12",
+      "type": "NEW_IR",
+      "team": "MTL",
+      "player": "Kaiden Guhle",
+      "player_key": "kaiden guhle",
+      "detected_at": "2026-12-12T19:47:37Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:MTL:zachary bolduc:2026-12-12",
+      "type": "RETURNED_FROM_IR",
+      "team": "MTL",
+      "player": "Zachary Bolduc",
+      "player_key": "zachary bolduc",
+      "detected_at": "2026-12-12T19:47:37Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:SEA:philipp grubauer:2026-12-12",
+      "type": "RETURNED_FROM_IR",
+      "team": "SEA",
+      "player": "Philipp Grubauer",
+      "player_key": "philipp grubauer",
+      "detected_at": "2026-12-12T19:47:37Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:SEA:nikke kokko:2026-12-12",
+      "type": "ACTIVE_REMOVED",
+      "team": "SEA",
+      "player": "Nikke Kokko",
+      "player_key": "nikke kokko",
+      "detected_at": "2026-12-12T19:47:37Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TOR:ben danford:2026-12-12",
+      "type": "ACTIVE_ADDED",
+      "team": "TOR",
+      "player": "Ben Danford",
+      "player_key": "ben danford",
+      "detected_at": "2026-12-12T19:47:37Z"
+    },
+    {
       "id": "ACTIVE_ADDED:BUF:braden schneider:2026-12-11",
       "type": "ACTIVE_ADDED",
       "team": "BUF",
@@ -5972,150 +6048,6 @@
       "player": "Aleksei Kolosov",
       "player_key": "aleksei kolosov",
       "detected_at": "2026-12-06T10:17:23Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NYR:marc del gaizo:2026-12-05",
-      "type": "ACTIVE_ADDED",
-      "team": "NYR",
-      "player": "Marc Del Gaizo",
-      "player_key": "marc del gaizo",
-      "detected_at": "2026-12-05T18:44:45Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:BOS:david pastrnak:2026-12-05",
-      "type": "RETURNED_FROM_IR",
-      "team": "BOS",
-      "player": "David Pastrnak",
-      "player_key": "david pastrnak",
-      "detected_at": "2026-12-05T17:53:52Z"
-    },
-    {
-      "id": "NEW_IR:NYR:pavel dorofeyev:2026-12-05",
-      "type": "NEW_IR",
-      "team": "NYR",
-      "player": "Pavel Dorofeyev",
-      "player_key": "pavel dorofeyev",
-      "detected_at": "2026-12-05T17:53:52Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:WPG:isak rosen:2026-12-05",
-      "type": "RETURNED_FROM_IR",
-      "team": "WPG",
-      "player": "Isak Rosén",
-      "player_key": "isak rosen",
-      "detected_at": "2026-12-05T17:53:52Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:EDM:viljami marjala:2026-12-05",
-      "type": "ACTIVE_ADDED",
-      "team": "EDM",
-      "player": "Viljami Marjala",
-      "player_key": "viljami marjala",
-      "detected_at": "2026-12-05T17:04:00Z"
-    },
-    {
-      "id": "NEW_IR:EDM:zach hyman:2026-12-05",
-      "type": "NEW_IR",
-      "team": "EDM",
-      "player": "Zach Hyman",
-      "player_key": "zach hyman",
-      "detected_at": "2026-12-05T16:15:50Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:TBL:dylan duke:2026-12-05",
-      "type": "ACTIVE_ADDED",
-      "team": "TBL",
-      "player": "Dylan Duke",
-      "player_key": "dylan duke",
-      "detected_at": "2026-12-05T16:15:50Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:TBL:jakob pelletier:2026-12-05",
-      "type": "ACTIVE_ADDED",
-      "team": "TBL",
-      "player": "Jakob Pelletier",
-      "player_key": "jakob pelletier",
-      "detected_at": "2026-12-05T16:15:50Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:ANA:roger mcqueen:2026-12-05",
-      "type": "ACTIVE_REMOVED",
-      "team": "ANA",
-      "player": "Roger McQueen",
-      "player_key": "roger mcqueen",
-      "detected_at": "2026-12-05T15:43:20Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:COL:ilya nabokov:2026-12-05",
-      "type": "ACTIVE_ADDED",
-      "team": "COL",
-      "player": "Ilya Nabokov",
-      "player_key": "ilya nabokov",
-      "detected_at": "2026-12-05T15:43:20Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:CBJ:conor garland:2026-12-05",
-      "type": "RETURNED_FROM_IR",
-      "team": "CBJ",
-      "player": "Conor Garland",
-      "player_key": "conor garland",
-      "detected_at": "2026-12-05T15:43:20Z"
-    },
-    {
-      "id": "NEW_IR:TBL:brandon hagel:2026-12-05",
-      "type": "NEW_IR",
-      "team": "TBL",
-      "player": "Brandon Hagel",
-      "player_key": "brandon hagel",
-      "detected_at": "2026-12-05T15:43:20Z"
-    },
-    {
-      "id": "NEW_IR:DET:mason appleton:2026-12-05",
-      "type": "NEW_IR",
-      "team": "DET",
-      "player": "Mason Appleton",
-      "player_key": "mason appleton",
-      "detected_at": "2026-12-05T15:26:34Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:DET:nate danielson:2026-12-05",
-      "type": "ACTIVE_ADDED",
-      "team": "DET",
-      "player": "Nate Danielson",
-      "player_key": "nate danielson",
-      "detected_at": "2026-12-05T15:26:34Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NSH:nino niederreiter:2026-12-05",
-      "type": "ACTIVE_ADDED",
-      "team": "NSH",
-      "player": "Nino Niederreiter",
-      "player_key": "nino niederreiter",
-      "detected_at": "2026-12-05T15:26:34Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:NSH:ilya lyubushkin:2026-12-05",
-      "type": "ACTIVE_REMOVED",
-      "team": "NSH",
-      "player": "Ilya Lyubushkin",
-      "player_key": "ilya lyubushkin",
-      "detected_at": "2026-12-05T15:26:34Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:WPG:ilya lyubushkin:2026-12-05",
-      "type": "ACTIVE_ADDED",
-      "team": "WPG",
-      "player": "Ilya Lyubushkin",
-      "player_key": "ilya lyubushkin",
-      "detected_at": "2026-12-05T15:26:34Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:WPG:nino niederreiter:2026-12-05",
-      "type": "ACTIVE_REMOVED",
-      "team": "WPG",
-      "player": "Nino Niederreiter",
-      "player_key": "nino niederreiter",
-      "detected_at": "2026-12-05T15:26:34Z"
     }
   ]
 }
