@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12 22:47 МСК",
+  "updated": "2026-12-12 23:51 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "19:47:37 12/12/2026",
+  "report_updated": "20:51:57 12/12/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 722,
-  "ir_count": 81,
+  "active_count": 721,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -4602,12 +4602,6 @@
           "position": "C"
         },
         {
-          "sweater": 74,
-          "name": "JAKE DEBRUSK",
-          "name_key": "jake debrusk",
-          "position": "L"
-        },
-        {
           "sweater": 86,
           "name": "BRAEDEN COOTES",
           "name_key": "braeden cootes",
@@ -4674,6 +4668,13 @@
           "name_key": "guillaume brisebois",
           "position": "D",
           "ir_date": "2026-11-13"
+        },
+        {
+          "sweater": 74,
+          "name": "JAKE DEBRUSK",
+          "name_key": "jake debrusk",
+          "position": "L",
+          "ir_date": "2026-12-12"
         },
         {
           "sweater": 77,
@@ -5129,6 +5130,14 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:VAN:jake debrusk:2026-12-12",
+      "type": "NEW_IR",
+      "team": "VAN",
+      "player": "Jake DeBrusk",
+      "player_key": "jake debrusk",
+      "detected_at": "2026-12-12T20:51:57Z"
+    },
     {
       "id": "ACTIVE_ADDED:DET:michal postava:2026-12-12",
       "type": "ACTIVE_ADDED",
