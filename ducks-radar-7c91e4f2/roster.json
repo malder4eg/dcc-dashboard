@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12 23:51 МСК",
+  "updated": "2026-12-13 00:54 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "20:51:57 12/12/2026",
+  "report_updated": "21:54:10 12/12/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 721,
-  "ir_count": 82,
+  "active_count": 723,
+  "ir_count": 81,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -230,6 +230,12 @@
           "position": "D"
         },
         {
+          "sweater": 43,
+          "name": "JORDAN HARRIS",
+          "name_key": "jordan harris",
+          "position": "D"
+        },
+        {
           "sweater": 44,
           "name": "JAMES HAGENS",
           "name_key": "james hagens",
@@ -284,12 +290,6 @@
           "position": "L"
         },
         {
-          "sweater": 91,
-          "name": "NIKITA ZADOROV",
-          "name_key": "nikita zadorov",
-          "position": "D"
-        },
-        {
           "sweater": 92,
           "name": "MARAT KHUSNUTDINOV",
           "name_key": "marat khusnutdinov",
@@ -316,6 +316,13 @@
           "name_key": "david pastrnak",
           "position": "R",
           "ir_date": "2026-12-09"
+        },
+        {
+          "sweater": 91,
+          "name": "NIKITA ZADOROV",
+          "name_key": "nikita zadorov",
+          "position": "D",
+          "ir_date": "2026-12-12"
         }
       ]
     },
@@ -4554,6 +4561,12 @@
           "position": "C"
         },
         {
+          "sweater": 40,
+          "name": "ELIAS PETTERSSON",
+          "name_key": "elias pettersson",
+          "position": "C"
+        },
+        {
           "sweater": 29,
           "name": "COLE REINHARDT",
           "name_key": "cole reinhardt",
@@ -4575,6 +4588,12 @@
           "sweater": 39,
           "name": "TY MUELLER",
           "name_key": "ty mueller",
+          "position": "C"
+        },
+        {
+          "sweater": 40,
+          "name": "ELIAS PETTERSSON",
+          "name_key": "elias pettersson",
           "position": "C"
         },
         {
@@ -4642,25 +4661,11 @@
           "ir_date": "2026-12-07"
         },
         {
-          "sweater": 40,
-          "name": "ELIAS PETTERSSON",
-          "name_key": "elias pettersson",
-          "position": "C",
-          "ir_date": "2026-11-28"
-        },
-        {
           "sweater": 35,
           "name": "THATCHER DEMKO",
           "name_key": "thatcher demko",
           "position": "G",
           "ir_date": "2026-01-11"
-        },
-        {
-          "sweater": 40,
-          "name": "ELIAS PETTERSSON",
-          "name_key": "elias pettersson",
-          "position": "C",
-          "ir_date": "2026-11-28"
         },
         {
           "sweater": 55,
@@ -5130,6 +5135,30 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:BOS:nikita zadorov:2026-12-12",
+      "type": "NEW_IR",
+      "team": "BOS",
+      "player": "Nikita Zadorov",
+      "player_key": "nikita zadorov",
+      "detected_at": "2026-12-12T21:54:10Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:BOS:jordan harris:2026-12-12",
+      "type": "ACTIVE_ADDED",
+      "team": "BOS",
+      "player": "Jordan Harris",
+      "player_key": "jordan harris",
+      "detected_at": "2026-12-12T21:54:10Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:VAN:elias pettersson:2026-12-12",
+      "type": "RETURNED_FROM_IR",
+      "team": "VAN",
+      "player": "Elias Pettersson",
+      "player_key": "elias pettersson",
+      "detected_at": "2026-12-12T21:54:10Z"
+    },
     {
       "id": "NEW_IR:VAN:jake debrusk:2026-12-12",
       "type": "NEW_IR",
