@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14 11:32 МСК",
+  "updated": "2026-12-15 04:12 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "08:32:29 12/14/2026",
+  "report_updated": "01:12:06 12/15/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 722,
-  "ir_count": 80,
+  "active_count": 724,
+  "ir_count": 79,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -1062,6 +1062,12 @@
           "position": "L"
         },
         {
+          "sweater": 68,
+          "name": "ZACHARY L'HEUREUX",
+          "name_key": "zachary l heureux",
+          "position": "L"
+        },
+        {
           "sweater": 70,
           "name": "SAM MALINSKI",
           "name_key": "sam malinski",
@@ -1112,13 +1118,6 @@
           "name_key": "josh manson",
           "position": "D",
           "ir_date": "2026-11-09"
-        },
-        {
-          "sweater": 68,
-          "name": "ZACHARY L'HEUREUX",
-          "name_key": "zachary l heureux",
-          "position": "L",
-          "ir_date": "2026-10-23"
         }
       ]
     },
@@ -3091,6 +3090,12 @@
           "position": "C"
         },
         {
+          "sweater": 26,
+          "name": "CARTER YAKEMCHUK",
+          "name_key": "carter yakemchuk",
+          "position": "D"
+        },
+        {
           "sweater": 28,
           "name": "CLAUDE GIROUX",
           "name_key": "claude giroux",
@@ -3130,6 +3135,12 @@
           "sweater": 43,
           "name": "TYLER KLEVEN",
           "name_key": "tyler kleven",
+          "position": "D"
+        },
+        {
+          "sweater": 56,
+          "name": "JORIAN DONOVAN",
+          "name_key": "jorian donovan",
           "position": "D"
         },
         {
@@ -3361,6 +3372,12 @@
           "position": "D"
         },
         {
+          "sweater": 7,
+          "name": "ILYA SOLOVYOV",
+          "name_key": "ilya solovyov",
+          "position": "D"
+        },
+        {
           "sweater": 14,
           "name": "NICK ROBERTSON",
           "name_key": "nick robertson",
@@ -3427,12 +3444,6 @@
           "position": "D"
         },
         {
-          "sweater": 57,
-          "name": "TREVOR VAN RIEMSDYK",
-          "name_key": "trevor van riemsdyk",
-          "position": "D"
-        },
-        {
           "sweater": 58,
           "name": "KRIS LETANG",
           "name_key": "kris letang",
@@ -3495,6 +3506,13 @@
           "name_key": "ryan graves",
           "position": "D",
           "ir_date": "2026-09-27"
+        },
+        {
+          "sweater": 57,
+          "name": "TREVOR VAN RIEMSDYK",
+          "name_key": "trevor van riemsdyk",
+          "position": "D",
+          "ir_date": "2026-12-14"
         },
         {
           "sweater": 59,
@@ -3993,12 +4011,6 @@
       "name": "Tampa Bay Lightning",
       "active": [
         {
-          "sweater": 10,
-          "name": "JANSEN HARKINS",
-          "name_key": "jansen harkins",
-          "position": "C"
-        },
-        {
           "sweater": 11,
           "name": "LUCAS MERCURI",
           "name_key": "lucas mercuri",
@@ -4249,12 +4261,6 @@
           "name": "EASTON COWAN",
           "name_key": "easton cowan",
           "position": "R"
-        },
-        {
-          "sweater": 70,
-          "name": "ARTUR AKHTYAMOV",
-          "name_key": "artur akhtyamov",
-          "position": "G"
         },
         {
           "sweater": 72,
@@ -4524,6 +4530,12 @@
           "position": "R"
         },
         {
+          "sweater": 7,
+          "name": "BRENDAN GALLAGHER",
+          "name_key": "brendan gallagher",
+          "position": "R"
+        },
+        {
           "sweater": 13,
           "name": "ARSHDEEP BAINS",
           "name_key": "arshdeep bains",
@@ -4633,13 +4645,6 @@
         }
       ],
       "ir": [
-        {
-          "sweater": 7,
-          "name": "BRENDAN GALLAGHER",
-          "name_key": "brendan gallagher",
-          "position": "R",
-          "ir_date": "2026-11-21"
-        },
         {
           "sweater": 8,
           "name": "ZEEV BUIUM",
@@ -5122,6 +5127,70 @@
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:COL:zachary l heureux:2026-12-15",
+      "type": "RETURNED_FROM_IR",
+      "team": "COL",
+      "player": "Zachary L'Heureux",
+      "player_key": "zachary l heureux",
+      "detected_at": "2026-12-15T01:12:06Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:OTT:carter yakemchuk:2026-12-15",
+      "type": "ACTIVE_ADDED",
+      "team": "OTT",
+      "player": "Carter Yakemchuk",
+      "player_key": "carter yakemchuk",
+      "detected_at": "2026-12-15T01:12:06Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:OTT:jorian donovan:2026-12-15",
+      "type": "ACTIVE_ADDED",
+      "team": "OTT",
+      "player": "Jorian Donovan",
+      "player_key": "jorian donovan",
+      "detected_at": "2026-12-15T01:12:06Z"
+    },
+    {
+      "id": "NEW_IR:PIT:trevor van riemsdyk:2026-12-15",
+      "type": "NEW_IR",
+      "team": "PIT",
+      "player": "Trevor van Riemsdyk",
+      "player_key": "trevor van riemsdyk",
+      "detected_at": "2026-12-15T01:12:06Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:PIT:ilya solovyov:2026-12-15",
+      "type": "ACTIVE_ADDED",
+      "team": "PIT",
+      "player": "Ilya Solovyov",
+      "player_key": "ilya solovyov",
+      "detected_at": "2026-12-15T01:12:06Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:TBL:jansen harkins:2026-12-15",
+      "type": "ACTIVE_REMOVED",
+      "team": "TBL",
+      "player": "Jansen Harkins",
+      "player_key": "jansen harkins",
+      "detected_at": "2026-12-15T01:12:06Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:TOR:artur akhtyamov:2026-12-15",
+      "type": "ACTIVE_REMOVED",
+      "team": "TOR",
+      "player": "Artur Akhtyamov",
+      "player_key": "artur akhtyamov",
+      "detected_at": "2026-12-15T01:12:06Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:VAN:brendan gallagher:2026-12-15",
+      "type": "RETURNED_FROM_IR",
+      "team": "VAN",
+      "player": "Brendan Gallagher",
+      "player_key": "brendan gallagher",
+      "detected_at": "2026-12-15T01:12:06Z"
+    },
     {
       "id": "RETURNED_FROM_IR:CHI:kevin korchinski:2026-12-13",
       "type": "RETURNED_FROM_IR",
@@ -5889,142 +5958,6 @@
       "player": "Dylan Gambrell",
       "player_key": "dylan gambrell",
       "detected_at": "2026-12-08T15:39:56Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:WSH:rasmus sandin:2026-12-07",
-      "type": "ACTIVE_ADDED",
-      "team": "WSH",
-      "player": "Rasmus Sandin",
-      "player_key": "rasmus sandin",
-      "detected_at": "2026-12-07T20:40:34Z"
-    },
-    {
-      "id": "NEW_IR:CGY:brennan othmann:2026-12-07",
-      "type": "NEW_IR",
-      "team": "CGY",
-      "player": "Brennan Othmann",
-      "player_key": "brennan othmann",
-      "detected_at": "2026-12-07T19:45:41Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:CGY:andreas englund:2026-12-07",
-      "type": "ACTIVE_ADDED",
-      "team": "CGY",
-      "player": "Andreas Englund",
-      "player_key": "andreas englund",
-      "detected_at": "2026-12-07T19:45:41Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:DET:andreas englund:2026-12-07",
-      "type": "ACTIVE_REMOVED",
-      "team": "DET",
-      "player": "Andreas Englund",
-      "player_key": "andreas englund",
-      "detected_at": "2026-12-07T19:45:41Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:STL:calle rosen:2026-12-07",
-      "type": "ACTIVE_ADDED",
-      "team": "STL",
-      "player": "Calle Rosen",
-      "player_key": "calle rosen",
-      "detected_at": "2026-12-07T18:56:11Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:STL:adam jiricek:2026-12-07",
-      "type": "ACTIVE_REMOVED",
-      "team": "STL",
-      "player": "Adam Jiricek",
-      "player_key": "adam jiricek",
-      "detected_at": "2026-12-07T18:56:11Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:TBL:victor hedman:2026-12-07",
-      "type": "RETURNED_FROM_IR",
-      "team": "TBL",
-      "player": "Victor Hedman",
-      "player_key": "victor hedman",
-      "detected_at": "2026-12-07T18:56:11Z"
-    },
-    {
-      "id": "NEW_IR:VAN:zeev buium:2026-12-07",
-      "type": "NEW_IR",
-      "team": "VAN",
-      "player": "Zeev Buium",
-      "player_key": "zeev buium",
-      "detected_at": "2026-12-07T18:56:11Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:VAN:braeden cootes:2026-12-07",
-      "type": "ACTIVE_ADDED",
-      "team": "VAN",
-      "player": "Braeden Cootes",
-      "player_key": "braeden cootes",
-      "detected_at": "2026-12-07T18:56:11Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:BOS:ivan ivan:2026-12-07",
-      "type": "ACTIVE_ADDED",
-      "team": "BOS",
-      "player": "Ivan Ivan",
-      "player_key": "ivan ivan",
-      "detected_at": "2026-12-07T17:13:36Z"
-    },
-    {
-      "id": "NEW_IR:CHI:kevin korchinski:2026-12-07",
-      "type": "NEW_IR",
-      "team": "CHI",
-      "player": "Kevin Korchinski",
-      "player_key": "kevin korchinski",
-      "detected_at": "2026-12-07T17:13:36Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:CHI:connor mackey:2026-12-07",
-      "type": "ACTIVE_ADDED",
-      "team": "CHI",
-      "player": "Connor Mackey",
-      "player_key": "connor mackey",
-      "detected_at": "2026-12-07T17:13:36Z"
-    },
-    {
-      "id": "NEW_IR:OTT:warren foegele:2026-12-07",
-      "type": "NEW_IR",
-      "team": "OTT",
-      "player": "Warren Foegele",
-      "player_key": "warren foegele",
-      "detected_at": "2026-12-07T17:13:36Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:OTT:jackson parsons:2026-12-07",
-      "type": "ACTIVE_REMOVED",
-      "team": "OTT",
-      "player": "Jackson Parsons",
-      "player_key": "jackson parsons",
-      "detected_at": "2026-12-07T17:13:36Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:STL:dalibor dvorsky:2026-12-07",
-      "type": "ACTIVE_REMOVED",
-      "team": "STL",
-      "player": "Dalibor Dvorsky",
-      "player_key": "dalibor dvorsky",
-      "detected_at": "2026-12-07T17:13:36Z"
-    },
-    {
-      "id": "NEW_IR:TBL:emil lilleberg:2026-12-07",
-      "type": "NEW_IR",
-      "team": "TBL",
-      "player": "Emil Lilleberg",
-      "player_key": "emil lilleberg",
-      "detected_at": "2026-12-07T17:13:36Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:TBL:tristan allard:2026-12-07",
-      "type": "ACTIVE_ADDED",
-      "team": "TBL",
-      "player": "Tristan Allard",
-      "player_key": "tristan allard",
-      "detected_at": "2026-12-07T15:39:16Z"
     }
   ]
 }
