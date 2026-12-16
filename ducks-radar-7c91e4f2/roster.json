@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16 21:56 МСК",
+  "updated": "2026-12-16 22:24 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:56:11 12/16/2026",
+  "report_updated": "19:24:15 12/16/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 726,
+  "active_count": 725,
   "ir_count": 76,
   "teams": {
     "ANA": {
@@ -3916,12 +3916,6 @@
           "position": "C"
         },
         {
-          "sweater": 43,
-          "name": "CALLE ROSEN",
-          "name_key": "calle rosen",
-          "position": "D"
-        },
-        {
           "sweater": 49,
           "name": "ROSS JOHNSTON",
           "name_key": "ross johnston",
@@ -5120,6 +5114,14 @@
   },
   "events": [
     {
+      "id": "ACTIVE_REMOVED:STL:calle rosen:2026-12-16",
+      "type": "ACTIVE_REMOVED",
+      "team": "STL",
+      "player": "Calle Rosen",
+      "player_key": "calle rosen",
+      "detected_at": "2026-12-16T19:24:15Z"
+    },
+    {
       "id": "ACTIVE_ADDED:COL:matthew dimarsico:2026-12-16",
       "type": "ACTIVE_ADDED",
       "team": "COL",
@@ -5854,22 +5856,6 @@
       "player": "Tim Washe",
       "player_key": "tim washe",
       "detected_at": "2026-12-09T20:25:01Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:EDM:isaac howard:2026-12-09",
-      "type": "ACTIVE_REMOVED",
-      "team": "EDM",
-      "player": "Isaac Howard",
-      "player_key": "isaac howard",
-      "detected_at": "2026-12-09T19:06:18Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:PIT:avery hayes:2026-12-09",
-      "type": "ACTIVE_REMOVED",
-      "team": "PIT",
-      "player": "Avery Hayes",
-      "player_key": "avery hayes",
-      "detected_at": "2026-12-09T19:06:18Z"
     }
   ]
 }
