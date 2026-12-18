@@ -169,65 +169,55 @@ def fetch_report(client: NHLClient, report: str, from_date: str | None) -> list[
     if from_date:
         expression += f" and gameDate>='{from_date}'"
 
-    # The NHL Stats REST API documents limit=-1 as "return all results".
-    # One complete response is safer than offset pagination here because the
-    # report has no guaranteed default sort order and can change while pages
-    # are being fetched.
-    payload = client.json(
-        f"{STATS_BASE}/{report}",
-        params={
-            "isAggregate": "false",
-            "isGame": "true",
-            "start": 0,
-            "limit": -1,
-            "cayenneExp": expression,
-        },
-    )
+    # Fetch stable, bounded pages. The Stats REST endpoint has started rejecting
+    # limit=-1 with HTTP 400, and partial unpaged results must never be published.
+    page_size = 100
+    stable_sort = json.dumps([
+        {"property": "gameId", "direction": "ASC"},
+        {"property": "playerId", "direction": "ASC"},
+    ], separators=(",", ":"))
 
-    rows = payload.get("data")
-    if not isinstance(rows, list):
-        raise RuntimeError(f"NHL stats report {report} returned no data array")
+    def fetch_page(start: int) -> dict:
+        return client.json(
+            f"{STATS_BASE}/{report}",
+            params={
+                "isAggregate": "false",
+                "isGame": "true",
+                "start": start,
+                "limit": page_size,
+                "sort": stable_sort,
+                "cayenneExp": expression,
+            },
+        )
 
-    total = payload.get("total")
-    if total is not None and len(rows) != int(total):
-        # NHL occasionally caps limit=-1 responses at 100 records, even
-        # though 'total' correctly reports several thousand. Fetch all pages
-        # with a stable game/player order instead of publishing partial data.
-        expected_total = int(total)
-        page_size = 100
-        stable_sort = json.dumps([
-            {"property": "gameId", "direction": "ASC"},
-            {"property": "playerId", "direction": "ASC"},
-        ], separators=(",", ":"))
-        paged_rows: list[dict] = []
-        for start in range(0, expected_total, page_size):
-            page = client.json(
-                f"{STATS_BASE}/{report}",
-                params={
-                    "isAggregate": "false",
-                    "isGame": "true",
-                    "start": start,
-                    "limit": page_size,
-                    "sort": stable_sort,
-                    "cayenneExp": expression,
-                },
-            )
-            page_rows = page.get("data")
-            if not isinstance(page_rows, list) or not page_rows:
-                raise RuntimeError(
-                    f"NHL stats report {report} missing page at offset {start}"
-                )
-            if page.get("total") is None or int(page["total"]) != expected_total:
-                raise RuntimeError(
-                    f"NHL stats report {report} total changed during pagination"
-                )
-            paged_rows.extend(page_rows)
-        rows = paged_rows
-        if len(rows) != expected_total:
-            raise RuntimeError(
-                f"NHL stats report {report} incomplete after pagination: "
-                f"got {len(rows)} of {expected_total}"
-            )
+    first_page = fetch_page(0)
+    first_rows = first_page.get("data")
+    total = first_page.get("total")
+    if not isinstance(first_rows, list) or total is None:
+        raise RuntimeError(f"NHL stats report {report} returned incomplete pagination metadata")
+
+    expected_total = int(total)
+    rows = list(first_rows)
+    if len(rows) != min(page_size, expected_total):
+        raise RuntimeError(f"NHL stats report {report} returned a short first page")
+
+    for offset in range(page_size, expected_total, page_size):
+        page = fetch_page(offset)
+        page_rows = page.get("data")
+        if not isinstance(page_rows, list) or not page_rows:
+            raise RuntimeError(f"NHL stats report {report} missing page at offset {offset}")
+        if page.get("total") is None or int(page["total"]) != expected_total:
+            raise RuntimeError(f"NHL stats report {report} total changed during pagination")
+        expected_page = min(page_size, expected_total - offset)
+        if len(page_rows) != expected_page:
+            raise RuntimeError(f"NHL stats report {report} short page at offset {offset}")
+        rows.extend(page_rows)
+
+    if len(rows) != expected_total:
+        raise RuntimeError(
+            f"NHL stats report {report} incomplete after pagination: "
+            f"got {len(rows)} of {expected_total}"
+        )
 
     keys = {
         (row.get("playerId"), row.get("gameId"))
@@ -235,12 +225,9 @@ def fetch_report(client: NHLClient, report: str, from_date: str | None) -> list[
         if row.get("playerId") is not None and row.get("gameId") is not None
     }
     if len(keys) != len(rows):
-        raise RuntimeError(
-            f"NHL stats report {report} contains duplicate player/game rows"
-        )
+        raise RuntimeError(f"NHL stats report {report} contains duplicate player/game rows")
 
     return rows
-
 
 def fetch_game_states(client: NHLClient, dates: set[str]) -> dict[int, dict]:
     states: dict[int, dict] = {}
