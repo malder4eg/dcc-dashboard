@@ -256,7 +256,7 @@ def build(date_string: str, history: dict, mapping: dict, index: dict,
         "espn_updated": index.get("updated"),
         "source": {
             "game_status": "https://api-web.nhle.com/v1/score/" + date_string,
-            "game_stats": "https://api.nhle.com/stats/rest/en/skater/",
+            "game_stats": "https://api-web.nhle.com/v1/gamecenter/{gameId}/boxscore + play-by-play",
             "espn": "players/index.json + analysis.json",
         },
         "method": {
