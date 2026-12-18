@@ -1239,30 +1239,26 @@ def run(*, dry_run: bool, strict: bool) -> int:
         previous_roster = load_json(ROSTER_PATH)
         previous_radar = load_json(RADAR_PATH)
 
-        if previous_history and previous_history.get("players"):
-            from_day = (date.today() - timedelta(days=REFRESH_DAYS)).isoformat()
-        else:
-            from_day = None
-
-        reports = {
-            report: fetch_report(client, report, from_day)
-            for report in REPORT_FIELDS
-        }
-        all_dates = {
-            row.get("gameDate")
-            for rows in reports.values()
-            for row in rows
-            if row.get("gameDate")
-        }
-        # Include recent local NHL dates even when aggregate Stats REST has zero
-        # rows for a completed late game (the exact failure we are fixing).
-        all_dates.update(
+        # The NHL Stats REST filters used by this collector currently return
+        # HTTP 400. Use the official gamecenter boxscore/PBP feeds for every
+        # final game in the recent window; they contain the exact player stats
+        # needed for the DCC snapshot. Existing longer player histories remain
+        # intact and are merged with these recent games.
+        recent_dates = {
             (date.today() - timedelta(days=days_back)).isoformat()
             for days_back in range(4)
-        )
-        states = fetch_game_states(client, all_dates)
-        fresh_players = combine_reports(reports, states)
-        fresh_players = supplement_missing_final_games(client, states, fresh_players)
+        }
+        states = fetch_game_states(client, recent_dates)
+        final_games = {
+            game_id: state for game_id, state in states.items()
+            if state.get("final")
+        }
+        if not final_games:
+            raise RuntimeError("No final NHL games found in the recent gamecenter window")
+
+        fresh_players = supplement_missing_final_games(client, states, {})
+        if not fresh_players:
+            raise RuntimeError("Gamecenter fallback returned no recent skater statistics")
         history = merge_history(previous_history, fresh_players)
 
         team_map = standings_name_map(client)
@@ -1284,7 +1280,8 @@ def run(*, dry_run: bool, strict: bool) -> int:
             f"players={len(history.get('players', {}))}, "
             f"mapped={mapping['coverage']['mapped']}, "
             f"signals={radar['counts']['signals_all']}, "
-            f"available={radar['counts']['signals_available']}"
+            f"available={radar['counts']['signals_available']}, "
+            f"recent_final_games={len(final_games)}"
         )
         if wilsby.get("validation") == "SKIPPED_HISTORY_WINDOW":
             print(
@@ -1325,7 +1322,6 @@ def run(*, dry_run: bool, strict: bool) -> int:
         if strict:
             raise
         return 0
-
 
 def main() -> None:
     parser = argparse.ArgumentParser()
