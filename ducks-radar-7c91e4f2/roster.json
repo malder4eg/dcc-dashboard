@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20 18:38 МСК",
+  "updated": "2026-12-20 18:42 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:38:59 12/20/2026",
+  "report_updated": "15:42:51 12/20/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 721,
-  "ir_count": 76,
+  "active_count": 720,
+  "ir_count": 77,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -1389,12 +1389,6 @@
           "name": "TYLER MYERS",
           "name_key": "tyler myers",
           "position": "D"
-        },
-        {
-          "sweater": 96,
-          "name": "MIKKO RANTANEN",
-          "name_key": "mikko rantanen",
-          "position": "R"
         }
       ],
       "ir": [
@@ -1425,6 +1419,12 @@
           "name_key": "matt duchene",
           "position": "C",
           "ir_date": "2026-09-30"
+        },
+        {
+          "sweater": 96,
+          "name": "MIKKO RANTANEN",
+          "name_key": "mikko rantanen",
+          "position": "R"
         }
       ]
     },
@@ -5090,6 +5090,14 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:DAL:mikko rantanen:2026-12-20",
+      "type": "NEW_IR",
+      "team": "DAL",
+      "player": "Mikko Rantanen",
+      "player_key": "mikko rantanen",
+      "detected_at": "2026-12-20T15:42:51Z"
+    },
     {
       "id": "ACTIVE_ADDED:WPG:isaac poulter:2026-12-20",
       "type": "ACTIVE_ADDED",
