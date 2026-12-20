@@ -92,6 +92,16 @@ def build(date):
     by_espn=defaultdict(list)
     for p in mapping["mapped"]:
         by_espn[p["espn_player_id"]].append(p)
+    # The existing radar map intentionally excludes goalies. Resolve them from the official NHL goalie season registry.
+    season=int(date[:4]) if int(date[5:7])>=9 else int(date[:4])-1
+    response=requests.get("https://api.nhle.com/stats/rest/en/goalie/summary",params={"limit":500,"start":0,"cayenneExp":f"seasonId={season}{season+1} and gameTypeId=2"},timeout=35)
+    response.raise_for_status()
+    goalie_registry=response.json()["data"]
+    for eid,p in own.items():
+        if p["position"]=="G" and not by_espn[eid]:
+            ids={g["playerId"] for g in goalie_registry if norm(g["goalieFullName"])==norm(p["name"])}
+            if len(ids)==1:
+                by_espn[eid]=[{"nhl_player_id":ids.pop()}]
     games=get("score/"+date)["games"]
     assert all(g["gameState"] in ("FINAL","OFF") for g in games), "Games pending"
     with ThreadPoolExecutor(max_workers=4) as pool:
