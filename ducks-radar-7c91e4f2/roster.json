@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20 14:53 МСК",
+  "updated": "2026-12-20 15:27 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "11:53:35 12/20/2026",
+  "report_updated": "12:27:32 12/20/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 723,
@@ -228,12 +228,6 @@
           "sweater": 42,
           "name": "FREDERIC BRUNET",
           "name_key": "frederic brunet",
-          "position": "D"
-        },
-        {
-          "sweater": 43,
-          "name": "JORDAN HARRIS",
-          "name_key": "jordan harris",
           "position": "D"
         },
         {
@@ -894,6 +888,12 @@
           "name": "ETHAN DEL MASTRO",
           "name_key": "ethan del mastro",
           "position": "D"
+        },
+        {
+          "sweater": 41,
+          "name": "SPENCER MARTIN",
+          "name_key": "spencer martin",
+          "position": "G"
         },
         {
           "sweater": 44,
@@ -2541,12 +2541,6 @@
           "position": "R"
         },
         {
-          "sweater": 29,
-          "name": "LENNI HAMEENAHO",
-          "name_key": "lenni hameenaho",
-          "position": "R"
-        },
-        {
           "sweater": 34,
           "name": "JAKE ALLEN",
           "name_key": "jake allen",
@@ -2723,6 +2717,12 @@
           "name": "ILYA SOROKIN",
           "name_key": "ilya sorokin",
           "position": "G"
+        },
+        {
+          "sweater": 32,
+          "name": "KYLE MACLEAN",
+          "name_key": "kyle maclean",
+          "position": "C"
         },
         {
           "sweater": 38,
@@ -5102,6 +5102,38 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_REMOVED:BOS:jordan harris:2026-12-20",
+      "type": "ACTIVE_REMOVED",
+      "team": "BOS",
+      "player": "Jordan Harris",
+      "player_key": "jordan harris",
+      "detected_at": "2026-12-20T12:27:32Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:CHI:spencer martin:2026-12-20",
+      "type": "ACTIVE_ADDED",
+      "team": "CHI",
+      "player": "Spencer Martin",
+      "player_key": "spencer martin",
+      "detected_at": "2026-12-20T12:27:32Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NJD:lenni hameenaho:2026-12-20",
+      "type": "ACTIVE_REMOVED",
+      "team": "NJD",
+      "player": "Lenni Hameenaho",
+      "player_key": "lenni hameenaho",
+      "detected_at": "2026-12-20T12:27:32Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NYI:kyle maclean:2026-12-20",
+      "type": "ACTIVE_ADDED",
+      "team": "NYI",
+      "player": "Kyle MacLean",
+      "player_key": "kyle maclean",
+      "detected_at": "2026-12-20T12:27:32Z"
+    },
     {
       "id": "ACTIVE_REMOVED:CHI:landon slaggert:2026-12-20",
       "type": "ACTIVE_REMOVED",
