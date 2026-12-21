@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21 19:52 МСК",
+  "updated": "2026-12-21 20:50 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:52:07 12/21/2026",
+  "report_updated": "17:50:07 12/21/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 723,
-  "ir_count": 75,
+  "ir_count": 76,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -228,6 +228,12 @@
           "sweater": 42,
           "name": "FREDERIC BRUNET",
           "name_key": "frederic brunet",
+          "position": "D"
+        },
+        {
+          "sweater": 43,
+          "name": "JORDAN HARRIS",
+          "name_key": "jordan harris",
           "position": "D"
         },
         {
@@ -2688,12 +2694,6 @@
           "position": "C"
         },
         {
-          "sweater": 14,
-          "name": "BO HORVAT",
-          "name_key": "bo horvat",
-          "position": "C"
-        },
-        {
           "sweater": 18,
           "name": "PIERRE ENGVALL",
           "name_key": "pierre engvall",
@@ -2804,6 +2804,13 @@
           "name_key": "anthony duclair",
           "position": "L",
           "ir_date": "2026-11-29"
+        },
+        {
+          "sweater": 14,
+          "name": "BO HORVAT",
+          "name_key": "bo horvat",
+          "position": "C",
+          "ir_date": "2026-12-21"
         },
         {
           "sweater": 21,
@@ -5095,6 +5102,22 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:BOS:jordan harris:2026-12-21",
+      "type": "ACTIVE_ADDED",
+      "team": "BOS",
+      "player": "Jordan Harris",
+      "player_key": "jordan harris",
+      "detected_at": "2026-12-21T17:50:07Z"
+    },
+    {
+      "id": "NEW_IR:NYI:bo horvat:2026-12-21",
+      "type": "NEW_IR",
+      "team": "NYI",
+      "player": "Bo Horvat",
+      "player_key": "bo horvat",
+      "detected_at": "2026-12-21T17:50:07Z"
+    },
     {
       "id": "ACTIVE_REMOVED:BUF:jason polin:2026-12-21",
       "type": "ACTIVE_REMOVED",
