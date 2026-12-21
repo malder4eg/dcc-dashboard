@@ -46,5 +46,5 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Update verified Mighty Ducks daily snapshot"
           git fetch origin main
-          git rebase origin/main
+          git rebase --autostash origin/main
           git push origin HEAD:main

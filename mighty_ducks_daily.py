@@ -39,7 +39,7 @@ def name(p):
     v=p["name"]
     return v["default"] if isinstance(v,dict) else v
 
-def game_rows(game):
+def game_rows(game, owned_goalie_ids=frozenset()):
     gid=game["id"]
     b=get(f"gamecenter/{gid}/boxscore")
     assert b["gameState"] in ("FINAL","OFF"), f"Nonfinal boxscore {gid}"
@@ -53,8 +53,13 @@ def game_rows(game):
             face[d["winningPlayerId"]]["wins"]+=1
             face[d["winningPlayerId"]]["attempts"]+=1
             face[d["losingPlayerId"]]["attempts"]+=1
-    for period in landing["summary"]["scoring"]:
+    scoring = landing["summary"]["scoring"]
+    reg_ot_goals = Counter()
+    for period in scoring:
+        if period["periodDescriptor"]["periodType"] == "SO":
+            continue
         for goal in period["goals"]:
+            reg_ot_goals[goal["teamAbbrev"]["default"]] += 1
             if goal.get("strength") in ("pp","sh"):
                 for pid in [goal["playerId"]]+[a["playerId"] for a in goal.get("assists",[])]:
                     special[pid][goal["strength"]]+=1
@@ -71,12 +76,16 @@ def game_rows(game):
             goalie=p in groups["goalies"]
             if goalie:
                 sa=p["shotsAgainst"]; ga=p["goalsAgainst"]; sv=p["saves"]
-                assert sa==sv+ga, f"Goalie totals mismatch {gid} {pid}"
-                stats={"toi":toi,"sv":sv,"sa":sa,"ga":ga,"w":int(p.get("decision")=="W"),"decision":p.get("decision"),"starter":p.get("starter"),"gaa":round(ga*3600/toi,4) if toi else None,"sv_pct":sv/sa if sa else None,"so":int(toi>0 and ga==0 and opp["score"]==0 and sum(seconds(g["toi"])>0 for g in groups["goalies"])==1)}
+                # A contradictory box score for another team's fantasy goalie
+                # should not stop the personal snapshot from being published.
+                if pid in owned_goalie_ids:
+                    assert sa == sv + ga, f"Goalie totals mismatch {gid} {pid}"
+                stats={"toi":toi,"sv":sv,"sa":sa,"ga":ga,"w":int(p.get("decision")=="W"),"decision":p.get("decision"),"starter":p.get("starter"),"gaa":round(ga*3600/toi,4) if toi else None,"sv_pct":sv/sa if sa else None,"so":int(toi>0 and ga==0 and reg_ot_goals[opp["abbrev"]]==0 and sum(seconds(g["toi"])>0 for g in groups["goalies"])==1)}
             else:
                 stats={k:p[v] for k,v in {"g":"goals","a":"assists","pts":"points","plus_minus":"plusMinus","sog":"sog","hit":"hits","blk":"blockedShots"}.items()}
-                stats.update(toi=toi,ppp=p["powerPlayPoints"],shp=special[pid]["sh"],fow=face[pid]["wins"],fo=face[pid]["attempts"],ev_toi=None,pp_toi=None,sh_toi=None)
-                assert stats["ppp"]==special[pid]["pp"], f"PP points mismatch {gid} {pid}"
+                stats.update(toi=toi,ppp=special[pid]["pp"],shp=special[pid]["sh"],fow=face[pid]["wins"],fo=face[pid]["attempts"],ev_toi=None,pp_toi=None,sh_toi=None)
+                if "powerPlayPoints" in p:
+                    assert stats["ppp"] == p["powerPlayPoints"], f"PP points mismatch {gid} {pid}"
             rows.append(dict(nhl_player_id=pid,name=name(p),nhl_team=team["abbrev"],opponent=opp["abbrev"],team_goals=team["score"],game_id=gid,goalie=goalie,played=toi>0,stats=stats))
     return rows
 
@@ -92,20 +101,41 @@ def build(date):
     by_espn=defaultdict(list)
     for p in mapping["mapped"]:
         by_espn[p["espn_player_id"]].append(p)
-    # The existing radar map intentionally excludes goalies. Resolve them from the official NHL goalie season registry.
-    season=int(date[:4]) if int(date[5:7])>=9 else int(date[:4])-1
-    response=requests.get("https://api.nhle.com/stats/rest/en/goalie/summary",params={"isAggregate":"false","isGame":"false","sort":"[]","limit":100,"start":0,"factCayenneExp":"gamesPlayed>=1","cayenneExp":f"seasonId={season}{season+1} and gameTypeId=2"},timeout=35)
-    response.raise_for_status()
-    goalie_registry=response.json()["data"]
-    for eid,p in own.items():
-        if p["position"]=="G" and not by_espn[eid]:
-            ids={g["playerId"] for g in goalie_registry if norm(g["goalieFullName"])==norm(p["name"])}
-            if len(ids)==1:
-                by_espn[eid]=[{"nhl_player_id":ids.pop()}]
-    games=get("score/"+date)["games"]
+    # The shared radar map excludes goalies. Resolve them by exact name against
+    # their official NHL club rosters, not the season statistics endpoint.
+    stats_season = int(date[:4]) - (int(date[5:7]) < 9)
+    season = f"{stats_season}{stats_season + 1}"
+    aliases = {"LA": "LAK", "NJ": "NJD", "SJ": "SJS", "TB": "TBL"}
+    teams = {t["id"]: t["abbrev"] for t in analysis["pro_teams"]}
+    goalie_rosters = {}
+    for eid, p in own.items():
+        if p["position"] != "G" or by_espn[eid]:
+            continue
+        club = teams.get(p["pro_team_id"])
+        if not club or club == "FA":
+            raise ValueError(f"No NHL club for goalie: {p['name']}")
+        club = aliases.get(club, club)
+        if club not in goalie_rosters:
+            goalie_rosters[club] = get(f"roster/{club}/{season}")["goalies"]
+        ids = {
+            g["id"] for g in goalie_rosters[club]
+            if norm(f"{g['firstName']['default']} {g['lastName']['default']}") == norm(p["name"])
+        }
+        if len(ids) != 1:
+            raise ValueError(f"Unresolved NHL goalie: {p['name']} ({club})")
+        by_espn[eid] = [{"nhl_player_id": ids.pop()}]
+    scoreboard = get("score/" + date)
+    assert scoreboard["currentDate"] == date, f"Wrong NHL scoreboard date: {date}"
+    games = scoreboard["games"]
+    expected = next(d["numberOfGames"] for d in scoreboard["gameWeek"] if d["date"] == date)
+    assert len(games) == expected, f"Incomplete schedule for {date}: {len(games)}/{expected}"
     assert all(g["gameState"] in ("FINAL","OFF") for g in games), "Games pending"
+    owned_goalie_ids = {
+        entry["nhl_player_id"] for eid, p in own.items()
+        if p["position"] == "G" for entry in by_espn[eid]
+    }
     with ThreadPoolExecutor(max_workers=4) as pool:
-        rows=[r for group in pool.map(game_rows,games) for r in group]
+        rows=[r for group in pool.map(lambda game: game_rows(game, owned_goalie_ids), games) for r in group]
     result=[]
     for slot in roster:
         eid=slot["player_id"]; p=own[eid]
@@ -139,6 +169,11 @@ if __name__=="__main__":
     parser.add_argument("--date",default=(datetime.now(MSK).date()-timedelta(days=1)).isoformat())
     args=parser.parse_args()
     snapshot=build(args.date)
+    if OUT.exists():
+        previous = load(OUT)
+        if all(previous.get(k) == v for k, v in snapshot.items() if k != "generated_at"):
+            print(snapshot["game_date"], "verified snapshot already current")
+            raise SystemExit(0)
     tmp=OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(OUT)
