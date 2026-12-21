@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21 18:35 МСК",
+  "updated": "2026-12-21 19:45 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:35:23 12/21/2026",
+  "report_updated": "16:45:44 12/21/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 724,
-  "ir_count": 76,
+  "active_count": 723,
+  "ir_count": 75,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -419,12 +419,6 @@
           "name": "ALEX LYON",
           "name_key": "alex lyon",
           "position": "G"
-        },
-        {
-          "sweater": 41,
-          "name": "JASON POLIN",
-          "name_key": "jason polin",
-          "position": "R"
         },
         {
           "sweater": 46,
@@ -2092,6 +2086,12 @@
           "position": "C"
         },
         {
+          "sweater": 15,
+          "name": "CHARLIE STRAMEL",
+          "name_key": "charlie stramel",
+          "position": "C"
+        },
+        {
           "sweater": 17,
           "name": "MARCUS FOLIGNO",
           "name_key": "marcus foligno",
@@ -3107,12 +3107,6 @@
           "position": "D"
         },
         {
-          "sweater": 56,
-          "name": "JORIAN DONOVAN",
-          "name_key": "jorian donovan",
-          "position": "D"
-        },
-        {
           "sweater": 62,
           "name": "PHILIP TOMASINO",
           "name_key": "philip tomasino",
@@ -3900,12 +3894,6 @@
           "position": "C"
         },
         {
-          "sweater": 43,
-          "name": "CALLE ROSEN",
-          "name_key": "calle rosen",
-          "position": "D"
-        },
-        {
           "sweater": 49,
           "name": "ROSS JOHNSTON",
           "name_key": "ross johnston",
@@ -3933,6 +3921,12 @@
           "sweater": 72,
           "name": "JUSTIN BARRON",
           "name_key": "justin barron",
+          "position": "D"
+        },
+        {
+          "sweater": 75,
+          "name": "TYLER TUCKER",
+          "name_key": "tyler tucker",
           "position": "D"
         },
         {
@@ -3967,13 +3961,6 @@
           "name_key": "dillon dube",
           "position": "C",
           "ir_date": "2026-10-10"
-        },
-        {
-          "sweater": 75,
-          "name": "TYLER TUCKER",
-          "name_key": "tyler tucker",
-          "position": "D",
-          "ir_date": "2026-09-27"
         }
       ]
     },
@@ -5012,12 +4999,6 @@
           "position": "R"
         },
         {
-          "sweater": 30,
-          "name": "ISAAC POULTER",
-          "name_key": "isaac poulter",
-          "position": "G"
-        },
-        {
           "sweater": 35,
           "name": "NICO DAWS",
           "name_key": "nico daws",
@@ -5046,6 +5027,12 @@
           "name": "COLE KOEPKE",
           "name_key": "cole koepke",
           "position": "L"
+        },
+        {
+          "sweater": 50,
+          "name": "DOMENIC DIVINCENTIIS",
+          "name_key": "domenic divincentiis",
+          "position": "G"
         },
         {
           "sweater": 54,
@@ -5108,6 +5095,62 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_REMOVED:BUF:jason polin:2026-12-21",
+      "type": "ACTIVE_REMOVED",
+      "team": "BUF",
+      "player": "Jason Polin",
+      "player_key": "jason polin",
+      "detected_at": "2026-12-21T16:45:44Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:MIN:charlie stramel:2026-12-21",
+      "type": "ACTIVE_ADDED",
+      "team": "MIN",
+      "player": "Charlie Stramel",
+      "player_key": "charlie stramel",
+      "detected_at": "2026-12-21T16:45:44Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:OTT:jorian donovan:2026-12-21",
+      "type": "ACTIVE_REMOVED",
+      "team": "OTT",
+      "player": "Jorian Donovan",
+      "player_key": "jorian donovan",
+      "detected_at": "2026-12-21T16:45:44Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:STL:tyler tucker:2026-12-21",
+      "type": "RETURNED_FROM_IR",
+      "team": "STL",
+      "player": "Tyler Tucker",
+      "player_key": "tyler tucker",
+      "detected_at": "2026-12-21T16:45:44Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:STL:calle rosen:2026-12-21",
+      "type": "ACTIVE_REMOVED",
+      "team": "STL",
+      "player": "Calle Rosen",
+      "player_key": "calle rosen",
+      "detected_at": "2026-12-21T16:45:44Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:WPG:domenic divincentiis:2026-12-21",
+      "type": "ACTIVE_ADDED",
+      "team": "WPG",
+      "player": "Domenic Divincentiis",
+      "player_key": "domenic divincentiis",
+      "detected_at": "2026-12-21T16:45:44Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:WPG:isaac poulter:2026-12-21",
+      "type": "ACTIVE_REMOVED",
+      "team": "WPG",
+      "player": "Isaac Poulter",
+      "player_key": "isaac poulter",
+      "detected_at": "2026-12-21T16:45:44Z"
+    },
     {
       "id": "NEW_IR:BUF:jason zucker:2026-12-21",
       "type": "NEW_IR",
