@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21 20:53 МСК",
+  "updated": "2026-12-21 21:50 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "17:53:35 12/21/2026",
+  "report_updated": "18:50:09 12/21/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 723,
-  "ir_count": 76,
+  "ir_count": 75,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -1615,6 +1615,12 @@
           "position": "D"
         },
         {
+          "sweater": 13,
+          "name": "MATTIAS JANMARK",
+          "name_key": "mattias janmark",
+          "position": "C"
+        },
+        {
           "sweater": 14,
           "name": "MATTIAS EKHOLM",
           "name_key": "mattias ekholm",
@@ -1669,6 +1675,12 @@
           "position": "C"
         },
         {
+          "sweater": 35,
+          "name": "TRISTAN JARRY",
+          "name_key": "tristan jarry",
+          "position": "G"
+        },
+        {
           "sweater": 42,
           "name": "KASPERI KAPANEN",
           "name_key": "kasperi kapanen",
@@ -1697,12 +1709,6 @@
           "name": "SHAKIR MUKHAMADULLIN",
           "name_key": "shakir mukhamadullin",
           "position": "D"
-        },
-        {
-          "sweater": 90,
-          "name": "MATT TOMKINS",
-          "name_key": "matt tomkins",
-          "position": "G"
         },
         {
           "sweater": 92,
@@ -1736,13 +1742,6 @@
           "name_key": "trent frederic",
           "position": "C",
           "ir_date": "2026-12-17"
-        },
-        {
-          "sweater": 13,
-          "name": "MATTIAS JANMARK",
-          "name_key": "mattias janmark",
-          "position": "C",
-          "ir_date": "2026-03-02"
         },
         {
           "sweater": 18,
@@ -5072,12 +5071,6 @@
           "position": "G"
         },
         {
-          "sweater": 77,
-          "name": "TYREL BAUER",
-          "name_key": "tyrel bauer",
-          "position": "D"
-        },
-        {
           "sweater": 81,
           "name": "KYLE CONNOR",
           "name_key": "kyle connor",
@@ -5102,6 +5095,38 @@
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:EDM:mattias janmark:2026-12-21",
+      "type": "RETURNED_FROM_IR",
+      "team": "EDM",
+      "player": "Mattias Janmark",
+      "player_key": "mattias janmark",
+      "detected_at": "2026-12-21T18:50:09Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:EDM:tristan jarry:2026-12-21",
+      "type": "ACTIVE_ADDED",
+      "team": "EDM",
+      "player": "Tristan Jarry",
+      "player_key": "tristan jarry",
+      "detected_at": "2026-12-21T18:50:09Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:EDM:matt tomkins:2026-12-21",
+      "type": "ACTIVE_REMOVED",
+      "team": "EDM",
+      "player": "Matt Tomkins",
+      "player_key": "matt tomkins",
+      "detected_at": "2026-12-21T18:50:09Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:WPG:tyrel bauer:2026-12-21",
+      "type": "ACTIVE_REMOVED",
+      "team": "WPG",
+      "player": "Tyrel Bauer",
+      "player_key": "tyrel bauer",
+      "detected_at": "2026-12-21T18:50:09Z"
+    },
     {
       "id": "ACTIVE_ADDED:BOS:jordan harris:2026-12-21",
       "type": "ACTIVE_ADDED",
