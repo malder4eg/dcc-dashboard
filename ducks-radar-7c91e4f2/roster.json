@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21 22:51 МСК",
+  "updated": "2026-12-22 10:46 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "19:51:09 12/21/2026",
+  "report_updated": "07:46:44 12/22/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 724,
+  "active_count": 723,
   "ir_count": 75,
   "teams": {
     "ANA": {
@@ -4028,12 +4028,6 @@
           "position": "C"
         },
         {
-          "sweater": 30,
-          "name": "MADS SOGAARD",
-          "name_key": "mads sogaard",
-          "position": "G"
-        },
-        {
           "sweater": 35,
           "name": "DENNIS HILDEBY",
           "name_key": "dennis hildeby",
@@ -5102,6 +5096,14 @@
   },
   "events": [
     {
+      "id": "ACTIVE_REMOVED:TBL:mads sogaard:2026-12-22",
+      "type": "ACTIVE_REMOVED",
+      "team": "TBL",
+      "player": "Mads Sogaard",
+      "player_key": "mads sogaard",
+      "detected_at": "2026-12-22T07:46:44Z"
+    },
+    {
       "id": "RETURNED_FROM_IR:EDM:mattias janmark:2026-12-21",
       "type": "RETURNED_FROM_IR",
       "team": "EDM",
@@ -5908,70 +5910,6 @@
       "player": "Tanner Laczynski",
       "player_key": "tanner laczynski",
       "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:COL:zachary l heureux:2026-12-15",
-      "type": "RETURNED_FROM_IR",
-      "team": "COL",
-      "player": "Zachary L'Heureux",
-      "player_key": "zachary l heureux",
-      "detected_at": "2026-12-15T01:12:06Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:OTT:carter yakemchuk:2026-12-15",
-      "type": "ACTIVE_ADDED",
-      "team": "OTT",
-      "player": "Carter Yakemchuk",
-      "player_key": "carter yakemchuk",
-      "detected_at": "2026-12-15T01:12:06Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:OTT:jorian donovan:2026-12-15",
-      "type": "ACTIVE_ADDED",
-      "team": "OTT",
-      "player": "Jorian Donovan",
-      "player_key": "jorian donovan",
-      "detected_at": "2026-12-15T01:12:06Z"
-    },
-    {
-      "id": "NEW_IR:PIT:trevor van riemsdyk:2026-12-15",
-      "type": "NEW_IR",
-      "team": "PIT",
-      "player": "Trevor van Riemsdyk",
-      "player_key": "trevor van riemsdyk",
-      "detected_at": "2026-12-15T01:12:06Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:PIT:ilya solovyov:2026-12-15",
-      "type": "ACTIVE_ADDED",
-      "team": "PIT",
-      "player": "Ilya Solovyov",
-      "player_key": "ilya solovyov",
-      "detected_at": "2026-12-15T01:12:06Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:TBL:jansen harkins:2026-12-15",
-      "type": "ACTIVE_REMOVED",
-      "team": "TBL",
-      "player": "Jansen Harkins",
-      "player_key": "jansen harkins",
-      "detected_at": "2026-12-15T01:12:06Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:TOR:artur akhtyamov:2026-12-15",
-      "type": "ACTIVE_REMOVED",
-      "team": "TOR",
-      "player": "Artur Akhtyamov",
-      "player_key": "artur akhtyamov",
-      "detected_at": "2026-12-15T01:12:06Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:VAN:brendan gallagher:2026-12-15",
-      "type": "RETURNED_FROM_IR",
-      "team": "VAN",
-      "player": "Brendan Gallagher",
-      "player_key": "brendan gallagher",
-      "detected_at": "2026-12-15T01:12:06Z"
     }
   ]
 }
