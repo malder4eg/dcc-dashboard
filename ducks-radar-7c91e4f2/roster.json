@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22 18:51 МСК",
+  "updated": "2026-12-22 19:37 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:51:16 12/22/2026",
+  "report_updated": "16:37:51 12/22/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 724,
-  "ir_count": 75,
+  "active_count": 726,
+  "ir_count": 74,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2255,6 +2255,12 @@
           "position": "L"
         },
         {
+          "sweater": 22,
+          "name": "CHRIS KREIDER",
+          "name_key": "chris kreider",
+          "position": "L"
+        },
+        {
           "sweater": 24,
           "name": "PHILLIP DANAULT",
           "name_key": "phillip danault",
@@ -2352,13 +2358,6 @@
           "name_key": "kaiden guhle",
           "position": "D",
           "ir_date": "2026-12-12"
-        },
-        {
-          "sweater": 22,
-          "name": "CHRIS KREIDER",
-          "name_key": "chris kreider",
-          "position": "L",
-          "ir_date": "2026-11-15"
         }
       ]
     },
@@ -3411,6 +3410,12 @@
           "name": "VILLE KOIVUNEN",
           "name_key": "ville koivunen",
           "position": "R"
+        },
+        {
+          "sweater": 44,
+          "name": "CHASE PIETILA",
+          "name_key": "chase pietila",
+          "position": "D"
         },
         {
           "sweater": 49,
@@ -5101,6 +5106,22 @@
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:MTL:chris kreider:2026-12-22",
+      "type": "RETURNED_FROM_IR",
+      "team": "MTL",
+      "player": "Chris Kreider",
+      "player_key": "chris kreider",
+      "detected_at": "2026-12-22T16:37:51Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:PIT:chase pietila:2026-12-22",
+      "type": "ACTIVE_ADDED",
+      "team": "PIT",
+      "player": "Chase Pietila",
+      "player_key": "chase pietila",
+      "detected_at": "2026-12-22T16:37:51Z"
+    },
     {
       "id": "ACTIVE_ADDED:NYI:joshua kotai:2026-12-22",
       "type": "ACTIVE_ADDED",
