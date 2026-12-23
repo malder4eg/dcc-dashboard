@@ -196,6 +196,10 @@ def fetch_week(
     week: int,
     scoring_period: int | None,
     names: dict[int, str],
+    views: tuple[str, ...] = ("mMatchupScore", "mScoreboard"),
+    use_filter: bool = True,
+    endpoint: str | None = None,
+    probe: bool = False,
 ) -> dict:
 
     fantasy_filter = {
@@ -209,18 +213,16 @@ def fetch_week(
     data = get_json(
         client,
         params=[
-            ("view", "mMatchupScore"),
-            ("view", "mScoreboard"),
+            *[("view", view) for view in views],
             ("matchupPeriodId", str(week)),
             *([("scoringPeriodId", str(scoring_period))] if scoring_period is not None else []),
         ],
         headers={
             "Cache-Control": "no-cache",
             "Pragma": "no-cache",
-            "x-fantasy-filter": json.dumps(
-                fantasy_filter
-            )
+            **({"x-fantasy-filter": json.dumps(fantasy_filter)} if use_filter else {})
         },
+        url=endpoint,
     )
 
     teams: dict[int, dict] = {}
@@ -247,6 +249,8 @@ def fetch_week(
                 continue
 
             stats, raw, ineligible = side_stats(side)
+            if probe and team_id == 12:
+                print(f"ESPN probe team 12: side keys={sorted(side.keys())}; G={stats.get('G')} A={stats.get('A')} FOW={stats.get('FOW')} TOI={stats.get('TOI')} SV={stats.get('SV')}")
 
             teams[team_id] = {
                 "id": team_id,
@@ -482,6 +486,31 @@ def fetch_current_week(
                     if has_added_play(alternate, best):
                         best = alternate
                         best_period = other_period if other_period is not None else candidate
+                # Browser matchup box scores can be newer than the combined
+                # scoreboard view. On a regular refresh (not each retry),
+                # compare the official alternate views with the same week.
+                if best == result and os.environ.get("GITHUB_JOB") == "refresh":
+                    for views, period, filter_flag, endpoint in [
+                        (("mMatchupScore",), candidate, True, None),
+                        (("mMatchup",), candidate, True, None),
+                        (("mBoxscore",), candidate, True, None),
+                        (("mMatchupScore", "mBoxscore"), candidate, True, None),
+                        (("mMatchupScore",), candidate, False, None),
+                        (("mMatchupScore", "mScoreboard"), candidate + 1, True, None),
+                        (("mMatchupScore", "mScoreboard"), candidate,
+                         True, API.replace("lm-api-reads.fantasy.espn.com", "fantasy.espn.com")),
+                    ]:
+                        try:
+                            print(f"ESPN probe: views={views}, period={period}, filtered={filter_flag}, alternate_host={bool(endpoint)}")
+                            alternate = fetch_week(client, week, period, names, views, filter_flag, endpoint, True)
+                        except (requests.RequestException, RuntimeError, ValueError) as exc:
+                            print(f"Probe unavailable: {type(exc).__name__}")
+                            continue
+                        print(f"Probe additional cumulative activity={has_added_play(alternate, best)}")
+                        if has_added_play(alternate, best):
+                            best = alternate
+                            best_period = period
+                            break
                 return best, best_period
             return result, candidate
 
