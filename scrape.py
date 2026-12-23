@@ -161,13 +161,14 @@ def matchup_periods(settings: dict) -> dict[int, list[int]]:
 
 def side_stats(
     side: dict,
+    score_field: str = "cumulativeScore",
 ) -> tuple[
     dict[str, float | None],
     dict[str, float | None],
     bool,
 ]:
 
-    cumulative = side.get("cumulativeScore") or {}
+    cumulative = side.get(score_field) or {}
     score_by_stat = cumulative.get("scoreByStat") or {}
 
     stats: dict[str, float | None] = {}
@@ -196,10 +197,7 @@ def fetch_week(
     week: int,
     scoring_period: int | None,
     names: dict[int, str],
-    views: tuple[str, ...] = ("mMatchupScore", "mScoreboard"),
-    use_filter: bool = True,
-    endpoint: str | None = None,
-    probe: bool = False,
+    prefer_live: bool = False,
 ) -> dict:
 
     fantasy_filter = {
@@ -213,19 +211,22 @@ def fetch_week(
     data = get_json(
         client,
         params=[
-            *[("view", view) for view in views],
+            ("view", "mMatchupScore"),
+            ("view", "mScoreboard"),
             ("matchupPeriodId", str(week)),
             *([("scoringPeriodId", str(scoring_period))] if scoring_period is not None else []),
         ],
         headers={
             "Cache-Control": "no-cache",
             "Pragma": "no-cache",
-            **({"x-fantasy-filter": json.dumps(fantasy_filter)} if use_filter else {})
+            "x-fantasy-filter": json.dumps(
+                fantasy_filter
+            )
         },
-        url=endpoint,
     )
 
     teams: dict[int, dict] = {}
+    live_teams: dict[int, dict] = {}
     pairs: list[list[str]] = []
 
     for matchup in data.get("schedule", []):
@@ -249,8 +250,6 @@ def fetch_week(
                 continue
 
             stats, raw, ineligible = side_stats(side)
-            if probe and team_id == 12:
-                print(f"ESPN probe team 12: side keys={sorted(side.keys())}; G={stats.get('G')} A={stats.get('A')} FOW={stats.get('FOW')} TOI={stats.get('TOI')} SV={stats.get('SV')}")
 
             teams[team_id] = {
                 "id": team_id,
@@ -259,6 +258,16 @@ def fetch_week(
                 "raw": raw,
                 "ineligible_goalies": ineligible,
             }
+
+            if prefer_live:
+                live_stats, live_raw, live_ineligible = side_stats(side, "cumulativeScoreLive")
+                live_teams[team_id] = {
+                    "id": team_id,
+                    "name": names[team_id],
+                    "stats": live_stats,
+                    "raw": live_raw,
+                    "ineligible_goalies": live_ineligible,
+                }
 
             pair.append(
                 names[team_id]
@@ -297,11 +306,26 @@ def fetch_week(
         key=lambda pair: tuple(pair),
     )
 
-    return {
+    settled = {
         "week": week,
         "teams": sorted_teams,
         "pairs": sorted_pairs,
     }
+    if prefer_live and live_teams:
+        live = {
+            "week": week,
+            "teams": sorted(live_teams.values(), key=lambda team: int(team["id"])),
+            "pairs": sorted_pairs,
+        }
+        live_team = live_teams.get(12, {}).get("stats", {})
+        print("ESPN live snapshot Mighty Ducks: "
+              f"G={live_team.get('G')} A={live_team.get('A')} "
+              f"FOW={live_team.get('FOW')} TOI={live_team.get('TOI')} "
+              f"SV={live_team.get('SV')}; "
+              f"additional cumulative activity={has_added_play(live, settled)}")
+        if has_added_play(live, settled):
+            return live
+    return settled
 
 
 def has_real_stats(week_data: dict | None) -> bool:
@@ -455,11 +479,17 @@ def fetch_current_week(
             week,
             candidate,
             names,
+            prefer_live=True,
         )
 
         last_result = result
 
         if has_real_stats(result):
+            # Settled values may lag behind a previously published live
+            # snapshot. Do not roll back a same-week cumulative table.
+            if previous_week and has_added_play(previous_week, result):
+                print("ESPN settled snapshot lags published cumulative totals; preserving previous data")
+                result = previous_week
             print(
                 f"Найдены данные ESPN: "
                 f"matchup {week}, "
@@ -476,7 +506,7 @@ def fetch_current_week(
                     if other_period is not None and other_period <= 0:
                         continue
                     try:
-                        alternate = fetch_week(client, week, other_period, names)
+                        alternate = fetch_week(client, week, other_period, names, prefer_live=True)
                     except (requests.RequestException, RuntimeError, ValueError) as exc:
                         print(f"Alternate ESPN snapshot {other_period}: {type(exc).__name__}")
                         continue
@@ -486,31 +516,6 @@ def fetch_current_week(
                     if has_added_play(alternate, best):
                         best = alternate
                         best_period = other_period if other_period is not None else candidate
-                # Browser matchup box scores can be newer than the combined
-                # scoreboard view. On a regular refresh (not each retry),
-                # compare the official alternate views with the same week.
-                if best == result and os.environ.get("GITHUB_JOB") == "refresh":
-                    for views, period, filter_flag, endpoint in [
-                        (("mMatchupScore",), candidate, True, None),
-                        (("mMatchup",), candidate, True, None),
-                        (("mBoxscore",), candidate, True, None),
-                        (("mMatchupScore", "mBoxscore"), candidate, True, None),
-                        (("mMatchupScore",), candidate, False, None),
-                        (("mMatchupScore", "mScoreboard"), candidate + 1, True, None),
-                        (("mMatchupScore", "mScoreboard"), candidate,
-                         True, API.replace("lm-api-reads.fantasy.espn.com", "fantasy.espn.com")),
-                    ]:
-                        try:
-                            print(f"ESPN probe: views={views}, period={period}, filtered={filter_flag}, alternate_host={bool(endpoint)}")
-                            alternate = fetch_week(client, week, period, names, views, filter_flag, endpoint, True)
-                        except (requests.RequestException, RuntimeError, ValueError) as exc:
-                            print(f"Probe unavailable: {type(exc).__name__}")
-                            continue
-                        print(f"Probe additional cumulative activity={has_added_play(alternate, best)}")
-                        if has_added_play(alternate, best):
-                            best = alternate
-                            best_period = period
-                            break
                 return best, best_period
             return result, candidate
 
