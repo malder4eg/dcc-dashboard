@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22 20:35 МСК",
+  "updated": "2026-12-23 09:57 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "17:35:51 12/22/2026",
+  "report_updated": "06:57:39 12/23/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 726,
-  "ir_count": 74,
+  "active_count": 724,
+  "ir_count": 75,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -3295,12 +3295,6 @@
           "position": "R"
         },
         {
-          "sweater": 74,
-          "name": "OWEN TIPPETT",
-          "name_key": "owen tippett",
-          "position": "R"
-        },
-        {
           "sweater": 86,
           "name": "DENVER BARKEY",
           "name_key": "denver barkey",
@@ -3320,6 +3314,13 @@
           "name_key": "nikita grebenkin",
           "position": "R",
           "ir_date": "2026-10-05"
+        },
+        {
+          "sweater": 74,
+          "name": "OWEN TIPPETT",
+          "name_key": "owen tippett",
+          "position": "R",
+          "ir_date": "2026-12-22"
         },
         {
           "sweater": 80,
@@ -4001,12 +4002,6 @@
           "name": "BRAYDEN POINT",
           "name_key": "brayden point",
           "position": "C"
-        },
-        {
-          "sweater": 22,
-          "name": "JAKOB PELLETIER",
-          "name_key": "jakob pelletier",
-          "position": "L"
         },
         {
           "sweater": 23,
@@ -5107,6 +5102,22 @@
   },
   "events": [
     {
+      "id": "NEW_IR:PHI:owen tippett:2026-12-23",
+      "type": "NEW_IR",
+      "team": "PHI",
+      "player": "Owen Tippett",
+      "player_key": "owen tippett",
+      "detected_at": "2026-12-23T06:57:39Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:TBL:jakob pelletier:2026-12-23",
+      "type": "ACTIVE_REMOVED",
+      "team": "TBL",
+      "player": "Jakob Pelletier",
+      "player_key": "jakob pelletier",
+      "detected_at": "2026-12-23T06:57:39Z"
+    },
+    {
       "id": "RETURNED_FROM_IR:MTL:chris kreider:2026-12-22",
       "type": "RETURNED_FROM_IR",
       "team": "MTL",
@@ -5817,134 +5828,6 @@
       "player": "Matt Savoie",
       "player_key": "matt savoie",
       "detected_at": "2026-12-16T15:28:17Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:CGY:jonathan huberdeau:2026-12-16",
-      "type": "RETURNED_FROM_IR",
-      "team": "CGY",
-      "player": "Jonathan Huberdeau",
-      "player_key": "jonathan huberdeau",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:CGY:aydar suniev:2026-12-16",
-      "type": "ACTIVE_ADDED",
-      "team": "CGY",
-      "player": "Aydar Suniev",
-      "player_key": "aydar suniev",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:CGY:alexander nylander:2026-12-16",
-      "type": "ACTIVE_REMOVED",
-      "team": "CGY",
-      "player": "Alexander Nylander",
-      "player_key": "alexander nylander",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:CGY:rory kerins:2026-12-16",
-      "type": "ACTIVE_REMOVED",
-      "team": "CGY",
-      "player": "Rory Kerins",
-      "player_key": "rory kerins",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:EDM:viljami marjala:2026-12-16",
-      "type": "ACTIVE_REMOVED",
-      "team": "EDM",
-      "player": "Viljami Marjala",
-      "player_key": "viljami marjala",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:NJD:jesper bratt:2026-12-16",
-      "type": "RETURNED_FROM_IR",
-      "team": "NJD",
-      "player": "Jesper Bratt",
-      "player_key": "jesper bratt",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:NJD:marc mclaughlin:2026-12-16",
-      "type": "ACTIVE_REMOVED",
-      "team": "NJD",
-      "player": "Marc McLaughlin",
-      "player_key": "marc mclaughlin",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:PHI:aleksei kolosov:2026-12-16",
-      "type": "ACTIVE_ADDED",
-      "team": "PHI",
-      "player": "Aleksei Kolosov",
-      "player_key": "aleksei kolosov",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:PHI:erik portillo:2026-12-16",
-      "type": "ACTIVE_REMOVED",
-      "team": "PHI",
-      "player": "Erik Portillo",
-      "player_key": "erik portillo",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:STL:nathan walker:2026-12-16",
-      "type": "ACTIVE_REMOVED",
-      "team": "STL",
-      "player": "Nathan Walker",
-      "player_key": "nathan walker",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:TBL:sam o reilly:2026-12-16",
-      "type": "RETURNED_FROM_IR",
-      "team": "TBL",
-      "player": "Sam O'Reilly",
-      "player_key": "sam o reilly",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:TBL:nicholas abruzzese:2026-12-16",
-      "type": "ACTIVE_ADDED",
-      "team": "TBL",
-      "player": "Nicholas Abruzzese",
-      "player_key": "nicholas abruzzese",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:TOR:oliver ekman larsson:2026-12-16",
-      "type": "RETURNED_FROM_IR",
-      "team": "TOR",
-      "player": "Oliver Ekman-Larsson",
-      "player_key": "oliver ekman larsson",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "NEW_IR:VGK:brett howden:2026-12-16",
-      "type": "NEW_IR",
-      "team": "VGK",
-      "player": "Brett Howden",
-      "player_key": "brett howden",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:VGK:jonas rondbjerg:2026-12-16",
-      "type": "ACTIVE_ADDED",
-      "team": "VGK",
-      "player": "Jonas Rondbjerg",
-      "player_key": "jonas rondbjerg",
-      "detected_at": "2026-12-16T02:07:53Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:VGK:tanner laczynski:2026-12-16",
-      "type": "ACTIVE_ADDED",
-      "team": "VGK",
-      "player": "Tanner Laczynski",
-      "player_key": "tanner laczynski",
-      "detected_at": "2026-12-16T02:07:53Z"
     }
   ]
 }
