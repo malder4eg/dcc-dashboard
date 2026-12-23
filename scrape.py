@@ -194,7 +194,7 @@ def side_stats(
 def fetch_week(
     client: requests.Session,
     week: int,
-    scoring_period: int,
+    scoring_period: int | None,
     names: dict[int, str],
 ) -> dict:
 
@@ -212,9 +212,11 @@ def fetch_week(
             ("view", "mMatchupScore"),
             ("view", "mScoreboard"),
             ("matchupPeriodId", str(week)),
-            ("scoringPeriodId", str(scoring_period)),
+            *([("scoringPeriodId", str(scoring_period))] if scoring_period is not None else []),
         ],
         headers={
+            "Cache-Control": "no-cache",
+            "Pragma": "no-cache",
             "x-fantasy-filter": json.dumps(
                 fantasy_filter
             )
@@ -370,12 +372,45 @@ def get_current_scoring_period(
         "Не удалось определить текущий ESPN scoringPeriodId."
     )
 
+def has_added_play(candidate: dict, baseline: dict) -> bool:
+    """Identify a strictly newer cumulative same-week snapshot.
+
+    Accept only complete matching team/pair sets, no regressions in counting
+    categories, and actual additional game activity (not just a timestamp).
+    A statistic correction may cause a regression; in that case keep the
+    normal current-period response and let the next normal poll handle it.
+    """
+    if candidate.get("week") != baseline.get("week") or candidate.get("pairs") != baseline.get("pairs"):
+        return False
+    old = {t["id"]: t["stats"] for t in baseline.get("teams", [])}
+    new = {t["id"]: t["stats"] for t in candidate.get("teams", [])}
+    if not old or old.keys() != new.keys() or len(old) != 16:
+        return False
+    activity = 0.0
+    for team_id in old:
+        for key in REAL_DATA_KEYS:
+            a = old[team_id].get(key)
+            b = new[team_id].get(key)
+            if a is None or b is None:
+                return False
+            try:
+                delta = float(b) - float(a)
+            except (TypeError, ValueError):
+                return False
+            if delta < -1e-8:
+                return False
+            if key in {"TOI", "SV", "G", "A"}:
+                activity += delta
+    return activity > 0
+
+
 def fetch_current_week(
     client: requests.Session,
     week: int,
     scoring_period: int,
     scoring_ids: list[int],
     names: dict[int, str],
+    previous_week: dict | None = None,
 ) -> tuple[dict, int]:
 
     # ESPN's current scoringPeriodId can already point at the new calendar
@@ -427,6 +462,27 @@ def fetch_current_week(
                 f"scoring period {candidate}"
             )
 
+            # A nonzero response can still be yesterday's identical totals.
+            # When that happens, check the default and immediately preceding
+            # daily snapshot before waiting for ESPN's normal poll.
+            if previous_week and result == previous_week:
+                best = result
+                best_period = candidate
+                for other_period in (None, candidate - 1):
+                    if other_period is not None and other_period <= 0:
+                        continue
+                    try:
+                        alternate = fetch_week(client, week, other_period, names)
+                    except (requests.RequestException, RuntimeError, ValueError) as exc:
+                        print(f"Alternate ESPN snapshot {other_period}: {type(exc).__name__}")
+                        continue
+                    print(f"Alternate ESPN snapshot {other_period}: "
+                          f"{'unchanged' if alternate == result else 'different'}; "
+                          f"additional cumulative activity={has_added_play(alternate, best)}")
+                    if has_added_play(alternate, best):
+                        best = alternate
+                        best_period = other_period if other_period is not None else candidate
+                return best, best_period
             return result, candidate
 
     if last_result is not None:
@@ -558,6 +614,7 @@ def main() -> None:
                     scoring_period=current_scoring,
                     scoring_ids=scoring_ids,
                     names=names,
+                    previous_week=previous_week,
                 )
             )
 
