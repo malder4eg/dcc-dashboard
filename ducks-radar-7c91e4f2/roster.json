@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27 19:54 МСК",
+  "updated": "2026-12-27 19:59 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:54:45 12/27/2026",
+  "report_updated": "16:59:25 12/27/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 727,
+  "active_count": 728,
   "ir_count": 79,
   "teams": {
     "ANA": {
@@ -4610,6 +4610,12 @@
           "position": "C"
         },
         {
+          "sweater": 64,
+          "name": "TREY FIX-WOLANSKY",
+          "name_key": "trey fix wolansky",
+          "position": "R"
+        },
+        {
           "sweater": 88,
           "name": "JONATHAN LEKKERIMAKI",
           "name_key": "jonathan lekkerimaki",
@@ -4640,7 +4646,8 @@
           "sweater": 40,
           "name": "ELIAS PETTERSSON",
           "name_key": "elias pettersson",
-          "position": "C"
+          "position": "C",
+          "ir_date": "2026-12-27"
         },
         {
           "sweater": 35,
@@ -4653,7 +4660,8 @@
           "sweater": 40,
           "name": "ELIAS PETTERSSON",
           "name_key": "elias pettersson",
-          "position": "C"
+          "position": "C",
+          "ir_date": "2026-12-27"
         },
         {
           "sweater": 55,
@@ -5145,6 +5153,14 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:VAN:trey fix wolansky:2026-12-27",
+      "type": "ACTIVE_ADDED",
+      "team": "VAN",
+      "player": "Trey Fix Wolansky",
+      "player_key": "trey fix wolansky",
+      "detected_at": "2026-12-27T16:59:25Z"
+    },
     {
       "id": "RETURNED_FROM_IR:CHI:patrick kane:2026-12-27",
       "type": "RETURNED_FROM_IR",
