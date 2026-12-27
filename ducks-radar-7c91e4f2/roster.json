@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27 19:06 МСК",
+  "updated": "2026-12-27 19:54 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:06:46 12/27/2026",
+  "report_updated": "16:54:45 12/27/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 727,
-  "ir_count": 77,
+  "ir_count": 79,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -946,6 +946,12 @@
           "position": "C"
         },
         {
+          "sweater": 88,
+          "name": "PATRICK KANE",
+          "name_key": "patrick kane",
+          "position": "R"
+        },
+        {
           "sweater": 91,
           "name": "FRANK NAZAR",
           "name_key": "frank nazar",
@@ -959,13 +965,6 @@
           "name_key": "bowen byram",
           "position": "D",
           "ir_date": "2026-11-03"
-        },
-        {
-          "sweater": 88,
-          "name": "PATRICK KANE",
-          "name_key": "patrick kane",
-          "position": "R",
-          "ir_date": "2026-11-27"
         },
         {
           "sweater": 98,
@@ -1344,12 +1343,6 @@
           "position": "D"
         },
         {
-          "sweater": 21,
-          "name": "JASON ROBERTSON",
-          "name_key": "jason robertson",
-          "position": "L"
-        },
-        {
           "sweater": 22,
           "name": "JOEL KIVIRANTA",
           "name_key": "joel kiviranta",
@@ -1383,6 +1376,12 @@
           "sweater": 29,
           "name": "JAKE OETTINGER",
           "name_key": "jake oettinger",
+          "position": "G"
+        },
+        {
+          "sweater": 33,
+          "name": "BRANDON HALVERSON",
+          "name_key": "brandon halverson",
           "position": "G"
         },
         {
@@ -1429,6 +1428,13 @@
           "name_key": "radek faksa",
           "position": "C",
           "ir_date": "2026-12-02"
+        },
+        {
+          "sweater": 21,
+          "name": "JASON ROBERTSON",
+          "name_key": "jason robertson",
+          "position": "L",
+          "ir_date": "2026-12-27"
         },
         {
           "sweater": 91,
@@ -2180,6 +2186,12 @@
           "name": "MAXIM SHABANOV",
           "name_key": "maxim shabanov",
           "position": "R"
+        },
+        {
+          "sweater": 61,
+          "name": "RIEGER LORENZ",
+          "name_key": "rieger lorenz",
+          "position": "L"
         },
         {
           "sweater": 71,
@@ -4550,12 +4562,6 @@
           "position": "C"
         },
         {
-          "sweater": 40,
-          "name": "ELIAS PETTERSSON",
-          "name_key": "elias pettersson",
-          "position": "C"
-        },
-        {
           "sweater": 29,
           "name": "COLE REINHARDT",
           "name_key": "cole reinhardt",
@@ -4577,12 +4583,6 @@
           "sweater": 39,
           "name": "TY MUELLER",
           "name_key": "ty mueller",
-          "position": "C"
-        },
-        {
-          "sweater": 40,
-          "name": "ELIAS PETTERSSON",
-          "name_key": "elias pettersson",
           "position": "C"
         },
         {
@@ -4637,11 +4637,23 @@
           "ir_date": "2026-12-07"
         },
         {
+          "sweater": 40,
+          "name": "ELIAS PETTERSSON",
+          "name_key": "elias pettersson",
+          "position": "C"
+        },
+        {
           "sweater": 35,
           "name": "THATCHER DEMKO",
           "name_key": "thatcher demko",
           "position": "G",
           "ir_date": "2026-01-11"
+        },
+        {
+          "sweater": 40,
+          "name": "ELIAS PETTERSSON",
+          "name_key": "elias pettersson",
+          "position": "C"
         },
         {
           "sweater": 55,
@@ -5133,6 +5145,46 @@
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:CHI:patrick kane:2026-12-27",
+      "type": "RETURNED_FROM_IR",
+      "team": "CHI",
+      "player": "Patrick Kane",
+      "player_key": "patrick kane",
+      "detected_at": "2026-12-27T16:54:45Z"
+    },
+    {
+      "id": "NEW_IR:DAL:jason robertson:2026-12-27",
+      "type": "NEW_IR",
+      "team": "DAL",
+      "player": "Jason Robertson",
+      "player_key": "jason robertson",
+      "detected_at": "2026-12-27T16:54:45Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:DAL:brandon halverson:2026-12-27",
+      "type": "ACTIVE_ADDED",
+      "team": "DAL",
+      "player": "Brandon Halverson",
+      "player_key": "brandon halverson",
+      "detected_at": "2026-12-27T16:54:45Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:MIN:rieger lorenz:2026-12-27",
+      "type": "ACTIVE_ADDED",
+      "team": "MIN",
+      "player": "Rieger Lorenz",
+      "player_key": "rieger lorenz",
+      "detected_at": "2026-12-27T16:54:45Z"
+    },
+    {
+      "id": "NEW_IR:VAN:elias pettersson:2026-12-27",
+      "type": "NEW_IR",
+      "team": "VAN",
+      "player": "Elias Pettersson",
+      "player_key": "elias pettersson",
+      "detected_at": "2026-12-27T16:54:45Z"
+    },
     {
       "id": "NEW_IR:BOS:william borgen:2026-12-27",
       "type": "NEW_IR",
