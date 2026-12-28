@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28 22:58 МСК",
+  "updated": "2026-12-28 23:44 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "19:58:52 12/28/2026",
+  "report_updated": "20:44:49 12/28/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 727,
@@ -60,12 +60,6 @@
           "position": "L"
         },
         {
-          "sweater": 19,
-          "name": "TROY TERRY",
-          "name_key": "troy terry",
-          "position": "R"
-        },
-        {
           "sweater": 24,
           "name": "ANTON WAHLBERG",
           "name_key": "anton wahlberg",
@@ -82,6 +76,12 @@
           "name": "JUDD CAULFIELD",
           "name_key": "judd caulfield",
           "position": "R"
+        },
+        {
+          "sweater": 31,
+          "name": "LAURENT BROSSOIT",
+          "name_key": "laurent brossoit",
+          "position": "G"
         },
         {
           "sweater": 33,
@@ -151,6 +151,13 @@
         }
       ],
       "ir": [
+        {
+          "sweater": 19,
+          "name": "TROY TERRY",
+          "name_key": "troy terry",
+          "position": "R",
+          "ir_date": "2026-12-28"
+        },
         {
           "sweater": 39,
           "name": "JEFF MALOTT",
@@ -3701,13 +3708,6 @@
           "name_key": "zack ostapchuk",
           "position": "C",
           "ir_date": "2026-12-28"
-        },
-        {
-          "sweater": 92,
-          "name": "IGOR CHERNYSHOV",
-          "name_key": "igor chernyshov",
-          "position": "L",
-          "ir_date": "2026-10-28"
         }
       ]
     },
@@ -5161,6 +5161,22 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:ANA:troy terry:2026-12-28",
+      "type": "NEW_IR",
+      "team": "ANA",
+      "player": "Troy Terry",
+      "player_key": "troy terry",
+      "detected_at": "2026-12-28T20:44:49Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:ANA:laurent brossoit:2026-12-28",
+      "type": "ACTIVE_ADDED",
+      "team": "ANA",
+      "player": "Laurent Brossoit",
+      "player_key": "laurent brossoit",
+      "detected_at": "2026-12-28T20:44:49Z"
+    },
     {
       "id": "ACTIVE_ADDED:SJS:patrick giles:2026-12-28",
       "type": "ACTIVE_ADDED",
