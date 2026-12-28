@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28 19:50 МСК",
+  "updated": "2026-12-28 20:38 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:50:01 12/28/2026",
+  "report_updated": "17:38:12 12/28/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 724,
-  "ir_count": 82,
+  "active_count": 727,
+  "ir_count": 80,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2040,6 +2040,12 @@
           "name": "CARTER GEORGE",
           "name_key": "carter george",
           "position": "G"
+        },
+        {
+          "sweater": 78,
+          "name": "KIRILL KIRSANOV",
+          "name_key": "kirill kirsanov",
+          "position": "D"
         },
         {
           "sweater": 79,
@@ -4845,6 +4851,12 @@
           "position": "D"
         },
         {
+          "sweater": 6,
+          "name": "JAKOB CHYCHRUN",
+          "name_key": "jakob chychrun",
+          "position": "D"
+        },
+        {
           "sweater": 8,
           "name": "ALEX OVECHKIN",
           "name_key": "alex ovechkin",
@@ -4973,13 +4985,6 @@
       ],
       "ir": [
         {
-          "sweater": 6,
-          "name": "JAKOB CHYCHRUN",
-          "name_key": "jakob chychrun",
-          "position": "D",
-          "ir_date": "2026-11-30"
-        },
-        {
           "sweater": 22,
           "name": "BOONE JENNER",
           "name_key": "boone jenner",
@@ -4991,6 +4996,12 @@
     "WPG": {
       "name": "Winnipeg Jets",
       "active": [
+        {
+          "sweater": 2,
+          "name": "DYLAN DEMELO",
+          "name_key": "dylan demelo",
+          "position": "D"
+        },
         {
           "sweater": 4,
           "name": "NEAL PIONK",
@@ -5126,13 +5137,6 @@
       ],
       "ir": [
         {
-          "sweater": 2,
-          "name": "DYLAN DEMELO",
-          "name_key": "dylan demelo",
-          "position": "D",
-          "ir_date": "2026-11-13"
-        },
-        {
           "sweater": 13,
           "name": "GABRIEL VILARDI",
           "name_key": "gabriel vilardi",
@@ -5150,6 +5154,30 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:LAK:kirill kirsanov:2026-12-28",
+      "type": "ACTIVE_ADDED",
+      "team": "LAK",
+      "player": "Kirill Kirsanov",
+      "player_key": "kirill kirsanov",
+      "detected_at": "2026-12-28T17:38:12Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:WSH:jakob chychrun:2026-12-28",
+      "type": "RETURNED_FROM_IR",
+      "team": "WSH",
+      "player": "Jakob Chychrun",
+      "player_key": "jakob chychrun",
+      "detected_at": "2026-12-28T17:38:12Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:WPG:dylan demelo:2026-12-28",
+      "type": "RETURNED_FROM_IR",
+      "team": "WPG",
+      "player": "Dylan DeMelo",
+      "player_key": "dylan demelo",
+      "detected_at": "2026-12-28T17:38:12Z"
+    },
     {
       "id": "ACTIVE_REMOVED:NJD:topias vilen:2026-12-28",
       "type": "ACTIVE_REMOVED",
