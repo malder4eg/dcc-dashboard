@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27 19:59 МСК",
+  "updated": "2026-12-28 08:38 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:59:25 12/27/2026",
+  "report_updated": "05:38:53 12/28/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 728,
-  "ir_count": 79,
+  "active_count": 726,
+  "ir_count": 81,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2012,12 +2012,6 @@
           "position": "R"
         },
         {
-          "sweater": 44,
-          "name": "MIKEY ANDERSON",
-          "name_key": "mikey anderson",
-          "position": "D"
-        },
-        {
           "sweater": 47,
           "name": "ANDRE LEE",
           "name_key": "andre lee",
@@ -2073,6 +2067,13 @@
           "name_key": "darcy kuemper",
           "position": "G",
           "ir_date": "2026-12-18"
+        },
+        {
+          "sweater": 44,
+          "name": "MIKEY ANDERSON",
+          "name_key": "mikey anderson",
+          "position": "D",
+          "ir_date": "2026-12-27"
         }
       ]
     },
@@ -2286,6 +2287,12 @@
           "position": "G"
         },
         {
+          "sweater": 37,
+          "name": "BRETT BERARD",
+          "name_key": "brett berard",
+          "position": "L"
+        },
+        {
           "sweater": 45,
           "name": "ALEXANDRE CARRIER",
           "name_key": "alexandre carrier",
@@ -2346,12 +2353,6 @@
           "position": "L"
         },
         {
-          "sweater": 89,
-          "name": "DYLAN LARKIN",
-          "name_key": "dylan larkin",
-          "position": "C"
-        },
-        {
           "sweater": 91,
           "name": "OLIVER KAPANEN",
           "name_key": "oliver kapanen",
@@ -2371,6 +2372,13 @@
           "name_key": "kaiden guhle",
           "position": "D",
           "ir_date": "2026-12-12"
+        },
+        {
+          "sweater": 89,
+          "name": "DYLAN LARKIN",
+          "name_key": "dylan larkin",
+          "position": "C",
+          "ir_date": "2026-12-27"
         }
       ]
     },
@@ -3254,12 +3262,6 @@
           "position": "L"
         },
         {
-          "sweater": 35,
-          "name": "ALEKSEI KOLOSOV",
-          "name_key": "aleksei kolosov",
-          "position": "G"
-        },
-        {
           "sweater": 39,
           "name": "MATVEI MICHKOV",
           "name_key": "matvei michkov",
@@ -3320,6 +3322,12 @@
           "position": "R"
         },
         {
+          "sweater": 80,
+          "name": "DAN VLADAR",
+          "name_key": "dan vladar",
+          "position": "G"
+        },
+        {
           "sweater": 86,
           "name": "DENVER BARKEY",
           "name_key": "denver barkey",
@@ -3346,13 +3354,6 @@
           "name_key": "owen tippett",
           "position": "R",
           "ir_date": "2026-12-22"
-        },
-        {
-          "sweater": 80,
-          "name": "DAN VLADAR",
-          "name_key": "dan vladar",
-          "position": "G",
-          "ir_date": "2026-12-05"
         }
       ]
     },
@@ -3779,12 +3780,6 @@
           "position": "G"
         },
         {
-          "sweater": 41,
-          "name": "RYKER EVANS",
-          "name_key": "ryker evans",
-          "position": "D"
-        },
-        {
           "sweater": 42,
           "name": "CURTIS DOUGLAS",
           "name_key": "curtis douglas",
@@ -3865,6 +3860,13 @@
           "name_key": "berkly catton",
           "position": "C",
           "ir_date": "2026-11-30"
+        },
+        {
+          "sweater": 41,
+          "name": "RYKER EVANS",
+          "name_key": "ryker evans",
+          "position": "D",
+          "ir_date": "2026-12-27"
         }
       ]
     },
@@ -5153,6 +5155,54 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:LAK:mikey anderson:2026-12-28",
+      "type": "NEW_IR",
+      "team": "LAK",
+      "player": "Mikey Anderson",
+      "player_key": "mikey anderson",
+      "detected_at": "2026-12-28T05:38:53Z"
+    },
+    {
+      "id": "NEW_IR:MTL:dylan larkin:2026-12-28",
+      "type": "NEW_IR",
+      "team": "MTL",
+      "player": "Dylan Larkin",
+      "player_key": "dylan larkin",
+      "detected_at": "2026-12-28T05:38:53Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:MTL:brett berard:2026-12-28",
+      "type": "ACTIVE_ADDED",
+      "team": "MTL",
+      "player": "Brett Berard",
+      "player_key": "brett berard",
+      "detected_at": "2026-12-28T05:38:53Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:PHI:dan vladar:2026-12-28",
+      "type": "RETURNED_FROM_IR",
+      "team": "PHI",
+      "player": "Dan Vladar",
+      "player_key": "dan vladar",
+      "detected_at": "2026-12-28T05:38:53Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:PHI:aleksei kolosov:2026-12-28",
+      "type": "ACTIVE_REMOVED",
+      "team": "PHI",
+      "player": "Aleksei Kolosov",
+      "player_key": "aleksei kolosov",
+      "detected_at": "2026-12-28T05:38:53Z"
+    },
+    {
+      "id": "NEW_IR:SEA:ryker evans:2026-12-28",
+      "type": "NEW_IR",
+      "team": "SEA",
+      "player": "Ryker Evans",
+      "player_key": "ryker evans",
+      "detected_at": "2026-12-28T05:38:53Z"
+    },
     {
       "id": "ACTIVE_ADDED:VAN:trey fix wolansky:2026-12-27",
       "type": "ACTIVE_ADDED",
