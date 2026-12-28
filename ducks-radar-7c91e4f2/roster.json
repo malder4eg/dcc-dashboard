@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28 21:59 МСК",
+  "updated": "2026-12-28 22:56 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:59:17 12/28/2026",
+  "report_updated": "19:56:44 12/28/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 726,
+  "active_count": 727,
   "ir_count": 81,
   "teams": {
     "ANA": {
@@ -3644,6 +3644,12 @@
           "position": "R"
         },
         {
+          "sweater": 54,
+          "name": "PATRICK GILES",
+          "name_key": "patrick giles",
+          "position": "R"
+        },
+        {
           "sweater": 65,
           "name": "JACOB TROUBA",
           "name_key": "jacob trouba",
@@ -3693,7 +3699,8 @@
           "sweater": 63,
           "name": "ZACK OSTAPCHUK",
           "name_key": "zack ostapchuk",
-          "position": "C"
+          "position": "C",
+          "ir_date": "2026-12-28"
         },
         {
           "sweater": 92,
@@ -5154,6 +5161,14 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:SJS:patrick giles:2026-12-28",
+      "type": "ACTIVE_ADDED",
+      "team": "SJS",
+      "player": "Patrick Giles",
+      "player_key": "patrick giles",
+      "detected_at": "2026-12-28T19:56:44Z"
+    },
     {
       "id": "NEW_IR:SJS:zack ostapchuk:2026-12-28",
       "type": "NEW_IR",
