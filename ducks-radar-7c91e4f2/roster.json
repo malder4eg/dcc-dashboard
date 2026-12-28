@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28 17:31 МСК",
+  "updated": "2026-12-28 19:01 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "14:31:41 12/28/2026",
+  "report_updated": "16:01:59 12/28/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 726,
-  "ir_count": 81,
+  "active_count": 724,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -213,6 +213,12 @@
           "position": "G"
         },
         {
+          "sweater": 34,
+          "name": "SIMON ZAJICEK",
+          "name_key": "simon zajicek",
+          "position": "G"
+        },
+        {
           "sweater": 39,
           "name": "MORGAN GEEKIE",
           "name_key": "morgan geekie",
@@ -283,12 +289,6 @@
           "name": "TANNER JEANNOT",
           "name_key": "tanner jeannot",
           "position": "L"
-        },
-        {
-          "sweater": 85,
-          "name": "SIMON ZAJICEK",
-          "name_key": "simon zajicek",
-          "position": "G"
         },
         {
           "sweater": 88,
@@ -2590,12 +2590,6 @@
           "position": "G"
         },
         {
-          "sweater": 38,
-          "name": "TOPIAS VILEN",
-          "name_key": "topias vilen",
-          "position": "D"
-        },
-        {
           "sweater": 39,
           "name": "ANTHONY MANTHA",
           "name_key": "anthony mantha",
@@ -2789,12 +2783,6 @@
           "name": "CASEY CIZIKAS",
           "name_key": "casey cizikas",
           "position": "C"
-        },
-        {
-          "sweater": 60,
-          "name": "JOSHUA KOTAI",
-          "name_key": "joshua kotai",
-          "position": "G"
         },
         {
           "sweater": 63,
@@ -3922,12 +3910,6 @@
           "position": "D"
         },
         {
-          "sweater": 26,
-          "name": "NATHAN WALKER",
-          "name_key": "nathan walker",
-          "position": "L"
-        },
-        {
           "sweater": 28,
           "name": "OTTO STENBERG",
           "name_key": "otto stenberg",
@@ -4029,6 +4011,12 @@
           "sweater": 11,
           "name": "LUCAS MERCURI",
           "name_key": "lucas mercuri",
+          "position": "C"
+        },
+        {
+          "sweater": 17,
+          "name": "DOMINIC JAMES",
+          "name_key": "dominic james",
           "position": "C"
         },
         {
@@ -4564,12 +4552,6 @@
           "position": "C"
         },
         {
-          "sweater": 29,
-          "name": "COLE REINHARDT",
-          "name_key": "cole reinhardt",
-          "position": "L"
-        },
-        {
           "sweater": 31,
           "name": "LEEVI MERILAINEN",
           "name_key": "leevi merilainen",
@@ -4585,6 +4567,12 @@
           "sweater": 39,
           "name": "TY MUELLER",
           "name_key": "ty mueller",
+          "position": "C"
+        },
+        {
+          "sweater": 44,
+          "name": "AKIL THOMAS",
+          "name_key": "akil thomas",
           "position": "C"
         },
         {
@@ -4649,6 +4637,13 @@
           "name": "ELIAS PETTERSSON",
           "name_key": "elias pettersson",
           "position": "C",
+          "ir_date": "2026-12-27"
+        },
+        {
+          "sweater": 29,
+          "name": "COLE REINHARDT",
+          "name_key": "cole reinhardt",
+          "position": "L",
           "ir_date": "2026-12-27"
         },
         {
@@ -5155,6 +5150,54 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_REMOVED:NJD:topias vilen:2026-12-28",
+      "type": "ACTIVE_REMOVED",
+      "team": "NJD",
+      "player": "Topias Vilen",
+      "player_key": "topias vilen",
+      "detected_at": "2026-12-28T16:01:59Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:NYI:joshua kotai:2026-12-28",
+      "type": "ACTIVE_REMOVED",
+      "team": "NYI",
+      "player": "Joshua Kotai",
+      "player_key": "joshua kotai",
+      "detected_at": "2026-12-28T16:01:59Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:STL:nathan walker:2026-12-28",
+      "type": "ACTIVE_REMOVED",
+      "team": "STL",
+      "player": "Nathan Walker",
+      "player_key": "nathan walker",
+      "detected_at": "2026-12-28T16:01:59Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TBL:dominic james:2026-12-28",
+      "type": "ACTIVE_ADDED",
+      "team": "TBL",
+      "player": "Dominic James",
+      "player_key": "dominic james",
+      "detected_at": "2026-12-28T16:01:59Z"
+    },
+    {
+      "id": "NEW_IR:VAN:cole reinhardt:2026-12-28",
+      "type": "NEW_IR",
+      "team": "VAN",
+      "player": "Cole Reinhardt",
+      "player_key": "cole reinhardt",
+      "detected_at": "2026-12-28T16:01:59Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:VAN:akil thomas:2026-12-28",
+      "type": "ACTIVE_ADDED",
+      "team": "VAN",
+      "player": "Akil Thomas",
+      "player_key": "akil thomas",
+      "detected_at": "2026-12-28T16:01:59Z"
+    },
     {
       "id": "NEW_IR:LAK:mikey anderson:2026-12-28",
       "type": "NEW_IR",
