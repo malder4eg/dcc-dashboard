@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28 20:48 МСК",
+  "updated": "2026-12-28 21:53 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "17:48:29 12/28/2026",
+  "report_updated": "18:53:47 12/28/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 727,
-  "ir_count": 80,
+  "active_count": 726,
+  "ir_count": 81,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -3644,12 +3644,6 @@
           "position": "R"
         },
         {
-          "sweater": 63,
-          "name": "ZACK OSTAPCHUK",
-          "name_key": "zack ostapchuk",
-          "position": "C"
-        },
-        {
           "sweater": 65,
           "name": "JACOB TROUBA",
           "name_key": "jacob trouba",
@@ -3694,6 +3688,12 @@
           "name_key": "logan couture",
           "position": "C",
           "ir_date": "2024-02-19"
+        },
+        {
+          "sweater": 63,
+          "name": "ZACK OSTAPCHUK",
+          "name_key": "zack ostapchuk",
+          "position": "C"
         },
         {
           "sweater": 92,
@@ -5155,6 +5155,14 @@
   },
   "events": [
     {
+      "id": "NEW_IR:SJS:zack ostapchuk:2026-12-28",
+      "type": "NEW_IR",
+      "team": "SJS",
+      "player": "Zack Ostapchuk",
+      "player_key": "zack ostapchuk",
+      "detected_at": "2026-12-28T18:53:47Z"
+    },
+    {
       "id": "ACTIVE_ADDED:LAK:kirill kirsanov:2026-12-28",
       "type": "ACTIVE_ADDED",
       "team": "LAK",
@@ -5489,54 +5497,6 @@
       "player": "Mads Sogaard",
       "player_key": "mads sogaard",
       "detected_at": "2026-12-22T07:46:44Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:EDM:mattias janmark:2026-12-21",
-      "type": "RETURNED_FROM_IR",
-      "team": "EDM",
-      "player": "Mattias Janmark",
-      "player_key": "mattias janmark",
-      "detected_at": "2026-12-21T18:50:09Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:EDM:tristan jarry:2026-12-21",
-      "type": "ACTIVE_ADDED",
-      "team": "EDM",
-      "player": "Tristan Jarry",
-      "player_key": "tristan jarry",
-      "detected_at": "2026-12-21T18:50:09Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:EDM:matt tomkins:2026-12-21",
-      "type": "ACTIVE_REMOVED",
-      "team": "EDM",
-      "player": "Matt Tomkins",
-      "player_key": "matt tomkins",
-      "detected_at": "2026-12-21T18:50:09Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:WPG:tyrel bauer:2026-12-21",
-      "type": "ACTIVE_REMOVED",
-      "team": "WPG",
-      "player": "Tyrel Bauer",
-      "player_key": "tyrel bauer",
-      "detected_at": "2026-12-21T18:50:09Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:BOS:jordan harris:2026-12-21",
-      "type": "ACTIVE_ADDED",
-      "team": "BOS",
-      "player": "Jordan Harris",
-      "player_key": "jordan harris",
-      "detected_at": "2026-12-21T17:50:07Z"
-    },
-    {
-      "id": "NEW_IR:NYI:bo horvat:2026-12-21",
-      "type": "NEW_IR",
-      "team": "NYI",
-      "player": "Bo Horvat",
-      "player_key": "bo horvat",
-      "detected_at": "2026-12-21T17:50:07Z"
     }
   ]
 }
