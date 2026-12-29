@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29 18:46 МСК",
+  "updated": "2026-12-29 19:26 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:46:50 12/29/2026",
+  "report_updated": "16:26:26 12/29/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 723,
@@ -2295,6 +2295,12 @@
           "position": "L"
         },
         {
+          "sweater": 42,
+          "name": "ADAM ENGSTROM",
+          "name_key": "adam engstrom",
+          "position": "D"
+        },
+        {
           "sweater": 45,
           "name": "ALEXANDRE CARRIER",
           "name_key": "alexandre carrier",
@@ -2317,6 +2323,12 @@
           "name": "OWEN BECK",
           "name_key": "owen beck",
           "position": "C"
+        },
+        {
+          "sweater": 63,
+          "name": "FLORIAN XHEKAJ",
+          "name_key": "florian xhekaj",
+          "position": "L"
         },
         {
           "sweater": 64,
@@ -2359,12 +2371,6 @@
           "name": "OLIVER KAPANEN",
           "name_key": "oliver kapanen",
           "position": "C"
-        },
-        {
-          "sweater": 93,
-          "name": "IVAN DEMIDOV",
-          "name_key": "ivan demidov",
-          "position": "R"
         }
       ],
       "ir": [
@@ -2381,6 +2387,13 @@
           "name_key": "dylan larkin",
           "position": "C",
           "ir_date": "2026-12-27"
+        },
+        {
+          "sweater": 93,
+          "name": "IVAN DEMIDOV",
+          "name_key": "ivan demidov",
+          "position": "R",
+          "ir_date": "2026-12-29"
         }
       ]
     },
@@ -3369,12 +3382,6 @@
           "position": "D"
         },
         {
-          "sweater": 13,
-          "name": "DAVID GUSTAFSSON",
-          "name_key": "david gustafsson",
-          "position": "C"
-        },
-        {
           "sweater": 14,
           "name": "NICK ROBERTSON",
           "name_key": "nick robertson",
@@ -3435,9 +3442,9 @@
           "position": "R"
         },
         {
-          "sweater": 44,
-          "name": "CHASE PIETILA",
-          "name_key": "chase pietila",
+          "sweater": 57,
+          "name": "TREVOR VAN RIEMSDYK",
+          "name_key": "trevor van riemsdyk",
           "position": "D"
         },
         {
@@ -3510,13 +3517,6 @@
           "name_key": "samuel girard",
           "position": "D",
           "ir_date": "2026-12-26"
-        },
-        {
-          "sweater": 57,
-          "name": "TREVOR VAN RIEMSDYK",
-          "name_key": "trevor van riemsdyk",
-          "position": "D",
-          "ir_date": "2026-12-14"
         },
         {
           "sweater": 59,
@@ -4147,7 +4147,8 @@
           "sweater": 23,
           "name": "SAM O'REILLY",
           "name_key": "sam o reilly",
-          "position": "R"
+          "position": "R",
+          "ir_date": "2026-12-29"
         },
         {
           "sweater": 29,
@@ -5144,6 +5145,54 @@
   },
   "events": [
     {
+      "id": "NEW_IR:MTL:ivan demidov:2026-12-29",
+      "type": "NEW_IR",
+      "team": "MTL",
+      "player": "Ivan Demidov",
+      "player_key": "ivan demidov",
+      "detected_at": "2026-12-29T16:26:26Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:MTL:adam engstrom:2026-12-29",
+      "type": "ACTIVE_ADDED",
+      "team": "MTL",
+      "player": "Adam Engstrom",
+      "player_key": "adam engstrom",
+      "detected_at": "2026-12-29T16:26:26Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:MTL:florian xhekaj:2026-12-29",
+      "type": "ACTIVE_ADDED",
+      "team": "MTL",
+      "player": "Florian Xhekaj",
+      "player_key": "florian xhekaj",
+      "detected_at": "2026-12-29T16:26:26Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:PIT:trevor van riemsdyk:2026-12-29",
+      "type": "RETURNED_FROM_IR",
+      "team": "PIT",
+      "player": "Trevor van Riemsdyk",
+      "player_key": "trevor van riemsdyk",
+      "detected_at": "2026-12-29T16:26:26Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:PIT:chase pietila:2026-12-29",
+      "type": "ACTIVE_REMOVED",
+      "team": "PIT",
+      "player": "Chase Pietila",
+      "player_key": "chase pietila",
+      "detected_at": "2026-12-29T16:26:26Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:PIT:david gustafsson:2026-12-29",
+      "type": "ACTIVE_REMOVED",
+      "team": "PIT",
+      "player": "David Gustafsson",
+      "player_key": "david gustafsson",
+      "detected_at": "2026-12-29T16:26:26Z"
+    },
+    {
       "id": "NEW_IR:TBL:sam o reilly:2026-12-29",
       "type": "NEW_IR",
       "team": "TBL",
@@ -5542,14 +5591,6 @@
       "player": "Chase Pietila",
       "player_key": "chase pietila",
       "detected_at": "2026-12-22T16:37:51Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:NYI:joshua kotai:2026-12-22",
-      "type": "ACTIVE_ADDED",
-      "team": "NYI",
-      "player": "Joshua Kotai",
-      "player_key": "joshua kotai",
-      "detected_at": "2026-12-22T15:46:53Z"
     }
   ]
 }
