@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "game_date": "2026-12-28",
-  "generated_at": "2026-12-29T07:10:47Z",
-  "updated": "2026-12-29 10:10 МСК",
+  "generated_at": "2026-12-29T12:45:19Z",
+  "updated": "2026-12-29 15:45 МСК",
   "complete": true,
   "history_updated": "2026-12-29 10:10 МСК",
-  "mapping_updated": "2026-12-29 10:10 МСК",
-  "espn_updated": "2026-12-29 10:10 МСК",
+  "mapping_updated": "2026-12-29 15:45 МСК",
+  "espn_updated": "2026-12-29 15:45 МСК",
   "source": {
     "game_status": "https://api-web.nhle.com/v1/score/2026-12-28",
     "game_stats": "https://api-web.nhle.com/v1/gamecenter/{gameId}/boxscore + play-by-play",
@@ -78,9 +78,9 @@
     },
     "incomplete_final_games": [],
     "nhl_mapping_coverage": {
-      "mapped": 807,
-      "unmatched": 28,
-      "ratio": 0.9665
+      "mapped": 810,
+      "unmatched": 25,
+      "ratio": 0.9701
     },
     "espn_index_complete": true,
     "espn_analysis_complete": true,
@@ -516,7 +516,7 @@
         "shifts": 25
       },
       "espn_player_id": 5080152,
-      "availability": "WAIVERS",
+      "availability": "FREEAGENT",
       "on_team_id": 0,
       "owner": null,
       "is_mighty_ducks": false
@@ -1238,7 +1238,7 @@
         "shifts": 25
       },
       "espn_player_id": 5080152,
-      "availability": "WAIVERS",
+      "availability": "FREEAGENT",
       "on_team_id": 0,
       "owner": null,
       "is_mighty_ducks": false
@@ -1342,6 +1342,54 @@
   ],
   "top3_freeagents": [
     {
+      "rank": 6,
+      "name": "Marco Kasper",
+      "nhl_player_id": 8483464,
+      "nhl_team": "DET",
+      "opponent": "BUF",
+      "position": "C",
+      "game_id": 2026020620,
+      "game_date": "2026-12-28",
+      "impact_score": 9.276,
+      "category_impact": {
+        "g": 3.0,
+        "a": 0.0,
+        "pts": 2.0,
+        "plus_minus": 0.8,
+        "ppp": 0.0,
+        "shp": 0.0,
+        "fow": 0.167,
+        "toi": 0.909,
+        "sog": 1.0,
+        "hit": 1.0,
+        "blk": 0.0
+      },
+      "breadth": 4,
+      "stats": {
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "plus_minus": 2,
+        "ppp": 0,
+        "shp": 0,
+        "fow": 1,
+        "toi": 1199,
+        "sog": 3,
+        "hit": 3,
+        "blk": 0,
+        "ev_toi": null,
+        "pp_toi": null,
+        "sh_toi": null,
+        "fo": 1,
+        "shifts": 25
+      },
+      "espn_player_id": 5080152,
+      "availability": "FREEAGENT",
+      "on_team_id": 0,
+      "owner": null,
+      "is_mighty_ducks": false
+    },
+    {
       "rank": 16,
       "name": "Matt Kiersted",
       "nhl_player_id": 8482641,
@@ -1432,54 +1480,6 @@
         "shifts": 16
       },
       "espn_player_id": 5172,
-      "availability": "FREEAGENT",
-      "on_team_id": 0,
-      "owner": null,
-      "is_mighty_ducks": false
-    },
-    {
-      "rank": 27,
-      "name": "Jalen Chatfield",
-      "nhl_player_id": 8478970,
-      "nhl_team": "CAR",
-      "opponent": "TBL",
-      "position": "D",
-      "game_id": 2026020623,
-      "game_date": "2026-12-28",
-      "impact_score": 7.436,
-      "category_impact": {
-        "g": 1.5,
-        "a": 1.0,
-        "pts": 2.0,
-        "plus_minus": 0.8,
-        "ppp": 0.0,
-        "shp": 0.0,
-        "fow": 0.0,
-        "toi": 0.903,
-        "sog": 0.333,
-        "hit": 0.0,
-        "blk": 0.5
-      },
-      "breadth": 4,
-      "stats": {
-        "g": 1,
-        "a": 1,
-        "pts": 2,
-        "plus_minus": 2,
-        "ppp": 0,
-        "shp": 0,
-        "fow": 0,
-        "toi": 1191,
-        "sog": 1,
-        "hit": 0,
-        "blk": 1,
-        "ev_toi": null,
-        "pp_toi": null,
-        "sh_toi": null,
-        "fo": 0,
-        "shifts": 21
-      },
-      "espn_player_id": 4063449,
       "availability": "FREEAGENT",
       "on_team_id": 0,
       "owner": null,
@@ -1916,7 +1916,7 @@
         "shifts": 25
       },
       "espn_player_id": 5080152,
-      "availability": "WAIVERS",
+      "availability": "FREEAGENT",
       "on_team_id": 0,
       "owner": null,
       "is_mighty_ducks": false
@@ -8396,9 +8396,9 @@
         "shifts": 20
       },
       "espn_player_id": 5080144,
-      "availability": "FREEAGENT",
-      "on_team_id": 0,
-      "owner": null,
+      "availability": "ONTEAM",
+      "on_team_id": 4,
+      "owner": "Biryulyovo Red Eyes",
       "is_mighty_ducks": false
     },
     {
@@ -13580,9 +13580,9 @@
         "shifts": 18
       },
       "espn_player_id": 4233884,
-      "availability": "ONTEAM",
-      "on_team_id": 14,
-      "owner": "Electric dogs",
+      "availability": "WAIVERS",
+      "on_team_id": 0,
+      "owner": null,
       "is_mighty_ducks": false
     },
     {
