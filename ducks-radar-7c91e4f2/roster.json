@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29 19:31 МСК",
+  "updated": "2026-12-29 20:06 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:31:13 12/29/2026",
+  "report_updated": "17:06:12 12/29/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 722,
-  "ir_count": 83,
+  "active_count": 724,
+  "ir_count": 84,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2437,6 +2437,12 @@
           "position": "C"
         },
         {
+          "sweater": 19,
+          "name": "COLE O'HARA",
+          "name_key": "cole o hara",
+          "position": "R"
+        },
+        {
           "sweater": 21,
           "name": "NILS HOGLANDER",
           "name_key": "nils hoglander",
@@ -4030,6 +4036,12 @@
           "position": "C"
         },
         {
+          "sweater": 22,
+          "name": "JAKOB PELLETIER",
+          "name_key": "jakob pelletier",
+          "position": "L"
+        },
+        {
           "sweater": 24,
           "name": "MAX CROZIER",
           "name_key": "max crozier",
@@ -4058,12 +4070,6 @@
           "name": "DENNIS HILDEBY",
           "name_key": "dennis hildeby",
           "position": "G"
-        },
-        {
-          "sweater": 37,
-          "name": "YANNI GOURDE",
-          "name_key": "yanni gourde",
-          "position": "C"
         },
         {
           "sweater": 38,
@@ -4106,6 +4112,12 @@
           "name": "VICTOR HEDMAN",
           "name_key": "victor hedman",
           "position": "D"
+        },
+        {
+          "sweater": 80,
+          "name": "NICHOLAS ABRUZZESE",
+          "name_key": "nicholas abruzzese",
+          "position": "C"
         },
         {
           "sweater": 81,
@@ -4158,6 +4170,13 @@
           "name_key": "pontus holmberg",
           "position": "R",
           "ir_date": "2026-11-27"
+        },
+        {
+          "sweater": 37,
+          "name": "YANNI GOURDE",
+          "name_key": "yanni gourde",
+          "position": "C",
+          "ir_date": "2026-12-29"
         },
         {
           "sweater": 78,
@@ -5147,6 +5166,38 @@
   },
   "events": [
     {
+      "id": "ACTIVE_ADDED:NSH:cole o hara:2026-12-29",
+      "type": "ACTIVE_ADDED",
+      "team": "NSH",
+      "player": "Cole O Hara",
+      "player_key": "cole o hara",
+      "detected_at": "2026-12-29T17:06:12Z"
+    },
+    {
+      "id": "NEW_IR:TBL:yanni gourde:2026-12-29",
+      "type": "NEW_IR",
+      "team": "TBL",
+      "player": "Yanni Gourde",
+      "player_key": "yanni gourde",
+      "detected_at": "2026-12-29T17:06:12Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TBL:jakob pelletier:2026-12-29",
+      "type": "ACTIVE_ADDED",
+      "team": "TBL",
+      "player": "Jakob Pelletier",
+      "player_key": "jakob pelletier",
+      "detected_at": "2026-12-29T17:06:12Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TBL:nicholas abruzzese:2026-12-29",
+      "type": "ACTIVE_ADDED",
+      "team": "TBL",
+      "player": "Nicholas Abruzzese",
+      "player_key": "nicholas abruzzese",
+      "detected_at": "2026-12-29T17:06:12Z"
+    },
+    {
       "id": "NEW_IR:NSH:mavrik bourque:2026-12-29",
       "type": "NEW_IR",
       "team": "NSH",
@@ -5585,22 +5636,6 @@
       "player": "Jakob Pelletier",
       "player_key": "jakob pelletier",
       "detected_at": "2026-12-23T06:57:39Z"
-    },
-    {
-      "id": "RETURNED_FROM_IR:MTL:chris kreider:2026-12-22",
-      "type": "RETURNED_FROM_IR",
-      "team": "MTL",
-      "player": "Chris Kreider",
-      "player_key": "chris kreider",
-      "detected_at": "2026-12-22T16:37:51Z"
-    },
-    {
-      "id": "ACTIVE_ADDED:PIT:chase pietila:2026-12-22",
-      "type": "ACTIVE_ADDED",
-      "team": "PIT",
-      "player": "Chase Pietila",
-      "player_key": "chase pietila",
-      "detected_at": "2026-12-22T16:37:51Z"
     }
   ]
 }
