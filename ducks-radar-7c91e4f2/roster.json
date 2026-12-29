@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29 18:08 МСК",
+  "updated": "2026-12-29 18:42 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:08:01 12/29/2026",
+  "report_updated": "15:42:23 12/29/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 724,
-  "ir_count": 81,
+  "active_count": 723,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -4028,12 +4028,6 @@
           "position": "C"
         },
         {
-          "sweater": 23,
-          "name": "SAM O'REILLY",
-          "name_key": "sam o reilly",
-          "position": "R"
-        },
-        {
           "sweater": 24,
           "name": "MAX CROZIER",
           "name_key": "max crozier",
@@ -4149,6 +4143,12 @@
         }
       ],
       "ir": [
+        {
+          "sweater": 23,
+          "name": "SAM O'REILLY",
+          "name_key": "sam o reilly",
+          "position": "R"
+        },
         {
           "sweater": 29,
           "name": "PONTUS HOLMBERG",
@@ -5143,6 +5143,14 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:TBL:sam o reilly:2026-12-29",
+      "type": "NEW_IR",
+      "team": "TBL",
+      "player": "Sam O'Reilly",
+      "player_key": "sam o reilly",
+      "detected_at": "2026-12-29T15:42:23Z"
+    },
     {
       "id": "RETURNED_FROM_IR:WPG:nico daws:2026-12-29",
       "type": "RETURNED_FROM_IR",
