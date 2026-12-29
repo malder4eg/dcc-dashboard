@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29 19:26 МСК",
+  "updated": "2026-12-29 19:31 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:26:26 12/29/2026",
+  "report_updated": "16:31:13 12/29/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 723,
-  "ir_count": 82,
+  "active_count": 722,
+  "ir_count": 83,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -2443,12 +2443,6 @@
           "position": "L"
         },
         {
-          "sweater": 22,
-          "name": "MAVRIK BOURQUE",
-          "name_key": "mavrik bourque",
-          "position": "C"
-        },
-        {
           "sweater": 28,
           "name": "NINO NIEDERREITER",
           "name_key": "nino niederreiter",
@@ -2539,7 +2533,15 @@
           "position": "C"
         }
       ],
-      "ir": []
+      "ir": [
+        {
+          "sweater": 22,
+          "name": "MAVRIK BOURQUE",
+          "name_key": "mavrik bourque",
+          "position": "C",
+          "ir_date": "2026-12-29"
+        }
+      ]
     },
     "NJD": {
       "name": "New Jersey Devils",
@@ -5144,6 +5146,14 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:NSH:mavrik bourque:2026-12-29",
+      "type": "NEW_IR",
+      "team": "NSH",
+      "player": "Mavrik Bourque",
+      "player_key": "mavrik bourque",
+      "detected_at": "2026-12-29T16:31:13Z"
+    },
     {
       "id": "NEW_IR:MTL:ivan demidov:2026-12-29",
       "type": "NEW_IR",
