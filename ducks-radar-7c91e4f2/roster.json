@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29 17:49 МСК",
+  "updated": "2026-12-29 18:08 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "14:49:17 12/29/2026",
+  "report_updated": "15:08:01 12/29/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 724,
-  "ir_count": 82,
+  "ir_count": 81,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -5047,6 +5047,12 @@
           "position": "R"
         },
         {
+          "sweater": 35,
+          "name": "NICO DAWS",
+          "name_key": "nico daws",
+          "position": "G"
+        },
+        {
           "sweater": 36,
           "name": "MORGAN BARRON",
           "name_key": "morgan barron",
@@ -5069,12 +5075,6 @@
           "name": "COLE KOEPKE",
           "name_key": "cole koepke",
           "position": "L"
-        },
-        {
-          "sweater": 50,
-          "name": "DOMENIC DIVINCENTIIS",
-          "name_key": "domenic divincentiis",
-          "position": "G"
         },
         {
           "sweater": 54,
@@ -5138,18 +5138,27 @@
           "name_key": "gabriel vilardi",
           "position": "C",
           "ir_date": "2026-12-25"
-        },
-        {
-          "sweater": 35,
-          "name": "NICO DAWS",
-          "name_key": "nico daws",
-          "position": "G",
-          "ir_date": "2026-12-25"
         }
       ]
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:WPG:nico daws:2026-12-29",
+      "type": "RETURNED_FROM_IR",
+      "team": "WPG",
+      "player": "Nico Daws",
+      "player_key": "nico daws",
+      "detected_at": "2026-12-29T15:08:01Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:WPG:domenic divincentiis:2026-12-29",
+      "type": "ACTIVE_REMOVED",
+      "team": "WPG",
+      "player": "Domenic Divincentiis",
+      "player_key": "domenic divincentiis",
+      "detected_at": "2026-12-29T15:08:01Z"
+    },
     {
       "id": "ACTIVE_REMOVED:BOS:simon zajicek:2026-12-29",
       "type": "ACTIVE_REMOVED",
