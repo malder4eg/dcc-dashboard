@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28 23:52 МСК",
+  "updated": "2026-12-29 10:10 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "20:52:36 12/28/2026",
+  "report_updated": "07:10:46 12/29/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 727,
-  "ir_count": 81,
+  "active_count": 724,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -217,12 +217,6 @@
           "sweater": 30,
           "name": "MICHAEL DIPIETRO",
           "name_key": "michael dipietro",
-          "position": "G"
-        },
-        {
-          "sweater": 34,
-          "name": "SIMON ZAJICEK",
-          "name_key": "simon zajicek",
           "position": "G"
         },
         {
@@ -2142,12 +2136,6 @@
           "position": "R"
         },
         {
-          "sweater": 24,
-          "name": "ZACH BOGOSIAN",
-          "name_key": "zach bogosian",
-          "position": "D"
-        },
-        {
           "sweater": 25,
           "name": "JONAS BRODIN",
           "name_key": "jonas brodin",
@@ -2202,12 +2190,6 @@
           "position": "R"
         },
         {
-          "sweater": 61,
-          "name": "RIEGER LORENZ",
-          "name_key": "rieger lorenz",
-          "position": "L"
-        },
-        {
           "sweater": 71,
           "name": "NICK FOLIGNO",
           "name_key": "nick foligno",
@@ -2239,6 +2221,13 @@
           "name_key": "yakov trenin",
           "position": "C",
           "ir_date": "2026-12-08"
+        },
+        {
+          "sweater": 24,
+          "name": "ZACH BOGOSIAN",
+          "name_key": "zach bogosian",
+          "position": "D",
+          "ir_date": "2026-12-28"
         }
       ]
     },
@@ -5161,6 +5150,30 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_REMOVED:BOS:simon zajicek:2026-12-29",
+      "type": "ACTIVE_REMOVED",
+      "team": "BOS",
+      "player": "Simon Zajicek",
+      "player_key": "simon zajicek",
+      "detected_at": "2026-12-29T07:10:46Z"
+    },
+    {
+      "id": "NEW_IR:MIN:zach bogosian:2026-12-29",
+      "type": "NEW_IR",
+      "team": "MIN",
+      "player": "Zach Bogosian",
+      "player_key": "zach bogosian",
+      "detected_at": "2026-12-29T07:10:46Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:MIN:rieger lorenz:2026-12-29",
+      "type": "ACTIVE_REMOVED",
+      "team": "MIN",
+      "player": "Rieger Lorenz",
+      "player_key": "rieger lorenz",
+      "detected_at": "2026-12-29T07:10:46Z"
+    },
     {
       "id": "NEW_IR:ANA:troy terry:2026-12-28",
       "type": "NEW_IR",
