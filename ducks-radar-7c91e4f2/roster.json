@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30 18:09 МСК",
+  "updated": "2026-12-30 18:58 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:09:14 12/30/2026",
+  "report_updated": "15:58:30 12/30/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 726,
-  "ir_count": 81,
+  "ir_count": 82,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -1707,6 +1707,12 @@
           "position": "R"
         },
         {
+          "sweater": 44,
+          "name": "JOSHUA BROWN",
+          "name_key": "joshua brown",
+          "position": "D"
+        },
+        {
           "sweater": 46,
           "name": "MAX JONES",
           "name_key": "max jones",
@@ -1716,12 +1722,6 @@
           "sweater": 49,
           "name": "TY EMBERSON",
           "name_key": "ty emberson",
-          "position": "D"
-        },
-        {
-          "sweater": 85,
-          "name": "SHAKIR MUKHAMADULLIN",
-          "name_key": "shakir mukhamadullin",
           "position": "D"
         },
         {
@@ -1770,6 +1770,13 @@
           "name_key": "filip hallander",
           "position": "C",
           "ir_date": "2026-11-28"
+        },
+        {
+          "sweater": 85,
+          "name": "SHAKIR MUKHAMADULLIN",
+          "name_key": "shakir mukhamadullin",
+          "position": "D",
+          "ir_date": "2026-12-29"
         }
       ]
     },
@@ -2182,6 +2189,12 @@
           "name": "MAXIM SHABANOV",
           "name_key": "maxim shabanov",
           "position": "R"
+        },
+        {
+          "sweater": 61,
+          "name": "RIEGER LORENZ",
+          "name_key": "rieger lorenz",
+          "position": "L"
         },
         {
           "sweater": 71,
@@ -3104,12 +3117,6 @@
           "name": "DYLAN COZENS",
           "name_key": "dylan cozens",
           "position": "C"
-        },
-        {
-          "sweater": 26,
-          "name": "CARTER YAKEMCHUK",
-          "name_key": "carter yakemchuk",
-          "position": "D"
         },
         {
           "sweater": 28,
@@ -5157,6 +5164,38 @@
   },
   "events": [
     {
+      "id": "NEW_IR:EDM:shakir mukhamadullin:2026-12-30",
+      "type": "NEW_IR",
+      "team": "EDM",
+      "player": "Shakir Mukhamadullin",
+      "player_key": "shakir mukhamadullin",
+      "detected_at": "2026-12-30T15:58:30Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:EDM:joshua brown:2026-12-30",
+      "type": "ACTIVE_ADDED",
+      "team": "EDM",
+      "player": "Joshua Brown",
+      "player_key": "joshua brown",
+      "detected_at": "2026-12-30T15:58:30Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:MIN:rieger lorenz:2026-12-30",
+      "type": "ACTIVE_ADDED",
+      "team": "MIN",
+      "player": "Rieger Lorenz",
+      "player_key": "rieger lorenz",
+      "detected_at": "2026-12-30T15:58:30Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:OTT:carter yakemchuk:2026-12-30",
+      "type": "ACTIVE_REMOVED",
+      "team": "OTT",
+      "player": "Carter Yakemchuk",
+      "player_key": "carter yakemchuk",
+      "detected_at": "2026-12-30T15:58:30Z"
+    },
+    {
       "id": "NEW_IR:COL:mackenzie blackwood:2026-12-30",
       "type": "NEW_IR",
       "team": "COL",
@@ -5667,14 +5706,6 @@
       "player": "Kai Uchacz",
       "player_key": "kai uchacz",
       "detected_at": "2026-12-23T16:28:15Z"
-    },
-    {
-      "id": "ACTIVE_REMOVED:MIN:charlie stramel:2026-12-23",
-      "type": "ACTIVE_REMOVED",
-      "team": "MIN",
-      "player": "Charlie Stramel",
-      "player_key": "charlie stramel",
-      "detected_at": "2026-12-23T15:46:43Z"
     }
   ]
 }
