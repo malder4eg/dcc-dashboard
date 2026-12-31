@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31 18:17 МСК",
+  "updated": "2026-12-31 19:17 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:17:43 12/31/2026",
+  "report_updated": "16:17:51 12/31/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 724,
+  "active_count": 723,
   "ir_count": 83,
   "teams": {
     "ANA": {
@@ -2719,12 +2719,6 @@
           "position": "D"
         },
         {
-          "sweater": 6,
-          "name": "RYAN PULOCK",
-          "name_key": "ryan pulock",
-          "position": "D"
-        },
-        {
           "sweater": 8,
           "name": "LOGAN STANLEY",
           "name_key": "logan stanley",
@@ -2846,6 +2840,12 @@
         }
       ],
       "ir": [
+        {
+          "sweater": 6,
+          "name": "RYAN PULOCK",
+          "name_key": "ryan pulock",
+          "position": "D"
+        },
         {
           "sweater": 11,
           "name": "ANTHONY DUCLAIR",
@@ -3444,6 +3444,12 @@
           "position": "R"
         },
         {
+          "sweater": 49,
+          "name": "SAMUEL GIRARD",
+          "name_key": "samuel girard",
+          "position": "D"
+        },
+        {
           "sweater": 57,
           "name": "TREVOR VAN RIEMSDYK",
           "name_key": "trevor van riemsdyk",
@@ -3512,13 +3518,6 @@
           "name_key": "blake lizotte",
           "position": "C",
           "ir_date": "2026-12-18"
-        },
-        {
-          "sweater": 49,
-          "name": "SAMUEL GIRARD",
-          "name_key": "samuel girard",
-          "position": "D",
-          "ir_date": "2026-12-26"
         },
         {
           "sweater": 59,
@@ -4117,12 +4116,6 @@
           "name": "ERIK CERNAK",
           "name_key": "erik cernak",
           "position": "D"
-        },
-        {
-          "sweater": 86,
-          "name": "NIKITA KUCHEROV",
-          "name_key": "nikita kucherov",
-          "position": "R"
         },
         {
           "sweater": 88,
@@ -5158,6 +5151,30 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:NYI:ryan pulock:2026-12-31",
+      "type": "NEW_IR",
+      "team": "NYI",
+      "player": "Ryan Pulock",
+      "player_key": "ryan pulock",
+      "detected_at": "2026-12-31T16:17:51Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:PIT:samuel girard:2026-12-31",
+      "type": "RETURNED_FROM_IR",
+      "team": "PIT",
+      "player": "Samuel Girard",
+      "player_key": "samuel girard",
+      "detected_at": "2026-12-31T16:17:51Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:TBL:nikita kucherov:2026-12-31",
+      "type": "ACTIVE_REMOVED",
+      "team": "TBL",
+      "player": "Nikita Kucherov",
+      "player_key": "nikita kucherov",
+      "detected_at": "2026-12-31T16:17:51Z"
+    },
     {
       "id": "NEW_IR:BUF:josh norris:2026-12-31",
       "type": "NEW_IR",
