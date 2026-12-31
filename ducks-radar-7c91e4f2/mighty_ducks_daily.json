@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "game_date": "2026-12-29",
-  "generated_at": "2026-12-30T12:58:24.156749+00:00",
-  "espn_updated": "2026-12-30 15:56 МСК",
+  "game_date": "2026-12-30",
+  "generated_at": "2026-12-31T13:18:02.212818+00:00",
+  "espn_updated": "2026-12-31 16:15 МСК",
   "complete": true,
   "team_id": 12,
   "coverage": {
-    "scheduled_games": 11,
-    "final_games": 11,
+    "scheduled_games": 5,
+    "final_games": 5,
     "pending_games": 0,
     "incomplete_final_games": [],
-    "roster_count": 26,
-    "mapped_roster_count": 26,
-    "played_skaters": 15,
+    "roster_count": 27,
+    "mapped_roster_count": 27,
+    "played_skaters": 4,
     "played_goalies": 1
   },
   "source": "NHL score, boxscore, landing, play-by-play; ESPN current roster; local NHL history for optional TOI",
@@ -23,14 +23,399 @@
       "name": "Andrei Vasilevskiy",
       "slot": "G",
       "position": "G",
+      "games": [],
+      "prior_toi_games": 0,
+      "prior_mean_toi": null
+    },
+    {
+      "espn_player_id": 4272888,
+      "nhl_player_id": 8480313,
+      "name": "Logan Thompson",
+      "slot": "BN",
+      "position": "G",
       "games": [
         {
-          "nhl_player_id": 8476883,
-          "name": "A. Vasilevskiy",
-          "nhl_team": "TBL",
-          "opponent": "NSH",
+          "nhl_player_id": 8480313,
+          "name": "L. Thompson",
+          "nhl_team": "WSH",
+          "opponent": "NYI",
           "team_goals": 4,
-          "game_id": 2026020628,
+          "game_id": 2026020637,
+          "goalie": true,
+          "played": true,
+          "stats": {
+            "toi": 3559,
+            "sv": 18,
+            "sa": 20,
+            "ga": 2,
+            "w": 1,
+            "decision": "W",
+            "starter": true,
+            "gaa": 2.023,
+            "sv_pct": 0.9,
+            "so": 0
+          }
+        }
+      ],
+      "prior_toi_games": 0,
+      "prior_mean_toi": null
+    },
+    {
+      "espn_player_id": 4197146,
+      "nhl_player_id": 8479323,
+      "name": "Adam Fox",
+      "slot": "D",
+      "position": "D",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1441.8
+    },
+    {
+      "espn_player_id": 3114722,
+      "nhl_player_id": 8477933,
+      "name": "Sam Reinhart",
+      "slot": "RW",
+      "position": "RW",
+      "games": [
+        {
+          "nhl_player_id": 8477933,
+          "name": "S. Reinhart",
+          "nhl_team": "FLA",
+          "opponent": "BUF",
+          "team_goals": 4,
+          "game_id": 2026020638,
+          "goalie": false,
+          "played": true,
+          "stats": {
+            "g": 1,
+            "a": 0,
+            "pts": 1,
+            "plus_minus": -1,
+            "sog": 7,
+            "hit": 4,
+            "blk": 0,
+            "toi": 1194,
+            "ppp": 0,
+            "shp": 0,
+            "fow": 4,
+            "fo": 7,
+            "ev_toi": null,
+            "pp_toi": null,
+            "sh_toi": null
+          }
+        }
+      ],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1271.2
+    },
+    {
+      "espn_player_id": 5149153,
+      "nhl_player_id": 8484153,
+      "name": "Leo Carlsson",
+      "slot": "F",
+      "position": "C",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1243.0
+    },
+    {
+      "espn_player_id": 5118,
+      "nhl_player_id": 8474590,
+      "name": "John Carlson",
+      "slot": "D",
+      "position": "D",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1207.6
+    },
+    {
+      "espn_player_id": 5216858,
+      "nhl_player_id": 8484762,
+      "name": "Beckett Sennecke",
+      "slot": "RW",
+      "position": "RW",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1261.4
+    },
+    {
+      "espn_player_id": 4697383,
+      "nhl_player_id": 8482124,
+      "name": "Quinton Byfield",
+      "slot": "IR",
+      "position": "C",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1205.6
+    },
+    {
+      "espn_player_id": 2562624,
+      "nhl_player_id": 8476454,
+      "name": "Ryan Nugent-Hopkins",
+      "slot": "BN",
+      "position": "C",
+      "games": [
+        {
+          "nhl_player_id": 8476454,
+          "name": "R. Nugent-Hopkins",
+          "nhl_team": "EDM",
+          "opponent": "BOS",
+          "team_goals": 4,
+          "game_id": 2026020639,
+          "goalie": false,
+          "played": true,
+          "stats": {
+            "g": 0,
+            "a": 2,
+            "pts": 2,
+            "plus_minus": 1,
+            "sog": 0,
+            "hit": 1,
+            "blk": 0,
+            "toi": 1057,
+            "ppp": 1,
+            "shp": 0,
+            "fow": 6,
+            "fo": 15,
+            "ev_toi": null,
+            "pp_toi": null,
+            "sh_toi": null
+          }
+        }
+      ],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1004.8
+    },
+    {
+      "espn_player_id": 4697438,
+      "nhl_player_id": 8482175,
+      "name": "JJ Peterka",
+      "slot": "F",
+      "position": "RW",
+      "games": [
+        {
+          "nhl_player_id": 8482175,
+          "name": "J. Peterka",
+          "nhl_team": "BOS",
+          "opponent": "EDM",
+          "team_goals": 1,
+          "game_id": 2026020639,
+          "goalie": false,
+          "played": true,
+          "stats": {
+            "g": 0,
+            "a": 0,
+            "pts": 0,
+            "plus_minus": -1,
+            "sog": 3,
+            "hit": 0,
+            "blk": 0,
+            "toi": 1052,
+            "ppp": 0,
+            "shp": 0,
+            "fow": 0,
+            "fo": 0,
+            "ev_toi": null,
+            "pp_toi": null,
+            "sh_toi": null
+          }
+        }
+      ],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1009.2
+    },
+    {
+      "espn_player_id": 4781553,
+      "nhl_player_id": 8482660,
+      "name": "Kent Johnson",
+      "slot": "LW",
+      "position": "LW",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 977.8
+    },
+    {
+      "espn_player_id": 5149204,
+      "nhl_player_id": 8484210,
+      "name": "Gabe Perreault",
+      "slot": "RW",
+      "position": "RW",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1085.2
+    },
+    {
+      "espn_player_id": 4996085,
+      "nhl_player_id": 8485512,
+      "name": "Tim Washe",
+      "slot": "IR",
+      "position": "C",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 794.0
+    },
+    {
+      "espn_player_id": 3042114,
+      "nhl_player_id": 8477429,
+      "name": "Andrew Copp",
+      "slot": "C",
+      "position": "C",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1246.0
+    },
+    {
+      "espn_player_id": 4874919,
+      "nhl_player_id": 8482720,
+      "name": "Matthew Knies",
+      "slot": "LW",
+      "position": "LW",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1153.8
+    },
+    {
+      "espn_player_id": 4316970,
+      "nhl_player_id": 8480289,
+      "name": "Morgan Barron",
+      "slot": "C",
+      "position": "C",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 945.2
+    },
+    {
+      "espn_player_id": 3904185,
+      "nhl_player_id": 8478468,
+      "name": "Jeremy Lauzon",
+      "slot": "D",
+      "position": "D",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1032.8
+    },
+    {
+      "espn_player_id": 4233878,
+      "nhl_player_id": 8480049,
+      "name": "Dylan Samberg",
+      "slot": "D",
+      "position": "D",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1256.8
+    },
+    {
+      "espn_player_id": 3067951,
+      "nhl_player_id": 8477015,
+      "name": "Connor Brown",
+      "slot": "F",
+      "position": "RW",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1149.2
+    },
+    {
+      "espn_player_id": 3068087,
+      "nhl_player_id": 8476923,
+      "name": "Damon Severson",
+      "slot": "D",
+      "position": "D",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1402.6
+    },
+    {
+      "espn_player_id": 4392883,
+      "nhl_player_id": 8481028,
+      "name": "Martin Pospisil",
+      "slot": "LW",
+      "position": "LW",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 862.4
+    },
+    {
+      "espn_player_id": 3904190,
+      "nhl_player_id": 8478399,
+      "name": "Jonas Siegenthaler",
+      "slot": "D",
+      "position": "D",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1274.0
+    },
+    {
+      "espn_player_id": 4392308,
+      "nhl_player_id": 8481219,
+      "name": "Jonathan Aspirot",
+      "slot": "BN",
+      "position": "D",
+      "games": [
+        {
+          "nhl_player_id": 8481219,
+          "name": "J. Aspirot",
+          "nhl_team": "BOS",
+          "opponent": "EDM",
+          "team_goals": 1,
+          "game_id": 2026020639,
+          "goalie": false,
+          "played": true,
+          "stats": {
+            "g": 0,
+            "a": 0,
+            "pts": 0,
+            "plus_minus": 0,
+            "sog": 3,
+            "hit": 0,
+            "blk": 2,
+            "toi": 985,
+            "ppp": 0,
+            "shp": 0,
+            "fow": 0,
+            "fo": 0,
+            "ev_toi": null,
+            "pp_toi": null,
+            "sh_toi": null
+          }
+        }
+      ],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1185.6
+    },
+    {
+      "espn_player_id": 3042017,
+      "nhl_player_id": 8477505,
+      "name": "Alexander Wennberg",
+      "slot": "BN",
+      "position": "C",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1226.2
+    },
+    {
+      "espn_player_id": 5209793,
+      "nhl_player_id": 8484938,
+      "name": "Arttu Hyry",
+      "slot": "C",
+      "position": "C",
+      "games": [],
+      "prior_toi_games": 5,
+      "prior_mean_toi": 1050.4
+    },
+    {
+      "espn_player_id": 3095975,
+      "nhl_player_id": 8479292,
+      "name": "Charlie Lindgren",
+      "slot": "G",
+      "position": "G",
+      "games": [
+        {
+          "nhl_player_id": 8479292,
+          "name": "C. Lindgren",
+          "nhl_team": "WSH",
+          "opponent": "NYI",
+          "team_goals": 4,
+          "game_id": 2026020637,
           "goalie": true,
           "played": false,
           "stats": {
@@ -51,697 +436,14 @@
       "prior_mean_toi": null
     },
     {
-      "espn_player_id": 4272888,
-      "nhl_player_id": 8480313,
-      "name": "Logan Thompson",
-      "slot": "G",
-      "position": "G",
-      "games": [],
-      "prior_toi_games": 0,
-      "prior_mean_toi": null
-    },
-    {
-      "espn_player_id": 4197146,
-      "nhl_player_id": 8479323,
-      "name": "Adam Fox",
-      "slot": "D",
-      "position": "D",
-      "games": [
-        {
-          "nhl_player_id": 8479323,
-          "name": "A. Fox",
-          "nhl_team": "NYR",
-          "opponent": "DET",
-          "team_goals": 5,
-          "game_id": 2026020629,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": 1,
-            "sog": 1,
-            "hit": 0,
-            "blk": 1,
-            "toi": 1491,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 0,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1459.2
-    },
-    {
-      "espn_player_id": 3114722,
-      "nhl_player_id": 8477933,
-      "name": "Sam Reinhart",
-      "slot": "RW",
-      "position": "RW",
-      "games": [],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1271.2
-    },
-    {
-      "espn_player_id": 5149153,
-      "nhl_player_id": 8484153,
-      "name": "Leo Carlsson",
-      "slot": "C",
-      "position": "C",
-      "games": [
-        {
-          "nhl_player_id": 8484153,
-          "name": "L. Carlsson",
-          "nhl_team": "ANA",
-          "opponent": "TOR",
-          "team_goals": 2,
-          "game_id": 2026020636,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": -2,
-            "sog": 2,
-            "hit": 0,
-            "blk": 1,
-            "toi": 1064,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 7,
-            "fo": 13,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1281.8
-    },
-    {
-      "espn_player_id": 5118,
-      "nhl_player_id": 8474590,
-      "name": "John Carlson",
-      "slot": "D",
-      "position": "D",
-      "games": [
-        {
-          "nhl_player_id": 8474590,
-          "name": "J. Carlson",
-          "nhl_team": "TBL",
-          "opponent": "NSH",
-          "team_goals": 4,
-          "game_id": 2026020628,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": 3,
-            "sog": 3,
-            "hit": 0,
-            "blk": 1,
-            "toi": 1156,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 0,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1198.8
-    },
-    {
-      "espn_player_id": 5216858,
-      "nhl_player_id": 8484762,
-      "name": "Beckett Sennecke",
-      "slot": "RW",
-      "position": "RW",
-      "games": [
-        {
-          "nhl_player_id": 8484762,
-          "name": "B. Sennecke",
-          "nhl_team": "ANA",
-          "opponent": "TOR",
-          "team_goals": 2,
-          "game_id": 2026020636,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 1,
-            "pts": 1,
-            "plus_minus": 0,
-            "sog": 4,
-            "hit": 1,
-            "blk": 1,
-            "toi": 1086,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 0,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1274.0
-    },
-    {
-      "espn_player_id": 4697383,
-      "nhl_player_id": 8482124,
-      "name": "Quinton Byfield",
-      "slot": "C",
-      "position": "C",
-      "games": [],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1205.6
-    },
-    {
-      "espn_player_id": 2562624,
-      "nhl_player_id": 8476454,
-      "name": "Ryan Nugent-Hopkins",
-      "slot": "C",
-      "position": "C",
-      "games": [],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1004.8
-    },
-    {
-      "espn_player_id": 4697438,
-      "nhl_player_id": 8482175,
-      "name": "JJ Peterka",
-      "slot": "RW",
-      "position": "RW",
-      "games": [],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1009.2
-    },
-    {
-      "espn_player_id": 4781553,
-      "nhl_player_id": 8482660,
-      "name": "Kent Johnson",
-      "slot": "LW",
-      "position": "LW",
-      "games": [
-        {
-          "nhl_player_id": 8482660,
-          "name": "K. Johnson",
-          "nhl_team": "CBJ",
-          "opponent": "MTL",
-          "team_goals": 4,
-          "game_id": 2026020626,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 1,
-            "a": 0,
-            "pts": 1,
-            "plus_minus": 0,
-            "sog": 2,
-            "hit": 0,
-            "blk": 0,
-            "toi": 812,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 0,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1065.8
-    },
-    {
-      "espn_player_id": 5149204,
-      "nhl_player_id": 8484210,
-      "name": "Gabe Perreault",
-      "slot": "BN",
-      "position": "RW",
-      "games": [
-        {
-          "nhl_player_id": 8484210,
-          "name": "G. Perreault",
-          "nhl_team": "NYR",
-          "opponent": "DET",
-          "team_goals": 5,
-          "game_id": 2026020629,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": 0,
-            "sog": 3,
-            "hit": 2,
-            "blk": 0,
-            "toi": 1128,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 0,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1058.0
-    },
-    {
-      "espn_player_id": 4996085,
-      "nhl_player_id": 8485512,
-      "name": "Tim Washe",
-      "slot": "IR",
-      "position": "C",
-      "games": [],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 794.0
-    },
-    {
-      "espn_player_id": 3042114,
-      "nhl_player_id": 8477429,
-      "name": "Andrew Copp",
-      "slot": "F",
-      "position": "C",
-      "games": [
-        {
-          "nhl_player_id": 8477429,
-          "name": "A. Copp",
-          "nhl_team": "DET",
-          "opponent": "NYR",
-          "team_goals": 4,
-          "game_id": 2026020629,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": 0,
-            "sog": 1,
-            "hit": 1,
-            "blk": 0,
-            "toi": 1393,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 14,
-            "fo": 26,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1189.2
-    },
-    {
-      "espn_player_id": 4874919,
-      "nhl_player_id": 8482720,
-      "name": "Matthew Knies",
-      "slot": "LW",
-      "position": "LW",
-      "games": [
-        {
-          "nhl_player_id": 8482720,
-          "name": "M. Knies",
-          "nhl_team": "CBJ",
-          "opponent": "MTL",
-          "team_goals": 4,
-          "game_id": 2026020626,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": 0,
-            "sog": 2,
-            "hit": 0,
-            "blk": 1,
-            "toi": 1013,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 1,
-            "fo": 2,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1260.2
-    },
-    {
-      "espn_player_id": 4316970,
-      "nhl_player_id": 8480289,
-      "name": "Morgan Barron",
-      "slot": "F",
-      "position": "C",
-      "games": [],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 945.2
-    },
-    {
-      "espn_player_id": 3904185,
-      "nhl_player_id": 8478468,
-      "name": "Jeremy Lauzon",
-      "slot": "BN",
-      "position": "D",
-      "games": [
-        {
-          "nhl_player_id": 8478468,
-          "name": "J. Lauzon",
-          "nhl_team": "VGK",
-          "opponent": "CHI",
-          "team_goals": 5,
-          "game_id": 2026020631,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 1,
-            "pts": 1,
-            "plus_minus": 1,
-            "sog": 1,
-            "hit": 3,
-            "blk": 3,
-            "toi": 1040,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 0,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1017.0
-    },
-    {
-      "espn_player_id": 4233878,
-      "nhl_player_id": 8480049,
-      "name": "Dylan Samberg",
-      "slot": "D",
-      "position": "D",
-      "games": [],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1256.8
-    },
-    {
-      "espn_player_id": 3067951,
-      "nhl_player_id": 8477015,
-      "name": "Connor Brown",
-      "slot": "F",
-      "position": "RW",
-      "games": [
-        {
-          "nhl_player_id": 8477015,
-          "name": "C. Brown",
-          "nhl_team": "NJD",
-          "opponent": "UTA",
-          "team_goals": 2,
-          "game_id": 2026020634,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": -4,
-            "sog": 2,
-            "hit": 0,
-            "blk": 1,
-            "toi": 1084,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 1,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1129.0
-    },
-    {
-      "espn_player_id": 3068087,
-      "nhl_player_id": 8476923,
-      "name": "Damon Severson",
-      "slot": "D",
-      "position": "D",
-      "games": [
-        {
-          "nhl_player_id": 8476923,
-          "name": "D. Severson",
-          "nhl_team": "CBJ",
-          "opponent": "MTL",
-          "team_goals": 4,
-          "game_id": 2026020626,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": 0,
-            "sog": 2,
-            "hit": 0,
-            "blk": 0,
-            "toi": 1474,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 0,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1390.4
-    },
-    {
-      "espn_player_id": 4392883,
-      "nhl_player_id": 8481028,
-      "name": "Martin Pospisil",
-      "slot": "LW",
-      "position": "LW",
-      "games": [
-        {
-          "nhl_player_id": 8481028,
-          "name": "M. Pospisil",
-          "nhl_team": "CGY",
-          "opponent": "SJS",
-          "team_goals": 5,
-          "game_id": 2026020632,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 1,
-            "pts": 1,
-            "plus_minus": 3,
-            "sog": 1,
-            "hit": 8,
-            "blk": 0,
-            "toi": 800,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 2,
-            "fo": 11,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 870.4
-    },
-    {
-      "espn_player_id": 3904190,
-      "nhl_player_id": 8478399,
-      "name": "Jonas Siegenthaler",
-      "slot": "D",
-      "position": "D",
-      "games": [
-        {
-          "nhl_player_id": 8478399,
-          "name": "J. Siegenthaler",
-          "nhl_team": "NJD",
-          "opponent": "UTA",
-          "team_goals": 2,
-          "game_id": 2026020634,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": -1,
-            "sog": 0,
-            "hit": 4,
-            "blk": 0,
-            "toi": 1525,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 0,
-            "fo": 0,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1207.6
-    },
-    {
-      "espn_player_id": 4392308,
-      "nhl_player_id": 8481219,
-      "name": "Jonathan Aspirot",
-      "slot": "D",
-      "position": "D",
-      "games": [],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1185.6
-    },
-    {
-      "espn_player_id": 3042017,
-      "nhl_player_id": 8477505,
-      "name": "Alexander Wennberg",
-      "slot": "BN",
-      "position": "C",
-      "games": [
-        {
-          "nhl_player_id": 8477505,
-          "name": "A. Wennberg",
-          "nhl_team": "SJS",
-          "opponent": "CGY",
-          "team_goals": 1,
-          "game_id": 2026020632,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": -1,
-            "sog": 1,
-            "hit": 0,
-            "blk": 1,
-            "toi": 1144,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 10,
-            "fo": 16,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
-      "prior_toi_games": 5,
-      "prior_mean_toi": 1243.0
-    },
-    {
-      "espn_player_id": 5209793,
-      "nhl_player_id": 8484938,
-      "name": "Arttu Hyry",
+      "espn_player_id": 5080156,
+      "nhl_player_id": 8483485,
+      "name": "Denton Mateychuk",
       "slot": "UTIL",
-      "position": "C",
-      "games": [
-        {
-          "nhl_player_id": 8484938,
-          "name": "A. Hyry",
-          "nhl_team": "DAL",
-          "opponent": "OTT",
-          "team_goals": 2,
-          "game_id": 2026020627,
-          "goalie": false,
-          "played": true,
-          "stats": {
-            "g": 0,
-            "a": 0,
-            "pts": 0,
-            "plus_minus": -2,
-            "sog": 2,
-            "hit": 1,
-            "blk": 2,
-            "toi": 876,
-            "ppp": 0,
-            "shp": 0,
-            "fow": 7,
-            "fo": 11,
-            "ev_toi": null,
-            "pp_toi": null,
-            "sh_toi": null
-          }
-        }
-      ],
+      "position": "D",
+      "games": [],
       "prior_toi_games": 5,
-      "prior_mean_toi": 1056.4
-    },
-    {
-      "espn_player_id": 4588165,
-      "nhl_player_id": 8480843,
-      "name": "Lukas Dostal",
-      "slot": "BN",
-      "position": "G",
-      "games": [
-        {
-          "nhl_player_id": 8480843,
-          "name": "L. Dostal",
-          "nhl_team": "ANA",
-          "opponent": "TOR",
-          "team_goals": 2,
-          "game_id": 2026020636,
-          "goalie": true,
-          "played": true,
-          "stats": {
-            "toi": 3519,
-            "sv": 24,
-            "sa": 28,
-            "ga": 4,
-            "w": 0,
-            "decision": "L",
-            "starter": true,
-            "gaa": 4.0921,
-            "sv_pct": 0.8571428571428571,
-            "so": 0
-          }
-        }
-      ],
-      "prior_toi_games": 0,
-      "prior_mean_toi": null
+      "prior_mean_toi": 1282.4
     }
   ]
 }
