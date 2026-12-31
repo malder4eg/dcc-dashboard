@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31 19:23 МСК",
+  "updated": "2026-12-31 20:05 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "16:23:33 12/31/2026",
+  "report_updated": "17:05:59 12/31/2026",
   "complete": true,
   "team_count": 32,
   "active_count": 723,
-  "ir_count": 83,
+  "ir_count": 84,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -594,6 +594,12 @@
           "name": "JONATHAN CASTAGNA",
           "name_key": "jonathan castagna",
           "position": "C"
+        },
+        {
+          "sweater": 40,
+          "name": "KIRILL ZARUBIN",
+          "name_key": "kirill zarubin",
+          "position": "G"
         },
         {
           "sweater": 43,
@@ -2815,12 +2821,6 @@
           "position": "L"
         },
         {
-          "sweater": 71,
-          "name": "BEN HUTTON",
-          "name_key": "ben hutton",
-          "position": "D"
-        },
-        {
           "sweater": 77,
           "name": "TONY DEANGELO",
           "name_key": "tony deangelo",
@@ -2844,7 +2844,8 @@
           "sweater": 6,
           "name": "RYAN PULOCK",
           "name_key": "ryan pulock",
-          "position": "D"
+          "position": "D",
+          "ir_date": "2026-12-31"
         },
         {
           "sweater": 11,
@@ -2873,6 +2874,13 @@
           "name_key": "alexander romanov",
           "position": "D",
           "ir_date": "2026-10-19"
+        },
+        {
+          "sweater": 71,
+          "name": "BEN HUTTON",
+          "name_key": "ben hutton",
+          "position": "D",
+          "ir_date": "2026-12-31"
         }
       ]
     },
@@ -5151,6 +5159,22 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_ADDED:CGY:kirill zarubin:2026-12-31",
+      "type": "ACTIVE_ADDED",
+      "team": "CGY",
+      "player": "Kirill Zarubin",
+      "player_key": "kirill zarubin",
+      "detected_at": "2026-12-31T17:05:59Z"
+    },
+    {
+      "id": "NEW_IR:NYI:ben hutton:2026-12-31",
+      "type": "NEW_IR",
+      "team": "NYI",
+      "player": "Ben Hutton",
+      "player_key": "ben hutton",
+      "detected_at": "2026-12-31T17:05:59Z"
+    },
     {
       "id": "NEW_IR:NYI:ryan pulock:2026-12-31",
       "type": "NEW_IR",
