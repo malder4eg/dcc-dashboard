@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30 20:43 МСК",
+  "updated": "2026-12-31 09:52 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "17:43:33 12/30/2026",
+  "report_updated": "06:52:09 12/31/2026",
   "complete": true,
   "team_count": 32,
-  "active_count": 725,
-  "ir_count": 82,
+  "active_count": 724,
+  "ir_count": 83,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -369,12 +369,6 @@
           "position": "D"
         },
         {
-          "sweater": 9,
-          "name": "JOSH NORRIS",
-          "name_key": "josh norris",
-          "position": "C"
-        },
-        {
           "sweater": 10,
           "name": "SAM CARRICK",
           "name_key": "sam carrick",
@@ -385,6 +379,12 @@
           "name": "JUSTIN DANFORTH",
           "name_key": "justin danforth",
           "position": "R"
+        },
+        {
+          "sweater": 17,
+          "name": "JASON ZUCKER",
+          "name_key": "jason zucker",
+          "position": "L"
         },
         {
           "sweater": 19,
@@ -485,11 +485,11 @@
       ],
       "ir": [
         {
-          "sweater": 17,
-          "name": "JASON ZUCKER",
-          "name_key": "jason zucker",
-          "position": "L",
-          "ir_date": "2026-12-20"
+          "sweater": 9,
+          "name": "JOSH NORRIS",
+          "name_key": "josh norris",
+          "position": "C",
+          "ir_date": "2026-12-30"
         },
         {
           "sweater": 23,
@@ -1707,12 +1707,6 @@
           "position": "D"
         },
         {
-          "sweater": 46,
-          "name": "MAX JONES",
-          "name_key": "max jones",
-          "position": "L"
-        },
-        {
           "sweater": 49,
           "name": "TY EMBERSON",
           "name_key": "ty emberson",
@@ -2638,12 +2632,6 @@
           "position": "D"
         },
         {
-          "sweater": 52,
-          "name": "ANTON SILAEV",
-          "name_key": "anton silaev",
-          "position": "D"
-        },
-        {
           "sweater": 63,
           "name": "JESPER BRATT",
           "name_key": "jesper bratt",
@@ -2665,6 +2653,12 @@
           "sweater": 71,
           "name": "JONAS SIEGENTHALER",
           "name_key": "jonas siegenthaler",
+          "position": "D"
+        },
+        {
+          "sweater": 73,
+          "name": "ETHAN EDWARDS",
+          "name_key": "ethan edwards",
           "position": "D"
         },
         {
@@ -2699,6 +2693,13 @@
           "name_key": "brett pesce",
           "position": "D",
           "ir_date": "2026-12-08"
+        },
+        {
+          "sweater": 52,
+          "name": "ANTON SILAEV",
+          "name_key": "anton silaev",
+          "position": "D",
+          "ir_date": "2026-12-30"
         }
       ]
     },
@@ -5157,6 +5158,46 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:BUF:josh norris:2026-12-31",
+      "type": "NEW_IR",
+      "team": "BUF",
+      "player": "Josh Norris",
+      "player_key": "josh norris",
+      "detected_at": "2026-12-31T06:52:10Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:BUF:jason zucker:2026-12-31",
+      "type": "RETURNED_FROM_IR",
+      "team": "BUF",
+      "player": "Jason Zucker",
+      "player_key": "jason zucker",
+      "detected_at": "2026-12-31T06:52:10Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:EDM:max jones:2026-12-31",
+      "type": "ACTIVE_REMOVED",
+      "team": "EDM",
+      "player": "Max Jones",
+      "player_key": "max jones",
+      "detected_at": "2026-12-31T06:52:10Z"
+    },
+    {
+      "id": "NEW_IR:NJD:anton silaev:2026-12-31",
+      "type": "NEW_IR",
+      "team": "NJD",
+      "player": "Anton Silaev",
+      "player_key": "anton silaev",
+      "detected_at": "2026-12-31T06:52:10Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NJD:ethan edwards:2026-12-31",
+      "type": "ACTIVE_ADDED",
+      "team": "NJD",
+      "player": "Ethan Edwards",
+      "player_key": "ethan edwards",
+      "detected_at": "2026-12-31T06:52:10Z"
+    },
     {
       "id": "ACTIVE_REMOVED:DAL:brandon halverson:2026-12-30",
       "type": "ACTIVE_REMOVED",
