@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01 18:49 МСК",
+  "updated": "2027-01-01 19:34 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:49:55 01/01/2027",
+  "report_updated": "16:34:21 01/01/2027",
   "complete": true,
   "team_count": 32,
-  "active_count": 723,
-  "ir_count": 82,
+  "active_count": 724,
+  "ir_count": 81,
   "teams": {
     "ANA": {
       "name": "Anaheim Ducks",
@@ -1492,6 +1492,12 @@
           "position": "C"
         },
         {
+          "sweater": 32,
+          "name": "SAMUEL MONTEMBEAULT",
+          "name_key": "samuel montembeault",
+          "position": "G"
+        },
+        {
           "sweater": 34,
           "name": "CARTER MAZUR",
           "name_key": "carter mazur",
@@ -1583,13 +1589,6 @@
           "name_key": "mason appleton",
           "position": "C",
           "ir_date": "2026-12-04"
-        },
-        {
-          "sweater": 32,
-          "name": "SAMUEL MONTEMBEAULT",
-          "name_key": "samuel montembeault",
-          "position": "G",
-          "ir_date": "2026-10-10"
         },
         {
           "sweater": 33,
@@ -5145,6 +5144,14 @@
     }
   },
   "events": [
+    {
+      "id": "RETURNED_FROM_IR:DET:samuel montembeault:2027-01-01",
+      "type": "RETURNED_FROM_IR",
+      "team": "DET",
+      "player": "Samuel Montembeault",
+      "player_key": "samuel montembeault",
+      "detected_at": "2027-01-01T16:34:22Z"
+    },
     {
       "id": "ACTIVE_REMOVED:DET:john gibson:2027-01-01",
       "type": "ACTIVE_REMOVED",
