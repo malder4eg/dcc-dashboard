@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01 18:02 МСК",
+  "updated": "2027-01-01 18:42 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "15:02:52 01/01/2027",
+  "report_updated": "15:42:01 01/01/2027",
   "complete": true,
   "team_count": 32,
-  "active_count": 722,
+  "active_count": 723,
   "ir_count": 82,
   "teams": {
     "ANA": {
@@ -1504,12 +1504,6 @@
           "position": "G"
         },
         {
-          "sweater": 36,
-          "name": "JOHN GIBSON",
-          "name_key": "john gibson",
-          "position": "G"
-        },
-        {
           "sweater": 37,
           "name": "J.T. COMPHER",
           "name_key": "j t compher",
@@ -2771,6 +2765,12 @@
           "position": "C"
         },
         {
+          "sweater": 36,
+          "name": "ISAIAH GEORGE",
+          "name_key": "isaiah george",
+          "position": "D"
+        },
+        {
           "sweater": 38,
           "name": "VICTOR EKLUND",
           "name_key": "victor eklund",
@@ -2781,6 +2781,12 @@
           "name": "SEMYON VARLAMOV",
           "name_key": "semyon varlamov",
           "position": "G"
+        },
+        {
+          "sweater": 43,
+          "name": "LIAM FOUDY",
+          "name_key": "liam foudy",
+          "position": "C"
         },
         {
           "sweater": 44,
@@ -4021,12 +4027,6 @@
           "position": "C"
         },
         {
-          "sweater": 22,
-          "name": "JAKOB PELLETIER",
-          "name_key": "jakob pelletier",
-          "position": "L"
-        },
-        {
           "sweater": 24,
           "name": "MAX CROZIER",
           "name_key": "max crozier",
@@ -4199,6 +4199,12 @@
           "name": "BRANDON DUHAIME",
           "name_key": "brandon duhaime",
           "position": "L"
+        },
+        {
+          "sweater": 26,
+          "name": "AATU RATY",
+          "name_key": "aatu raty",
+          "position": "C"
         },
         {
           "sweater": 28,
@@ -5139,6 +5145,46 @@
     }
   },
   "events": [
+    {
+      "id": "ACTIVE_REMOVED:DET:john gibson:2027-01-01",
+      "type": "ACTIVE_REMOVED",
+      "team": "DET",
+      "player": "John Gibson",
+      "player_key": "john gibson",
+      "detected_at": "2027-01-01T15:42:01Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NYI:isaiah george:2027-01-01",
+      "type": "ACTIVE_ADDED",
+      "team": "NYI",
+      "player": "Isaiah George",
+      "player_key": "isaiah george",
+      "detected_at": "2027-01-01T15:42:01Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:NYI:liam foudy:2027-01-01",
+      "type": "ACTIVE_ADDED",
+      "team": "NYI",
+      "player": "Liam Foudy",
+      "player_key": "liam foudy",
+      "detected_at": "2027-01-01T15:42:01Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:TBL:jakob pelletier:2027-01-01",
+      "type": "ACTIVE_REMOVED",
+      "team": "TBL",
+      "player": "Jakob Pelletier",
+      "player_key": "jakob pelletier",
+      "detected_at": "2027-01-01T15:42:01Z"
+    },
+    {
+      "id": "ACTIVE_ADDED:TOR:aatu raty:2027-01-01",
+      "type": "ACTIVE_ADDED",
+      "team": "TOR",
+      "player": "Aatu Raty",
+      "player_key": "aatu raty",
+      "detected_at": "2027-01-01T15:42:01Z"
+    },
     {
       "id": "RETURNED_FROM_IR:DAL:tyler seguin:2027-01-01",
       "type": "RETURNED_FROM_IR",
