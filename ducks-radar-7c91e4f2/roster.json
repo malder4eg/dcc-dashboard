@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01 21:17 МСК",
+  "updated": "2027-01-02 12:03 МСК",
   "source": "https://media.nhl.com/site/api/team/reports/roster/public",
-  "report_updated": "18:17:56 01/01/2027",
+  "report_updated": "09:03:22 01/02/2027",
   "complete": true,
   "team_count": 32,
-  "active_count": 723,
+  "active_count": 722,
   "ir_count": 81,
   "teams": {
     "ANA": {
@@ -602,12 +602,6 @@
           "position": "G"
         },
         {
-          "sweater": 43,
-          "name": "ADAM KLAPKA",
-          "name_key": "adam klapka",
-          "position": "R"
-        },
-        {
           "sweater": 44,
           "name": "JOEL HANLEY",
           "name_key": "joel hanley",
@@ -663,6 +657,13 @@
           "name_key": "kevin bahl",
           "position": "D",
           "ir_date": "2026-11-08"
+        },
+        {
+          "sweater": 43,
+          "name": "ADAM KLAPKA",
+          "name_key": "adam klapka",
+          "position": "R",
+          "ir_date": "2027-01-01"
         }
       ]
     },
@@ -3531,12 +3532,6 @@
       "name": "San Jose Sharks",
       "active": [
         {
-          "sweater": 1,
-          "name": "ERIC COMRIE",
-          "name_key": "eric comrie",
-          "position": "G"
-        },
-        {
           "sweater": 2,
           "name": "WILL SMITH",
           "name_key": "will smith",
@@ -3595,6 +3590,12 @@
           "name": "MASON MARCHMENT",
           "name_key": "mason marchment",
           "position": "L"
+        },
+        {
+          "sweater": 30,
+          "name": "YAROSLAV ASKAROV",
+          "name_key": "yaroslav askarov",
+          "position": "G"
         },
         {
           "sweater": 33,
@@ -3670,13 +3671,6 @@
         }
       ],
       "ir": [
-        {
-          "sweater": 30,
-          "name": "YAROSLAV ASKAROV",
-          "name_key": "yaroslav askarov",
-          "position": "G",
-          "ir_date": "2026-12-20"
-        },
         {
           "sweater": 39,
           "name": "LOGAN COUTURE",
@@ -5138,6 +5132,30 @@
     }
   },
   "events": [
+    {
+      "id": "NEW_IR:CGY:adam klapka:2027-01-02",
+      "type": "NEW_IR",
+      "team": "CGY",
+      "player": "Adam Klapka",
+      "player_key": "adam klapka",
+      "detected_at": "2027-01-02T09:03:22Z"
+    },
+    {
+      "id": "RETURNED_FROM_IR:SJS:yaroslav askarov:2027-01-02",
+      "type": "RETURNED_FROM_IR",
+      "team": "SJS",
+      "player": "Yaroslav Askarov",
+      "player_key": "yaroslav askarov",
+      "detected_at": "2027-01-02T09:03:22Z"
+    },
+    {
+      "id": "ACTIVE_REMOVED:SJS:eric comrie:2027-01-02",
+      "type": "ACTIVE_REMOVED",
+      "team": "SJS",
+      "player": "Eric Comrie",
+      "player_key": "eric comrie",
+      "detected_at": "2027-01-02T09:03:22Z"
+    },
     {
       "id": "ACTIVE_REMOVED:CGY:brayden pachal:2027-01-01",
       "type": "ACTIVE_REMOVED",
